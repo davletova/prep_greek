@@ -63,7 +63,6 @@ export default function TopicListScreen({
             title={emptyTitle}
             text={emptyText}
             {...(onRetry ? { actionLabel: "Обновить", onAction: onRetry } : {})}
-            tone="error"
           />
         ) : (
           topics.map((topic) => (

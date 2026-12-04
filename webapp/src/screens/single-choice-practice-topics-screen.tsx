@@ -29,8 +29,8 @@ export default function SingleChoicePracticeTopicsScreen({
       loadingTitle="Загружаем темы…"
       loadingText="Подготавливаем разделы с упражнениями."
       errorTitle="Не удалось загрузить темы"
-      emptyTitle="Темы не найдены"
-      emptyText="В папке с упражнениями нет доступных JSON-файлов."
+      emptyTitle="Материалы скоро появятся"
+      emptyText="Мы постепенно добавляем упражнения для этого языка."
     />
   );
 }

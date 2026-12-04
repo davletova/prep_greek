@@ -24,7 +24,7 @@ node webapp/scripts/generate-reviewed-a1-verbs.mjs
 npm run validate:content --prefix webapp
 ```
 
-Генератор заменяет только `public/content/practice/single_choice/verbs-a1/`.
+Генератор заменяет только `public/content/el/practice/single_choice/verbs-a1/`.
 Получаются 466 вопросов: 77 глаголов × 6 лиц, плюс два вопроса с `αρέσει / αρέσουν`
 и два с `κοστίζει / κοστίζουν`. У последних двух глаголов используются только
 естественные для начального уровня конструкции третьего лица. Варианты через

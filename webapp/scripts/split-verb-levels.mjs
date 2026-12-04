@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const source = resolve(root, "content-source/verbs");
-const destination = resolve(root, "public/content/practice/single_choice");
+const destination = resolve(root, "public/content/el/practice/single_choice");
 const readJson = async (path) => JSON.parse(await readFile(path, "utf8"));
 const writeJson = async (path, value) => writeFile(path, `${JSON.stringify(value, null, 2)}\n`);
 const persons = [

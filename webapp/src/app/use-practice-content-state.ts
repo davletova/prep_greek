@@ -1,4 +1,5 @@
 import { useCallback, useMemo, useState } from "react";
+import { useLanguage } from "./language-context.ts";
 import {
   loadListeningTopicDefinitions,
   loadSingleChoiceGroupTopicDefinitions,
@@ -54,6 +55,15 @@ export function usePracticeContentState(
   screen: Screen,
   setScreen: ScreenNavigationHandler
 ): PracticeContentState {
+  const { pack } = useLanguage();
+  const loadSingleChoiceTopics = useCallback(
+    () => loadSingleChoiceTopicDefinitions(pack.practice.singleChoice),
+    [pack]
+  );
+  const loadListeningTopics = useCallback(
+    () => loadListeningTopicDefinitions(pack.practice.listening),
+    [pack]
+  );
   const [selectedSingleChoiceTopicId, setSelectedSingleChoiceTopicId] = useState<string | null>(
     null
   );
@@ -68,12 +78,12 @@ export function usePracticeContentState(
       screen === "practice-single-choice-topics" ||
         screen === "practice-single-choice-group" ||
         screen === "practice-single-choice-topic",
-      loadSingleChoiceTopicDefinitions
+      loadSingleChoiceTopics
     );
 
   const { state: listeningTopicsState, retry: retryListeningTopicsContent } = useLoadableContent(
     screen === "practice-listening-topics" || screen === "practice-listening-topic",
-    loadListeningTopicDefinitions
+    loadListeningTopics
   );
 
   const selectedSingleChoiceGroup =

@@ -31,6 +31,7 @@ export interface ScreenNavigationOptions {
 export type ScreenNavigationHandler = (screen: Screen, options?: ScreenNavigationOptions) => void;
 
 export interface SpeechOptions {
+  lang?: string;
   rate?: number;
   pitch?: number;
   volume?: number;

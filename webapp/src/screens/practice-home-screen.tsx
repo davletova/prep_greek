@@ -1,3 +1,4 @@
+import { useLanguage } from "../app/language-context.ts";
 import type { VoidHandler } from "../types/ui";
 
 interface PracticeHomeScreenProps {
@@ -11,6 +12,7 @@ export default function PracticeHomeScreen({
   onOpenInputTopics,
   onOpenListeningTopics,
 }: PracticeHomeScreenProps) {
+  const { pack } = useLanguage();
   return (
     <>
       <header className="app__header">
@@ -28,7 +30,9 @@ export default function PracticeHomeScreen({
 
         <button className="card-button" type="button" onClick={onOpenInputTopics}>
           <div className="card-button__text">
-            <span className="card-button__title">Напиши на греческом</span>
+            <span className="card-button__title">
+              {pack.id === "el" ? "Напиши на греческом" : "Напиши на английском"}
+            </span>
             <span className="card-button__subtitle">Введите ответ самостоятельно</span>
           </div>
           <span className="card-button__chevron">›</span>
@@ -37,7 +41,7 @@ export default function PracticeHomeScreen({
         <button className="card-button" type="button" onClick={onOpenListeningTopics}>
           <div className="card-button__text">
             <span className="card-button__title">Аудирование</span>
-            <span className="card-button__subtitle">Слушайте греческую речь и выбирайте ответ</span>
+            <span className="card-button__subtitle">Слушайте речь и выбирайте ответ</span>
           </div>
           <span className="card-button__chevron">›</span>
         </button>

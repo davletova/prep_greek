@@ -2,13 +2,40 @@
 
 Practice content is stored in JSON files under:
 
-- `webapp/public/content/practice/`
+- `webapp/public/content/el/practice/`
+
+The Greek language package lives in `webapp/public/content/el/`, with `theory/`
+and `practice/` subdirectories. Its runtime configuration is
+`webapp/src/config/language-packs/el.ts`: content URLs, input topic metadata,
+and speech locale. The existing `config/theory.ts` and `config/practice-topics.ts`
+retain Greek defaults. Runtime practice catalogs come from the selected package
+through `LanguageProvider`; exercise screens and mechanics are shared.
+
+English configuration lives in `webapp/src/config/language-packs/en.ts`, with
+empty practice indexes under `webapp/public/content/en/`. Add topics to these
+indexes as content becomes available; register input topics in `inputTopicList`.
+English theory is intentionally unavailable and displays a placeholder.
+The validator checks both languages' indexed practice; Greek generators still
+target only `content/el/`.
+
+The profile stores the selected language as `learning_language` using Telegram
+CloudStorage, or localStorage outside Telegram. Missing/unknown values default
+to Greek. Failed saves are reported without changing the active language.
+Language changes remount the content/session subtree and cancel speech,
+including speech still waiting for voices to load. Existing practice statistics
+remain shared under `practice_stats`; switching languages does not reset them.
+
+Speech uses `el-GR` for Greek and `en-US` for English, preferring an exact voice
+and then another voice of the same language. Listening TTS can specify `el-GR`,
+`en-US`, or `en-GB`; use `audio-to-target` for target-language answers in new
+content. Legacy `audio-to-greek` remains supported. Voice availability depends
+on the browser/device; verify playback in Telegram on target devices.
 
 One file contains a collection of exercises for one topic or set.
 
 ## Single-choice topic index
 
-`webapp/public/content/practice/single_choice/index.json` stores topic metadata:
+`webapp/public/content/el/practice/single_choice/index.json` stores topic metadata:
 
 ```json
 [
@@ -35,7 +62,7 @@ old **Глаголы** group. Each level retains the non-empty thematic subgroup
 - `webapp/content-source/verbs/levels.json` is the explicit lemma-to-level map.
 - `webapp/content-source/verbs/practice/` holds the complete, editable exercise
   collections and their thematic index (formerly the public `verbs/` directory).
-- `webapp/public/content/practice/single_choice/verbs-a1/` and `verbs-a2/` are
+- `webapp/public/content/el/practice/single_choice/verbs-a1/` and `verbs-a2/` are
   generated public collections; do not edit these copies directly.
 
 The classification is an editorial teaching estimate, not an official CEFR
@@ -159,5 +186,6 @@ Before rendering in UI, `single-choice` content should be converted into a runti
 ```
 
 Where:
+
 - `options` is a shuffled array built from `correctAnswer` and `wrongAnswers`
 - `correctIndex` points to the correct answer inside shuffled `options`

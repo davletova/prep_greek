@@ -5,7 +5,7 @@ import { format } from "prettier";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const defaultSourceDir = resolve(root, "content-source/nouns-adjectives");
-const defaultOutputDir = resolve(root, "public/content/practice/single_choice");
+const defaultOutputDir = resolve(root, "public/content/el/practice/single_choice");
 const articles = new Set(["ο", "η", "το", "οι", "τα"]);
 const relativePronouns = new Set(["οποίος", "οποία", "οποίο", "οποίοι", "οποίες"]);
 const indefiniteRelatives = new Set(["όποιος", "όποια", "όποιο", "όποιοι", "όποιες"]);

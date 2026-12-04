@@ -27,8 +27,8 @@ export default function ListeningPracticeTopicsScreen({
       loadingTitle="Загружаем темы…"
       loadingText="Подготавливаем упражнения на слух."
       errorTitle="Не удалось загрузить темы"
-      emptyTitle="Темы не найдены"
-      emptyText="В папке с аудированием нет доступных JSON-файлов."
+      emptyTitle="Материалы скоро появятся"
+      emptyText="Мы постепенно добавляем упражнения на слух для этого языка."
     />
   );
 }

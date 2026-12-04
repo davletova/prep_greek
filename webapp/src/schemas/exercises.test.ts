@@ -108,6 +108,16 @@ describe("exercise schemas", () => {
     expect(listeningExerciseSchema.safeParse(validListeningExercise).success).toBe(true);
   });
 
+  it("accepts English listening with a language-neutral target mode", () => {
+    expect(
+      listeningExerciseSchema.safeParse({
+        ...validListeningExercise,
+        answerMode: "audio-to-target",
+        audio: { kind: "tts", lang: "en-US", text: "Hello" },
+      }).success
+    ).toBe(true);
+  });
+
   it("accepts listening exercises with file audio", () => {
     expect(
       listeningExerciseSchema.safeParse({

@@ -1,5 +1,5 @@
 import { useCallback, useRef, useState } from "react";
-import { cancelGreekSpeech } from "../lib/speech.ts";
+import { cancelSpeech } from "../lib/speech.ts";
 import type { SpeakHandler, SpeechOptions } from "../types/ui";
 
 export function useSpeechPlayback<Key extends string | number>(
@@ -20,7 +20,7 @@ export function useSpeechPlayback<Key extends string | number>(
   }, []);
 
   const stop = useCallback(() => {
-    cancelGreekSpeech();
+    cancelSpeech();
     clear();
   }, [clear]);
 

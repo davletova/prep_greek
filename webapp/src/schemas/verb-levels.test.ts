@@ -6,7 +6,7 @@ import { exerciseCollectionSchema } from "./exercises.ts";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const source = resolve(root, "content-source/verbs");
-const content = resolve(root, "public/content/practice/single_choice");
+const content = resolve(root, "public/content/el/practice/single_choice");
 type Topic = { id: string; title: string; fileName: string; indexFileName?: string };
 const json = async (path: string): Promise<unknown> => JSON.parse(await readFile(path, "utf8"));
 const persons = [

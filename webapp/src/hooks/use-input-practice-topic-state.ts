@@ -1,5 +1,5 @@
 import { useCallback, useMemo } from "react";
-import { inputPracticeTopicList } from "../config/practice-topics.ts";
+import { useLanguage } from "../app/language-context.ts";
 import { loadInputPracticeTopic } from "../services/content/practice-content-service.ts";
 import type { InputPracticeTopicDefinition } from "../types/practice-topic.ts";
 import type { InputExercise } from "../types/exercises.ts";
@@ -16,9 +16,11 @@ export function useInputPracticeTopicState(
   isActive: boolean,
   selectedTopicId: string | null
 ): InputPracticeTopicState {
+  const { pack } = useLanguage();
+  const inputPracticeTopicList = pack.practice.inputTopicList;
   const selectedTopic = useMemo(
     () => inputPracticeTopicList.find((topic) => topic.id === selectedTopicId),
-    [selectedTopicId]
+    [selectedTopicId, inputPracticeTopicList]
   );
 
   const loadSelectedTopic = useCallback(() => {

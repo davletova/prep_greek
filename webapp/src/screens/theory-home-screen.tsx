@@ -1,3 +1,5 @@
+import { useLanguage } from "../app/language-context.ts";
+import ContentState from "../components/content-state.tsx";
 import type { VoidHandler } from "../types/ui";
 
 interface TheoryHomeScreenProps {
@@ -9,6 +11,22 @@ export default function TheoryHomeScreen({
   onOpenAlphabet,
   onOpenDiphthongs,
 }: TheoryHomeScreenProps) {
+  const { pack } = useLanguage();
+  if (!pack.theory) {
+    return (
+      <>
+        <header className="app__header">
+          <h1 className="app__title">Теория</h1>
+        </header>
+        <main className="app__content">
+          <ContentState
+            title="Материалы скоро появятся"
+            text="Мы постепенно добавляем теорию для английского языка."
+          />
+        </main>
+      </>
+    );
+  }
   return (
     <>
       <header className="app__header">

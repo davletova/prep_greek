@@ -5,7 +5,7 @@ import { describe, expect, it } from "vitest";
 import { exerciseCollectionSchema } from "./exercises.ts";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
-const contentDir = resolve(root, "public/content/practice/single_choice/verbs-a1");
+const contentDir = resolve(root, "public/content/el/practice/single_choice/verbs-a1");
 
 describe("reviewed A1 verbs", () => {
   it("uses reviewed semantic contrasts rather than unrelated distractor verbs", async () => {

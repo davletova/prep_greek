@@ -1,3 +1,4 @@
+import { useLanguage } from "../app/language-context.ts";
 import PlaybackIcon from "./playback-icon.tsx";
 import type { ListeningRuntimeQuestion } from "../types/exercises.ts";
 
@@ -20,6 +21,7 @@ export default function ListeningExerciseCard({
   onPlayAudio,
   onSelectAnswer,
 }: ListeningExerciseCardProps) {
+  const { pack } = useLanguage();
   return (
     <section className="practice-card practice-card--listening">
       <div className="practice-card__prompt-block">
@@ -62,7 +64,7 @@ export default function ListeningExerciseCard({
             className="practice-card__translation-hint"
             aria-label={`Вы услышали: ${question.transcript}`}
           >
-            Вы услышали: <span lang="el">{question.transcript}</span>
+            Вы услышали: <span lang={pack.id}>{question.transcript}</span>
           </p>
           {question.explanation ? (
             <p className="practice-card__explanation">{question.explanation}</p>

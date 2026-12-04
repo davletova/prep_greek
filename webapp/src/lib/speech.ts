@@ -1,6 +1,7 @@
 import type { SpeechOptions } from "../types/ui";
 
-const GREEK_LANG = "el-GR";
+let playbackGeneration = 0;
+let finishActivePlayback: (() => void) | null = null;
 const VOICES_LOAD_TIMEOUT_MS = 800;
 const MIN_PLAYBACK_TIMEOUT_MS = 4000;
 const MAX_PLAYBACK_TIMEOUT_MS = 30000;
@@ -24,12 +25,20 @@ function getSpeechSynthesis(): SpeechSynthesis | undefined {
   return window.speechSynthesis;
 }
 
-export function selectGreekVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | undefined {
+export function selectSpeechVoice(
+  voices: SpeechSynthesisVoice[],
+  locale: string
+): SpeechSynthesisVoice | undefined {
+  const target = locale.toLowerCase();
+  const language = target.split("-")[0];
   return (
-    voices.find((voice) => voice.lang?.toLowerCase() === GREEK_LANG.toLowerCase()) ??
-    voices.find((voice) => voice.lang?.toLowerCase().startsWith("el-")) ??
-    voices.find((voice) => voice.lang?.toLowerCase().startsWith("el"))
+    voices.find((voice) => voice.lang.toLowerCase() === target) ??
+    voices.find((voice) => voice.lang.toLowerCase().split("-")[0] === language)
   );
+}
+
+export function selectGreekVoice(voices: SpeechSynthesisVoice[]): SpeechSynthesisVoice | undefined {
+  return selectSpeechVoice(voices, "el-GR");
 }
 
 export function loadSpeechVoices(
@@ -74,11 +83,24 @@ export function getSpeechPlaybackTimeoutMs(text: string): number {
   );
 }
 
-export function cancelGreekSpeech(): void {
+export function cancelSpeech(): void {
+  playbackGeneration += 1;
+  finishActivePlayback?.();
   getSpeechSynthesis()?.cancel();
 }
 
-export async function speakGreekText(text: string, options: SpeechOptions = {}): Promise<void> {
+export const cancelGreekSpeech = cancelSpeech;
+
+export function speakGreekText(text: string, options: SpeechOptions = {}): Promise<void> {
+  return speakText(text, "el-GR", options);
+}
+
+export async function speakText(
+  text: string,
+  locale: string,
+  options: SpeechOptions = {}
+): Promise<void> {
+  const generation = playbackGeneration;
   const speechSynthesis = getSpeechSynthesis();
 
   if (!speechSynthesis) {
@@ -92,16 +114,17 @@ export async function speakGreekText(text: string, options: SpeechOptions = {}):
 
   const normalizedOptions = normalizeSpeechOptions(options);
   const utterance = new SpeechSynthesisUtterance(text);
-  utterance.lang = GREEK_LANG;
+  utterance.lang = locale;
   utterance.rate = normalizedOptions.rate;
   utterance.pitch = normalizedOptions.pitch;
   utterance.volume = normalizedOptions.volume;
 
   const voices = await loadSpeechVoices(speechSynthesis);
-  const greekVoice = selectGreekVoice(voices);
+  if (generation !== playbackGeneration) return;
+  const voice = selectSpeechVoice(voices, locale);
 
-  if (greekVoice) {
-    utterance.voice = greekVoice;
+  if (voice) {
+    utterance.voice = voice;
   }
 
   return new Promise((resolve) => {
@@ -122,6 +145,7 @@ export async function speakGreekText(text: string, options: SpeechOptions = {}):
       window.clearTimeout(timeoutId);
       utterance.onend = null;
       utterance.onerror = null;
+      if (finishActivePlayback === finish) finishActivePlayback = null;
       resolve();
     }
 
@@ -131,7 +155,8 @@ export async function speakGreekText(text: string, options: SpeechOptions = {}):
       finish();
     };
 
-    cancelGreekSpeech();
+    cancelSpeech();
+    finishActivePlayback = finish;
     speechSynthesis.speak(utterance);
   });
 }

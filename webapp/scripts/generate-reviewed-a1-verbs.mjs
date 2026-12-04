@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const source = resolve(root, "content-source/verbs");
-const output = resolve(root, "public/content/practice/single_choice/verbs-a1");
+const output = resolve(root, "public/content/el/practice/single_choice/verbs-a1");
 const subjects = ["Εγώ", "Εσύ", "Αυτή", "Εμείς", "Εσείς", "Αυτοί"];
 const russianSubjects = ["Я", "Ты", "Она", "Мы", "Вы", "Они"];
 const words = new Map();

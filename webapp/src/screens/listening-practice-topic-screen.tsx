@@ -163,6 +163,7 @@ export default function ListeningPracticeTopicScreen({
 
     try {
       await playSpeech("audio", question.audio.text, {
+        lang: question.audio.lang,
         ...(question.audio.rate === undefined ? {} : { rate: question.audio.rate }),
         ...(question.audio.pitch === undefined ? {} : { pitch: question.audio.pitch }),
         ...(question.audio.volume === undefined ? {} : { volume: question.audio.volume }),

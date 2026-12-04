@@ -62,38 +62,31 @@
   font-weight: 600;
 }
 
-.settings {
+.language-setting {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-.settings__label {
-  font-size: 13px;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--color-text-muted);
-  font-weight: 600;
-}
-
-.dropdown {
-  border: var(--border-width-surface) solid var(--color-surface-border);
-  background: var(--color-surface);
-  border-radius: var(--radius-control-large);
-  min-height: var(--control-hit-target);
-  padding: 12px 14px;
-  font-size: var(--text-body);
+.language-setting label {
   font-weight: 600;
   color: var(--color-text-heading);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  cursor: pointer;
 }
 
-.dropdown__chevron {
-  font-size: 14px;
-  color: var(--color-text-interactive);
+.language-setting select {
+  width: 100%;
+  min-height: var(--control-hit-target);
+  padding: 12px 14px;
+  border: var(--border-width-surface) solid var(--color-surface-border);
+  border-radius: var(--radius-control-large);
+  background: var(--color-surface);
+  color: var(--color-text-heading);
+  font: inherit;
+}
+
+.language-setting p {
+  margin: 0;
+  font-size: var(--text-card-subtitle);
 }
 
 .practice-stats {

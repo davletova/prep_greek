@@ -1,3 +1,6 @@
+import { useLanguage } from "./language-context.ts";
+import ContentState from "../components/content-state.tsx";
+import DetailScreenHeader from "../components/detail-screen-header.tsx";
 import TabBar from "../components/tab-bar.tsx";
 import AlphabetScreen from "../screens/alphabet-screen.tsx";
 import DiphthongsScreen from "../screens/diphthongs-screen.tsx";
@@ -33,6 +36,7 @@ export default function AppScreenRenderer({
   onExit,
   onSpeak,
 }: AppScreenRendererProps) {
+  const { pack } = useLanguage();
   return (
     <div className={`app ${isHomeScreen ? "" : "app--detail"}`}>
       {isHomeScreen ? (
@@ -44,6 +48,16 @@ export default function AppScreenRenderer({
           onOpenInputTopics={practice.openInputTopics}
           onOpenListeningTopics={practice.openListeningTopics}
         />
+      ) : !pack.theory && (screen === "alphabet" || screen === "diphthongs") ? (
+        <>
+          <DetailScreenHeader title="Теория" onClose={onExit} />
+          <main className="app__content">
+            <ContentState
+              title="Материалы скоро появятся"
+              text="Теория для этого языка ещё не добавлена."
+            />
+          </main>
+        </>
       ) : screen === "alphabet" ? (
         <AlphabetScreen
           alphabetState={theory.alphabetState}

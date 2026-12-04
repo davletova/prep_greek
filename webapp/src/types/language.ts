@@ -1,0 +1,21 @@
+import type { InputPracticeTopicDefinition } from "./practice-topic.ts";
+
+export type LanguageId = "el" | "en";
+export type SpeechLocale = "el-GR" | "en-US";
+
+export interface LanguagePack {
+  id: LanguageId;
+  title: string;
+  speechLocale: SpeechLocale;
+  baseUrl: string;
+  theory: {
+    alphabet: { url: string };
+    diphthongs: { url: string };
+  } | null;
+  practice: {
+    singleChoice: { indexUrl: string; baseUrl: string };
+    listening: { indexUrl: string; baseUrl: string };
+    inputTopics?: Readonly<Record<string, InputPracticeTopicDefinition>>;
+    inputTopicList: readonly InputPracticeTopicDefinition[];
+  };
+}

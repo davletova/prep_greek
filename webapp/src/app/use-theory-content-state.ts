@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useLanguage } from "./language-context.ts";
 import {
   loadAlphabetContent,
   loadDiphthongsContent,
@@ -26,14 +27,15 @@ export function useTheoryContentState(
   screen: Screen,
   setScreen: ScreenNavigationHandler
 ): TheoryContentState {
+  const { pack } = useLanguage();
   const { state: alphabetState, retry: retryAlphabetContent } = useLoadableContent(
-    screen === "alphabet",
+    Boolean(pack.theory) && screen === "alphabet",
     loadAlphabetContent
   );
   const [pageIndex, setPageIndex] = useState(0);
 
   const { state: diphthongsState, retry: retryDiphthongsContent } = useLoadableContent(
-    screen === "diphthongs",
+    Boolean(pack.theory) && screen === "diphthongs",
     loadDiphthongsContent
   );
   const [diphthongIndex, setDiphthongIndex] = useState(0);

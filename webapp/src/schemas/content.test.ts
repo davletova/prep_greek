@@ -10,7 +10,7 @@ import {
 } from "./exercises.ts";
 
 const webappRoot = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
-const contentRoot = resolve(webappRoot, "public/content");
+const contentRoot = resolve(webappRoot, "public/content/el");
 
 async function readJson(path: string): Promise<unknown> {
   return JSON.parse(await readFile(path, "utf8")) as unknown;

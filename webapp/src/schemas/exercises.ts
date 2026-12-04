@@ -45,7 +45,7 @@ const listeningAudioSourceSchema = z.union([
   z.object({
     kind: z.literal("tts"),
     text: z.string(),
-    lang: z.literal("el-GR"),
+    lang: z.enum(["el-GR", "en-US", "en-GB"]),
     rate: z.number().optional(),
     pitch: z.number().optional(),
     volume: z.number().optional(),
@@ -58,7 +58,7 @@ const listeningAudioSourceSchema = z.union([
 
 export const listeningExerciseSchema: z.ZodType<ListeningExercise> = baseExerciseSchema.extend({
   type: z.literal("listening"),
-  answerMode: z.enum(["audio-to-russian", "audio-to-greek"]),
+  answerMode: z.enum(["audio-to-russian", "audio-to-greek", "audio-to-target"]),
   audio: listeningAudioSourceSchema,
   transcript: z.string(),
   correctAnswer: z.string(),

@@ -8,7 +8,7 @@
   перенесённый из `public/content/practice/single_choice/adjectives-nouns/`.
 - `practice-levels.json` — явные методические оценки A1/A2 для всех форм
   прилагательных/определителей и существительных из `correctAnswer`.
-- Производные каталоги: `public/content/practice/single_choice/adjectives-nouns-a1/`
+- Производные каталоги: `public/content/el/practice/single_choice/adjectives-nouns-a1/`
   и `adjectives-nouns-a2/`. Меню содержит два раздела вместо прежнего общего.
 
 A1 назначается, только если оба компонента относятся к A1; наличие хотя бы

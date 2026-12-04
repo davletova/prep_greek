@@ -1,3 +1,5 @@
+import { useLanguage } from "../app/language-context.ts";
+import type { LanguageId } from "../types/language.ts";
 import ConfirmSheet from "../components/confirm-sheet.tsx";
 import PracticeStatsCard from "../components/practice-stats-card.tsx";
 import {
@@ -6,6 +8,7 @@ import {
 } from "../hooks/use-practice-stats-summary.ts";
 
 export default function ProfileScreen() {
+  const { pack, changeLanguage, isSaving, error } = useLanguage();
   const {
     statsPeriods,
     emptyMessages,
@@ -24,14 +27,20 @@ export default function ProfileScreen() {
       </header>
 
       <main className="app__content app__content--profile">
-        <div className="settings">
-          <div className="settings__label">Уровень языка</div>
-          <button className="dropdown" type="button">
-            A1
-            <span className="dropdown__chevron">▾</span>
-          </button>
+        <div className="language-setting">
+          <label htmlFor="learning-language">Изучаемый язык</label>
+          <select
+            id="learning-language"
+            value={pack.id}
+            disabled={isSaving}
+            onChange={(event) => void changeLanguage(event.target.value as LanguageId)}
+          >
+            <option value="el">Греческий</option>
+            <option value="en">Английский</option>
+          </select>
+          {isSaving ? <p role="status">Сохраняем…</p> : null}
+          {error ? <p role="alert">{error}</p> : null}
         </div>
-
         <section className="practice-stats" aria-labelledby="practice-stats-title">
           <div className="practice-stats__header">
             <div>
@@ -63,7 +72,7 @@ export default function ProfileScreen() {
       {isResetConfirmOpen ? (
         <ConfirmSheet
           title="Сбросить статистику?"
-          text="Удалятся только данные по правильным и ошибочным ответам. Уровень языка и остальной прогресс не изменятся."
+          text="Удалятся только данные по правильным и ошибочным ответам."
           error={resetError}
           confirmLabel="Сбросить"
           onCancel={handleCloseResetConfirm}

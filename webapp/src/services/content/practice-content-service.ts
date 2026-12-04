@@ -1,3 +1,4 @@
+import type { LanguagePack } from "../../types/language.ts";
 import {
   inputPracticeTopics,
   listeningPracticeContent,
@@ -115,9 +116,11 @@ function getGroupBaseUrl(group: SingleChoicePracticeGroupDefinition): string {
   return `${parentBaseUrl}${relativeDirectory}`;
 }
 
-export function loadSingleChoiceTopicDefinitions(): Promise<SingleChoicePracticeIndexEntry[]> {
-  return loadJsonContent<unknown>(singleChoicePracticeContent.indexUrl).then((content) =>
-    normalizeSingleChoiceRootIndex(content, singleChoicePracticeContent.baseUrl)
+export function loadSingleChoiceTopicDefinitions(
+  config: LanguagePack["practice"]["singleChoice"] = singleChoicePracticeContent
+): Promise<SingleChoicePracticeIndexEntry[]> {
+  return loadJsonContent<unknown>(config.indexUrl).then((content) =>
+    normalizeSingleChoiceRootIndex(content, config.baseUrl)
   );
 }
 
@@ -131,9 +134,11 @@ export function loadSingleChoiceGroupTopicDefinitions(
   );
 }
 
-export function loadListeningTopicDefinitions(): Promise<ListeningPracticeTopicDefinition[]> {
-  return loadJsonContent<unknown>(listeningPracticeContent.indexUrl).then((content) =>
-    normalizeSingleChoiceTopicIndex(content, listeningPracticeContent.baseUrl)
+export function loadListeningTopicDefinitions(
+  config: LanguagePack["practice"]["listening"] = listeningPracticeContent
+): Promise<ListeningPracticeTopicDefinition[]> {
+  return loadJsonContent<unknown>(config.indexUrl).then((content) =>
+    normalizeSingleChoiceTopicIndex(content, config.baseUrl)
   );
 }
 
@@ -159,7 +164,7 @@ export async function loadListeningPracticeTopic(
   topic: ListeningPracticeTopicDefinition
 ): Promise<ListeningTopic> {
   const collection = await loadSingleChoiceTopic(
-    `${listeningPracticeContent.baseUrl}${topic.fileName}`,
+    `${topic.baseUrl ?? listeningPracticeContent.baseUrl}${topic.fileName}`,
     topic.title
   );
 

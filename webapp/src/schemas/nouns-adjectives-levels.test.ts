@@ -13,7 +13,7 @@ import { exerciseCollectionSchema } from "./exercises.ts";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
 const sourceDir = resolve(root, "content-source/nouns-adjectives");
-const contentDir = resolve(root, "public/content/practice/single_choice");
+const contentDir = resolve(root, "public/content/el/practice/single_choice");
 const json = async (file: string): Promise<unknown> => JSON.parse(await readFile(file, "utf8"));
 
 async function files(directory: string): Promise<string[]> {

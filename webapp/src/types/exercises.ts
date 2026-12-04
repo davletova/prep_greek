@@ -1,13 +1,13 @@
 export type ExerciseType = "single-choice" | "text-input" | "input" | "listening";
 export type SingleChoiceSpeechTarget = "prompt" | "options" | "correctAnswer";
 export type NonEmptyArray<T> = [T, ...T[]];
-export type ListeningAnswerMode = "audio-to-russian" | "audio-to-greek";
+export type ListeningAnswerMode = "audio-to-russian" | "audio-to-greek" | "audio-to-target";
 
 export type ListeningAudioSource =
   | {
       kind: "tts";
       text: string;
-      lang: "el-GR";
+      lang: "el-GR" | "en-US" | "en-GB";
       rate?: number | undefined;
       pitch?: number | undefined;
       volume?: number | undefined;

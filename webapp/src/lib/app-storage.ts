@@ -96,7 +96,9 @@ function createTelegramStorage(
 let storagePromise: Promise<AsyncKeyValueStorage> | null = null;
 
 async function resolveStorage(): Promise<AsyncKeyValueStorage> {
-  if (!getTelegramWebApp()) {
+  // The SDK creates WebApp and CloudStorage even in a regular browser.
+  // Only launch data indicates an actual Telegram Mini App session.
+  if (!getTelegramWebApp()?.initData) {
     return localStorageAdapter;
   }
 

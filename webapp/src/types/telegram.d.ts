@@ -7,6 +7,7 @@ declare global {
   interface Window {
     Telegram?: {
       WebApp?: {
+        initData?: string;
         colorScheme?: TelegramColorScheme;
         ready?: () => void;
         onEvent?: (eventType: TelegramThemeEvent, eventHandler: () => void) => void;

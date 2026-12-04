@@ -6,7 +6,7 @@ import { validateNounsAdjectivesCorpus } from "./nouns-adjectives-content-model.
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, "..");
-const contentDir = path.join(rootDir, "public", "content");
+const contentDir = path.join(rootDir, "public", "content", "el");
 
 const errors = [];
 
@@ -145,8 +145,8 @@ function validateListeningAudioSource(filePath, audio, location) {
       addError(filePath, `${location}.text must be a non-empty string`);
     }
 
-    if (audio.lang !== "el-GR") {
-      addError(filePath, `${location}.lang must be "el-GR"`);
+    if (!["el-GR", "en-US", "en-GB"].includes(audio.lang)) {
+      addError(filePath, `${location}.lang must be a supported speech locale`);
     }
 
     for (const field of ["rate", "pitch", "volume"]) {
@@ -182,7 +182,7 @@ function validateListeningExercise(filePath, item, index) {
 
   validateOptionalString(filePath, item.explanation, `${location}.explanation`);
 
-  if (item.answerMode !== "audio-to-russian" && item.answerMode !== "audio-to-greek") {
+  if (!["audio-to-russian", "audio-to-greek", "audio-to-target"].includes(item.answerMode)) {
     addError(filePath, `${location}.answerMode must be a supported listening mode`);
   }
 
@@ -425,8 +425,13 @@ async function validatePracticeIndex(indexPath, expectedType, allowGroups, visit
   }
 }
 
-async function validateIndexedPracticeContent(sectionDir, expectedType, allowGroups = false) {
-  const indexPath = path.join(contentDir, "practice", sectionDir, "index.json");
+async function validateIndexedPracticeContent(
+  sectionDir,
+  expectedType,
+  allowGroups = false,
+  packageDir = contentDir
+) {
+  const indexPath = path.join(packageDir, "practice", sectionDir, "index.json");
   await validatePracticeIndex(indexPath, expectedType, allowGroups, new Set());
 }
 
@@ -473,6 +478,9 @@ await validateNounsAdjectivesSourceContent();
 await validateSingleChoiceContent();
 await validateListeningContent();
 await validateInputContent();
+const englishContentDir = path.join(rootDir, "public", "content", "en");
+await validateIndexedPracticeContent("single_choice", "single-choice", true, englishContentDir);
+await validateIndexedPracticeContent("listening", "listening", false, englishContentDir);
 
 if (errors.length > 0) {
   console.error(`Content validation failed with ${errors.length} error(s):`);
