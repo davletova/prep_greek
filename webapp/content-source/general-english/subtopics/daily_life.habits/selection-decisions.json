@@ -1,0 +1,30 @@
+{
+  "subtopic_id": "daily_life.habits",
+  "original_candidate_count": 32,
+  "approved_sense_count": 18,
+  "transferred_candidate_count": 12,
+  "excluded_candidate_count": 2,
+  "transfer_proposals_path": "../../pending-vocabulary.json",
+  "excluded_candidates": [
+    {
+      "vocabulary": {
+        "expression": "form a habit",
+        "sense_key": "establish_repeated_behaviour",
+        "meaning_ru": "сформировать привычку"
+      },
+      "decision": "defer_until_expansion",
+      "reason": "Естественный и полезный оборот, но на первом проходе его дополнительная ценность ниже, чем у оставленных get into the habit of и make a habit of. Исключён как близкий третий способ выразить формирование привычки."
+    },
+    {
+      "vocabulary": {
+        "expression": "replace one habit with another",
+        "sense_key": "substitute_habitual_behaviour",
+        "meaning_ru": "заменить одну привычку другой"
+      },
+      "decision": "use_in_examples_not_as_separate_sense",
+      "reason": "Прозрачное применение продуктивной конструкции replace X with Y, а не самостоятельное значение про привычки.",
+      "follow_up": "Конструкцию replace X with Y отобрать отдельно в подходящей функциональной подтеме; владелец пока не назначен. Не добавлять её как новое значение в текущий словарь."
+    }
+  ],
+  "approval_note": "Пользователь утвердил оставшиеся 18 значений; они зафиксированы в registry.json с owning_subtopic_id daily_life.habits. Переносы остаются предложениями, исключения не зарегистрированы. После утверждения создана пробная партия на 5 значений: 15 упражнений и их ID, см. pilot-review.json."
+}

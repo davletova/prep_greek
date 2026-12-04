@@ -1,0 +1,59 @@
+{
+  "subtopic_id": "daily_life.habits",
+  "part": 1,
+  "exercises": [
+    {
+      "id": "sentence_assembly.daily_life.habits.habit_regular_behaviour.p1",
+      "expression": "habit",
+      "sense_key": "regular_behaviour",
+      "meaning_ru": "привычка, регулярно повторяющееся действие",
+      "example": "He has a habit of biting his nails.",
+      "example_ru": "У него есть привычка грызть ногти.",
+      "alternative_examples": [],
+      "distractors": ["to", "bite", "an"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.get_into_the_habit_of_begin_doing_regularly.p1",
+      "expression": "get into the habit of",
+      "sense_key": "begin_doing_regularly",
+      "meaning_ru": "приобрести привычку регулярно что-либо делать",
+      "example": "I got into the habit of walking every day.",
+      "example_ru": "У меня появилась привычка ежедневно ходить пешком.",
+      "alternative_examples": [],
+      "distractors": ["on", "walk", "to"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.stick_to_a_routine_maintain_regular_pattern.p1",
+      "expression": "stick to a routine",
+      "sense_key": "maintain_regular_pattern",
+      "meaning_ru": "придерживаться привычного распорядка",
+      "example": "She sticks to a routine during the week.",
+      "example_ru": "В будни она придерживается привычного распорядка.",
+      "alternative_examples": ["During the week, she sticks to a routine."],
+      "distractors": ["on", "stick", "of"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.break_a_habit_stop_habitual_behaviour.p1",
+      "expression": "break a habit",
+      "sense_key": "stop_habitual_behaviour",
+      "meaning_ru": "избавиться от привычки",
+      "example": "I want to break the habit of snacking.",
+      "example_ru": "Я хочу избавиться от привычки перекусывать.",
+      "alternative_examples": [],
+      "distractors": ["breaking", "snack", "on"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.out_of_habit_because_of_habit_not_deliberate_choice.p1",
+      "expression": "out of habit",
+      "sense_key": "because_of_habit_not_deliberate_choice",
+      "meaning_ru": "по привычке, а не по осознанному решению",
+      "example": "I check that drawer out of habit.",
+      "example_ru": "Я заглядываю в тот ящик по привычке.",
+      "alternative_examples": [
+        "Out of habit, I check that drawer.",
+        "I, out of habit, check that drawer."
+      ],
+      "distractors": ["for", "off", "checking"]
+    }
+  ]
+}

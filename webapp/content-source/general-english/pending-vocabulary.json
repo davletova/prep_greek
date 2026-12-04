@@ -1,0 +1,119 @@
+{
+  "curriculum_id": "general_english",
+  "status": "pending_selection",
+  "source_subtopic_id": "daily_life.habits",
+  "note": "Согласованные направления переноса кандидатов. Это не утверждённые значения и не existing_references. Перед генерацией требуется отбор и аудит в основной подтеме. Ключи неутверждённых значений уточнены там, где прежний ключ необоснованно ограничивал значение привычками.",
+  "proposals": [
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "vocabulary": {
+        "expression": "routine",
+        "sense_key": "usual_sequence_of_activities",
+        "meaning_ru": "привычный порядок регулярно выполняемых действий; распорядок"
+      },
+      "note": "Непосредственное ядро подтемы распорядка."
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "vocabulary": {
+        "expression": "skip",
+        "sense_key": "omit_usual_activity",
+        "meaning_ru": "пропустить обычное или запланированное действие"
+      },
+      "note": "Не только занятие: можно пропустить часть процедуры."
+    },
+    {
+      "owning_subtopic_id": "time.frequency",
+      "vocabulary": {
+        "expression": "every other day",
+        "sense_key": "on_alternate_days",
+        "meaning_ru": "через день"
+      },
+      "note": "Однозначное выражение периодичности."
+    },
+    {
+      "owning_subtopic_id": "time.frequency",
+      "vocabulary": {
+        "expression": "more often than not",
+        "sense_key": "on_most_occasions",
+        "meaning_ru": "чаще всего; в большинстве случаев"
+      },
+      "note": "Не просто часто: речь о большинстве случаев."
+    },
+    {
+      "owning_subtopic_id": "time.frequency",
+      "vocabulary": {
+        "expression": "consistently",
+        "sense_key": "regularly_without_large_variation",
+        "meaning_ru": "стабильно; раз за разом, без заметных отклонений"
+      },
+      "note": "На границе частотности и стабильности; не просто регулярно и не последовательно по порядку."
+    },
+    {
+      "owning_subtopic_id": "personality.patterns",
+      "vocabulary": {
+        "expression": "tend to",
+        "sense_key": "usually_behave_in_particular_way",
+        "meaning_ru": "быть склонным что-либо делать"
+      },
+      "note": "Склонность человека, а не общая закономерность вроде погоды."
+    },
+    {
+      "owning_subtopic_id": "personality.patterns",
+      "vocabulary": {
+        "expression": "without thinking",
+        "sense_key": "automatically_without_conscious_attention",
+        "meaning_ru": "не задумываясь; автоматически"
+      },
+      "note": "Не смешивать с действием без размышления о последствиях."
+    },
+    {
+      "owning_subtopic_id": "change.adaptation",
+      "vocabulary": {
+        "expression": "get used to",
+        "sense_key": "become_accustomed_to",
+        "meaning_ru": "привыкнуть к чему-либо; перестать воспринимать это как непривычное"
+      },
+      "note": "Адаптация, а не приобретение привычки действовать."
+    },
+    {
+      "owning_subtopic_id": "personality.responsibility",
+      "vocabulary": {
+        "expression": "hold yourself accountable",
+        "sense_key": "take_responsibility_for_following_commitments",
+        "meaning_ru": "считать себя ответственным за выполнение взятых обязательств"
+      },
+      "note": "Ответственность перед собой, а не только требовательность к себе."
+    },
+    {
+      "owning_subtopic_id": "cause_effect.causes",
+      "vocabulary": {
+        "expression": "trigger",
+        "sense_key": "event_or_factor_that_prompts_reaction",
+        "meaning_ru": "событие или фактор, запускающий определённую реакцию"
+      },
+      "previous_sense_key": "cue_that_prompts_habitual_behaviour",
+      "note": "Именно существительное. Привычная реакция — частный контекст, а не ограничение значения."
+    },
+    {
+      "owning_subtopic_id": "life_events.self_improvement",
+      "vocabulary": {
+        "expression": "make a conscious effort",
+        "sense_key": "deliberately_exert_effort",
+        "meaning_ru": "сознательно приложить усилия"
+      },
+      "previous_sense_key": "deliberately_try_to_change_automatic_behaviour",
+      "note": "Изменение автоматического поведения не входит в значение самой конструкции."
+    },
+    {
+      "owning_subtopic_id": "life_events.self_improvement",
+      "vocabulary": {
+        "expression": "small steps",
+        "sense_key": "manageable_incremental_steps_towards_goal",
+        "meaning_ru": "небольшие постепенные шаги к цели или изменению"
+      },
+      "previous_sense_key": "manageable_incremental_behaviour_changes",
+      "note": "Полезный переносный оборот, но не специфичный для привычек."
+    }
+  ]
+}

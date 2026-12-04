@@ -1,0 +1,63 @@
+{
+  "subtopic_id": "daily_life.habits",
+  "part": 2,
+  "exercises": [
+    {
+      "id": "sentence_assembly.daily_life.habits.habit_regular_behaviour.p2",
+      "expression": "habit",
+      "sense_key": "regular_behaviour",
+      "meaning_ru": "привычка, регулярно повторяющееся действие",
+      "example": "Her habit of interrupting people annoys everyone at work.",
+      "example_ru": "Её привычка перебивать людей раздражает всех на работе.",
+      "alternative_examples": ["At work, her habit of interrupting people annoys everyone."],
+      "distractors": ["interrupt", "annoy", "on"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.get_into_the_habit_of_begin_doing_regularly.p2",
+      "expression": "get into the habit of",
+      "sense_key": "begin_doing_regularly",
+      "meaning_ru": "приобрести привычку регулярно что-либо делать",
+      "example": "Since moving here, we have got into the habit of cycling.",
+      "example_ru": "С тех пор как мы сюда переехали, у нас появилась привычка ездить на велосипеде.",
+      "alternative_examples": [
+        "We have got into the habit of cycling since moving here.",
+        "We have, since moving here, got into the habit of cycling."
+      ],
+      "distractors": ["on", "cycle", "getting", "has"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.stick_to_a_routine_maintain_regular_pattern.p2",
+      "expression": "stick to a routine",
+      "sense_key": "maintain_regular_pattern",
+      "meaning_ru": "придерживаться привычного распорядка",
+      "example": "Sticking to a routine helps me sleep better when I travel.",
+      "example_ru": "Когда я путешествую, соблюдение привычного распорядка помогает мне лучше спать.",
+      "alternative_examples": ["When I travel, sticking to a routine helps me sleep better."],
+      "distractors": ["on", "help", "stuck", "travels"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.break_a_habit_stop_habitual_behaviour.p2",
+      "expression": "break a habit",
+      "sense_key": "stop_habitual_behaviour",
+      "meaning_ru": "избавиться от привычки",
+      "example": "It took months to break my habit of checking email constantly.",
+      "example_ru": "Мне понадобились месяцы, чтобы избавиться от привычки постоянно проверять электронную почту.",
+      "alternative_examples": ["It took months to break my habit of constantly checking email."],
+      "distractors": ["breaking", "check", "on", "takes"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.out_of_habit_because_of_habit_not_deliberate_choice.p2",
+      "expression": "out of habit",
+      "sense_key": "because_of_habit_not_deliberate_choice",
+      "meaning_ru": "по привычке, а не по осознанному решению",
+      "example": "Out of habit, she reached for glasses she no longer needed.",
+      "example_ru": "Она по привычке потянулась за очками, которые ей уже не были нужны.",
+      "alternative_examples": [
+        "She reached out of habit for glasses she no longer needed.",
+        "She, out of habit, reached for glasses she no longer needed.",
+        "She reached for glasses she no longer needed, out of habit."
+      ],
+      "distractors": ["off", "reach", "need", "to"]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "task": "generate_sentence_assembly",
+  "scope": "subtopic",
+  "next_subtopic_id": "daily_life.habits",
+  "remaining_senses_or_subtopics": [
+    "make a habit of",
+    "keep up",
+    "cut down on",
+    "give up",
+    "fall back into old habits",
+    "slip into the habit of",
+    "second nature",
+    "creature of habit",
+    "used to",
+    "self-discipline",
+    "willpower",
+    "resist temptation",
+    "give in to"
+  ],
+  "stage": "pilot_5_senses_generated_mechanically_checked_independent_review_pending_before_continuation"
+}

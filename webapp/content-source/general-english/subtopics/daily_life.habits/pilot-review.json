@@ -1,0 +1,97 @@
+{
+  "subtopic_id": "daily_life.habits",
+  "batch_id": "pilot-01",
+  "status": "mechanically_checked_independent_language_review_pending",
+  "expressions": [
+    "habit",
+    "get into the habit of",
+    "stick to a routine",
+    "break a habit",
+    "out of habit"
+  ],
+  "package_paths": ["parts/1.json", "parts/2.json", "parts/3.json"],
+  "exercise_count": 15,
+  "completeness_report": {
+    "approved_sense_count": 18,
+    "batch_sense_count": 5,
+    "remaining_sense_count": 13,
+    "expected_exercises_for_complete_subtopic": 54,
+    "remaining_exercise_count": 39,
+    "parts": [
+      {
+        "part": 1,
+        "exercise_count": 5,
+        "expected_complete_count": 18,
+        "complete": false,
+        "word_count_range": [7, 9],
+        "distractor_count_range": [3, 3]
+      },
+      {
+        "part": 2,
+        "exercise_count": 5,
+        "expected_complete_count": 18,
+        "complete": false,
+        "word_count_range": [9, 11],
+        "distractor_count_range": [3, 4]
+      },
+      {
+        "part": 3,
+        "exercise_count": 5,
+        "expected_complete_count": 18,
+        "complete": false,
+        "word_count_range": [12, 13],
+        "distractor_count_range": [4, 4]
+      }
+    ],
+    "batch_has_identical_sense_sets_in_three_parts": true,
+    "published": false,
+    "preview_available": false,
+    "preview_status": "pilot",
+    "preview_path": "webapp/public/content/en/practice/sentence_assembly/",
+    "publication_note": "Подготовлены исходники пробной партии; публичные пакеты, каталог и экран подключаются отдельно. Готовая проверенная подтема не опубликована."
+  },
+  "mechanical_validation": {
+    "test_path": "../../../../src/schemas/sentence-assembly-content.test.ts",
+    "tokenizer_path": "../../../../src/lib/exercises/sentence-assembly-text.ts",
+    "checks": [
+      "Точная схема пакетов и восемь полей каждого упражнения.",
+      "Совпадение expression, sense_key и meaning_ru с утверждённым реестром; по одному заданию на значение в каждой части.",
+      "15 уникальных стабильных ID зарегистрированы; основной словарь из 18 значений не изменён.",
+      "Предложения содержат 6–14 токенов, лишние слова — 2–6 отдельных токенов; дублирующихся лишних слов и пересечений с основным ответом нет.",
+      "Нет сокращений в английских предложениях пробной партии; повторяющиеся слова учитываются независимо.",
+      "Альтернативы отличаются после нормализации, не дублируют основной ответ и собираются из доступного мультимножества токенов.",
+      "Основные предложения не повторяются; для каждого значения создано три разных примера."
+    ],
+    "limits": [
+      "Автоматические проверки не подтверждают естественность английского, точность перевода и отсутствие всех смысловых неоднозначностей.",
+      "Проверка сокращений эвристическая; полисемичные формы с апострофом требуют языкового контроля.",
+      "Близость шаблонов проверяется редакторски, а не только сравнением строк."
+    ]
+  },
+  "language_review": {
+    "author_self_review_completed": true,
+    "independent_review_completed": false,
+    "notes": [
+      "habit: грызть ногти; перебивать коллег; оставлять двери незапертыми. Сложность возрастает от простого настоящего времени к конструкции с despite и present perfect.",
+      "get into the habit of: ходьба; велосипед после переезда; вопрос о проверке цен. Использован британский вариант have got, без смешения с американским gotten.",
+      "stick to a routine: распорядок в будни; сон в поездках; меняющиеся рабочие часы. Есть формы sticks, sticking и stick; в третьей части два независимых блока to.",
+      "break a habit: перекусы; постоянная проверка почты; изменение обстановки. Контексты и синтаксические конструкции различаются, число слов растёт.",
+      "out of habit: старое место хранения; больше не нужные очки; дорога к прежнему дому. Обстоятельство допускает несколько естественных позиций.",
+      "После выбора лишних слов выполнен повторный поиск альтернатив. Избегаем with в заданиях на stick to, in в заданиях на get into и from в заданиях на out of habit: они могут дать корректный вариант вместо ошибки.",
+      "В части 2 для habit удалена альтернатива Her habit of interrupting people at work annoys everyone: она привязывает at work к перебиванию людей, а не к тем, кого раздражает привычка. Сохранена At work, her habit of interrupting people annoys everyone как естественное прочтение русского задания.",
+      "В части 2 для stick to a routine удалена альтернатива Sticking to a routine when I travel helps me sleep better: она может связывать when I travel только с соблюдением распорядка. Оставлена When I travel, sticking to a routine helps me sleep better. Корректная грамматика сама по себе не гарантирует смысловую эквивалентность.",
+      "Применены редакторские замечания: walking daily заменено на walking every day; теперь в предложении 9 токенов, предпочтительный диапазон части 1 сохранён. Альтернатива с daily удалена, поскольку такого блока больше нет; every day нельзя переносить в начало без изменения смысла приобретения привычки.",
+      "В части 2 checking emails заменено на checking email, в том числе в альтернативе. В части 3 перевод my working hours vary уточнён до «мой рабочий график меняется». После правок альтернативы повторно просмотрены, ID и лишние слова сохранены.",
+      "Добавлены четыре предложенные альтернативы: вводное since moving here между have и got в части 2; вводное despite several reminders перед has not changed в части 3; ещё две позиции out of habit в части 3. Все варианты собираются из имеющихся блоков.",
+      "Предложенный вариант I got into the habit of daily walking не добавлен: после предыдущей правки в наборе нет блока daily, вместо него every и day.",
+      "Предложенный вариант Before making a purchase, have you got into the habit of checking prices? не добавлен при строгом критерии смысловой эквивалентности: начальное обстоятельство допускает связь с приобретением привычки до покупки, а не с регулярной проверкой цен перед покупкой. Это редакторское решение о неоднозначности, не утверждение о неграмматичности предложения."
+    ]
+  },
+  "issues": [],
+  "warnings": [
+    "Это пробная партия на 5 из 18 значений, не полный банк и не готовые к публикации части.",
+    "Независимая языковая проверка ещё не выполнена; issues отражает только выявленные проблемы, а не гарантию их отсутствия.",
+    "Список альтернатив не объявляется исчерпывающим. Правдоподобные неучтённые ответы требуют пересмотра, а не автоматического вывода о плохом английском.",
+    "Внешние справочные или корпусные источники не предоставлены."
+  ]
+}

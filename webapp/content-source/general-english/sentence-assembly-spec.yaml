@@ -1,0 +1,4903 @@
+# General English — curriculum and Sentence Assembly generation specification
+# Version 2.0.0 | UTF-8 YAML | Curriculum only; no generated exercises.
+# Supply this file and an explicit workflow task.
+
+schema_version: 2.0.0
+curriculum:
+  id: general_english
+  title: 'General English: Active Vocabulary'
+  purpose: Reusable curriculum and execution specification for Sentence Assembly (Russian to English). No generated
+    exercise bank is included.
+  learner:
+    native_language: ru
+    current_level: B1–B2
+    target_level: confident B2–C1
+    goal: Recall and use precise, natural English in everyday conversations without unnecessary circumlocution.
+      Close gaps in common concrete and abstract vocabulary.
+    professional_context: Backend engineer (Go); specialist technical and interview English are separate curricula.
+  languages:
+    curriculum: en
+    example: en
+    example_ru: ru
+    meaning_ru: ru
+    target_english: neutral contemporary international English
+    regional_variants: Use standard UK or US English consistently within each sentence; avoid regional distractors
+      that are valid spellings or synonyms.
+  scope:
+    included:
+    - everyday spoken English
+    - practical written interactions
+    - general workplace English
+    - concrete vocabulary
+    - abstract vocabulary
+    - conversation and discourse patterns
+    excluded:
+    - specialist Go/backend terminology
+    - dedicated technical interview preparation
+    - listening exercises
+    - rare literary or archaic vocabulary unless highly useful
+  hierarchy:
+  - domain
+  - block
+  - group
+  - topic
+  - subtopic
+  - part
+  - exercise
+  notes:
+  - Blocks and groups organise navigation; subtopic is the atomic coverage and generation unit.
+  - Each subtopic has one approved vocabulary-sense inventory shared by three parts. Vocabulary sense is the learning
+    identity, not an additional navigation level.
+  - coverage_aspects and seed_examples guide generation; they are not lessons, exhaustive lists, or mandatory items.
+  - The taxonomy is a proposed coverage map, not an official CEFR inventory or exhaustive description of English.
+  counts:
+    domains: 1
+    blocks: 2
+    groups: 8
+    topics: 37
+    subtopics: 296
+    thematic_topics: 24
+    thematic_subtopics: 196
+    functional_core_topics: 13
+    functional_core_subtopics: 100
+    parts_per_subtopic: 3
+    total_parts: 888
+  blocks:
+    thematic:
+      title: Thematic Vocabulary
+      study_time_target_percent: 50
+      groups:
+      - everyday_life
+      - people_relationships
+      - work_education_leisure
+      - travel_services
+      - society_environment
+    functional_core:
+      title: Functional & Core Vocabulary
+      study_time_target_percent: 50
+      groups:
+      - perception_description
+      - actions_changes_problem_solving
+      - thinking_communication
+  priority_definitions:
+    P0: 'Highest initial priority: high-transfer vocabulary and common active-recall gaps.'
+    P1: 'High priority: practical life and common communication.'
+    P2: 'Expansion: broader situations and interests; promote any personally relevant or high-frequency gap.'
+  groups:
+    everyday_life:
+      title: Everyday Life
+      block: thematic
+    people_relationships:
+      title: People & Relationships
+      block: thematic
+    work_education_leisure:
+      title: Work, Education & Leisure
+      block: thematic
+    travel_services:
+      title: Travel & Services
+      block: thematic
+    society_environment:
+      title: Society & Environment
+      block: thematic
+    perception_description:
+      title: Perception & Description
+      block: functional_core
+    actions_changes_problem_solving:
+      title: Actions, Changes & Problem-Solving
+      block: functional_core
+    thinking_communication:
+      title: Thinking & Communication
+      block: functional_core
+generation_policy:
+  level_mix_percent:
+    A2: 10
+    B1: 25
+    B2: 45
+    C1: 20
+    note: Soft global guidance only; not a per-subtopic quota or output field. A1 only for diagnosed gaps. CEFR
+      estimates are provisional.
+  vocabulary_types:
+    noun: obstacle
+    verb: hesitate
+    adjective: reluctant
+    adverb: barely
+    phrasal_verb: put off
+    collocation: raise a concern
+    fixed_expression: in the long run
+    idiom: be on the same page
+    sentence_pattern: It turned out that ...
+    discourse_marker: in other words
+  type_mix_percent:
+    single_words: 40
+    collocation: 25
+    phrasal_verb: 15
+    fixed_expression: 10
+    sentence_pattern_and_discourse_marker: 7
+    idiom: 3
+    note: Soft global guidance only; not a per-subtopic quota or output field.
+  selection_rules:
+  - Prefer frequent, broadly useful, natural contemporary English; include ordinary concrete nouns and verbs as
+    well as lexical chunks.
+  - Prioritise items that help the learner express a thought more precisely, not merely more formally or elaborately.
+  - Cover different communicative situations, parts of speech and meanings within the requested subtopic; consult
+    coverage_aspects and existing inventory.
+  - Prefer common senses, collocations and productive patterns over rare meanings, niche jargon, idioms or lists
+    of near-synonyms.
+  - Use seed_examples to infer scope and style; do not copy mechanically or assign levels by analogy.
+  - Do not require the learner to know several unfamiliar non-target words to understand an example or exercise.
+  - Use neutral and conversational English; avoid register-specific material unless it has clear practical value.
+    Do not output register labels.
+  - Use reference evidence if supplied; otherwise treat usefulness and CEFR as estimates, not verified frequency
+    rankings. Do not output CEFR or type fields.
+  coverage_review:
+    statuses:
+    - unstarted
+    - partial
+    - reviewed
+    - needs_expansion
+    criteria:
+    - All major aspects addressed by new approved items or existing references
+    - High-value common senses and natural usage patterns included
+    - Concrete and abstract items and diverse lexical forms represented where appropriate
+    - No obvious valuable omissions or low-utility padding
+    rule: Audit independently after candidate selection and deduplication. Report gaps, skipped aspects and reasons;
+      do not claim exhaustive coverage.
+  quantity_policy:
+    range_unit: unique canonical expression + meaning (sense_key), not exercise count
+    recommended_range: Use the individual recommended_vocabulary_range as a soft planning estimate. It is not a
+      mandatory minimum or maximum. These ranges are editorial estimates, not measured frequencies or verified inventories.
+    rules:
+    - Do not pad with rare, artificial or redundant items to reach a minimum.
+    - Do not omit useful items because a maximum has been reached.
+    - Cover all relevant aspects; account for overlaps with other subtopics.
+    - Stop when no substantial high-value gaps remain; do not claim exhaustive coverage.
+    - Exactly three exercises per approved sense, one in each part.
+    - 'Typical subtopics: roughly 21–195 exercises; exceptional cases may be larger or smaller.'
+    long_term_planning_estimate_exercises:
+    - 15000
+    - 25000
+    estimate_note: Rough post-deduplication planning target, not a required total.
+  vocabulary_tiers:
+    kind: optional cumulative generation milestones, not CEFR or exercise metadata
+    essential: 1500
+    core: 3000
+    extended: 5000
+    advanced: 8000+
+    rule: Prioritise useful vocabulary across all subtopics before deep expansion. For tier expansion, add the same
+      new senses to all three parts and preserve existing IDs and content.
+  deduplication:
+    identity:
+    - expression
+    - sense_key
+    scope: Global vocabulary inventory across topics and subtopics; this is not uniqueness of exercise expressions.
+    rules:
+    - Canonicalise expression (case, whitespace, inflection, standard spelling and placeholders) and reuse stable
+      sense_key for the same meaning.
+    - Review semantic near-duplicates and alternate sense_key spellings; do not merge distinct practical senses
+      or distinct useful synonyms.
+    - Each vocabulary sense has one primary owning subtopic by default. If another subtopic needs it, report an
+      existing reference for coverage rather than regenerating its three tasks. Optional cross-subtopic references
+      are external metadata, not exercise fields.
+    - Maintain a persistent registry of approved senses and exercise IDs. Supply relevant global matches or a complete
+      registry at each selection/validation step. If registry is unavailable, state that global deduplication is
+      unverified; never invent existing IDs.
+    - A phrase may coexist with a component word only if its learning value is distinct.
+sentence_assembly:
+  task: Assemble a natural English translation of example_ru using shuffled English word tiles.
+  scope: This specification generates Sentence Assembly only. Other exercise types are separate future specifications.
+  exercise_contract:
+    additional_fields_allowed: false
+    required_fields:
+      id:
+        type: string
+        description: Globally unique stable exercise identifier; assigned or validated by the application.
+      expression:
+        type: string
+        description: Canonical English target word or expression.
+      sense_key:
+        type: string
+        description: Stable short English identifier for its specific meaning.
+      meaning_ru:
+        type: string
+        description: Natural Russian translation of the target sense.
+      example:
+        type: string
+        description: Canonical complete English answer and source of correct word tiles.
+      example_ru:
+        type: string
+        description: Natural Russian translation of example; visible exercise prompt.
+      alternative_examples:
+        type: array
+        items: string
+        description: Other acceptable complete English sentences constructible from the available tiles; empty if
+          none.
+      distractors:
+        type: array
+        items: string
+        description: Extra English word tiles designed to elicit plausible errors.
+    id_policy: Use stable globally unique identifiers; a suggested deterministic format is sentence_assembly.<subtopic_id>.<stable_sense_slug>.p<part>.
+      Resolve slug collisions in the registry and preserve IDs on revisions. The application may assign its own
+      IDs.
+  parts:
+    count: 3
+    examples_per_vocabulary_sense: 3
+    same_inventory: Exactly one exercise per approved expression + sense_key in each part, with identical expression,
+      sense_key and meaning_ru across all three. No additional or missing senses. IDs and example sentences differ.
+    progression:
+      1:
+        title: Introduction
+        preferred_words:
+        - 6
+        - 9
+        preferred_distractors:
+        - 2
+        - 3
+        guidance: Clear context and relatively simple grammar; use familiar supporting vocabulary.
+      2:
+        title: Reinforcement
+        preferred_words:
+        - 8
+        - 12
+        preferred_distractors:
+        - 3
+        - 4
+        guidance: Different context and more varied grammar or collocations.
+      3:
+        title: Consolidation
+        preferred_words:
+        - 10
+        - 14
+        preferred_distractors:
+        - 4
+        - 6
+        guidance: More demanding natural structures and less predictable context; avoid unnecessary complexity.
+    progression_rule: Preferred per-part ranges are soft; hard global ranges still apply. Difficulty should increase
+      naturally across parts without forcing difficult grammar or obscure supporting vocabulary.
+    order: Randomise exercise order independently for each part at runtime. Stored order is not a teaching requirement.
+    contexts: Vary everyday situations, grammatical forms and collocations across the three examples. Context may
+      extend outside the owning subtopic; keep the exact target sense. Do not merely replace a name or noun in a
+      repeated template.
+  sentence_rules:
+    word_count:
+      min: 6
+      max: 14
+    contractions: prohibited; use full forms in canonical and alternative English sentences
+    rules:
+    - Use a complete natural English sentence that actually demonstrates the target meaning. Inflection and separable
+      phrasal verbs are allowed.
+    - Use common, accessible supporting vocabulary and natural modern spoken or practical English.
+    - Vary sentence starts, structures, subjects, tenses and contexts across the bank.
+    - Provide an accurate natural Russian translation preserving meaning, tense, modality, polarity, participants
+      and relevant nuance; do not force word-for-word Russian.
+    - Avoid ambiguous pronouns and vague prompts when they would create multiple substantially different translations.
+    - Avoid forms that are difficult to tokenise reliably; punctuation is not a separate word tile.
+  distractor_rules:
+    count:
+      min: 2
+      max: 6
+    format: Individual English word tokens only, not phrases or punctuation; no contractions.
+    selection: Choose dynamically based on sentence length, part difficulty and plausible mistakes of a Russian-speaking
+      learner. Quality takes priority over filling the preferred per-part count.
+    error_categories:
+    - wrong verb form or tense
+    - wrong auxiliary or modal
+    - wrong preposition or phrasal verb particle
+    - wrong article or determiner
+    - wrong collocation or confusable word
+    - literal Russian transfer or redundant word
+    - wrong agreement, number or countability
+    - wrong part of speech or word formation
+    rules:
+    - Each distractor should tempt a plausible mistake in this particular sentence; do not use random unrelated
+      words.
+    - Prefer valid English word forms, even when their use would be wrong in context; avoid artificial misspellings.
+    - Avoid duplicate distractors and avoid words already present in example by default; allow an extra occurrence
+      only when it represents a plausible repetition error.
+    - Do not intentionally provide an equally valid synonym or alternate translation as a distractor. If a valid
+      alternative unexpectedly exists, replace the distractor if practical or list the alternative when it preserves
+      the target sense.
+    - Do not output rationales or mistake categories as additional exercise fields.
+  alternatives:
+    generation_order: Find alternatives only after example, example_ru and distractors are final. Recompute whenever
+      any of those changes.
+    rules:
+    - List only complete, natural, grammatical sentences expressing the same Russian prompt and retaining the target
+      expression in the same sense.
+    - Each alternative must be constructible from the multiset of word tiles in example plus distractors; no tile
+      may be consumed more times than available.
+    - Accept genuine equivalent word order changes, including standard natural adverb placement, where meaning is
+      unchanged.
+    - Alternatives may use extra tiles if valid and target-preserving, but do not deliberately construct distractors
+      to create such alternatives.
+    - Do not add punctuation-only or case-only duplicates, the canonical example itself, or variants with different
+      meaning.
+    - Return an empty array when none are found; no minimum or fixed maximum number of alternatives.
+    - A plausible correct translation without the target expression is a design ambiguity; revise example_ru or
+      distractors rather than accepting it as evidence of target learning.
+    - Search deliberately for alternatives, but never claim the list is exhaustive. Flag plausible unlisted submissions
+      for review rather than describing them as bad English.
+  runtime:
+    prompt: Display example_ru; keep example, expression and answer lists hidden during the attempt unless a separate
+      hint feature is implemented.
+    tiles: Tokenise example and append distractors, then shuffle. Preserve multiplicity; duplicate words are separate
+      tile instances. Learner may leave distractors unused.
+    matching: Accept example or any alternative_examples after normalisation. No live LLM call is required for known
+      answers; unlisted plausible answers can be flagged for later review.
+    normalisation: Use one shared deterministic tokenizer for generation checks, tile creation and comparison. Case-fold,
+      trim, normalise whitespace and ignore ordinary sentence punctuation; preserve word-internal apostrophes and
+      hyphens and normalise typographic variants consistently. Do not remove meaningful word boundaries.
+    scoring_limit: Successful tile assembly is supported written production, not proof of spontaneous speech or
+      unaided active recall.
+workflow:
+  execution_scope:
+    subtopic: Recommended default. Complete the selected subtopic in stages, not the whole curriculum.
+    topic: Process every subtopic belonging to the selected topic in the declared order; keep a distinct vocabulary
+      inventory and three separate part packages per subtopic. A topic request is a logical step, not a requirement
+      to fit every exercise into one response.
+    rules:
+    - Never generate content outside requested scope or all 296 subtopics at once.
+    - If a request cannot fit within the response budget, return complete validated-size batches plus a continuation
+      checkpoint; never truncate JSON or silently skip senses.
+    - Resume using caller-supplied state and approved inventory. Do not rely on model memory across requests.
+    - Freeze the approved vocabulary inventory before generating exercises; never introduce new senses during sentence
+      generation.
+    - Do not start generation merely because this file is supplied; execute only an explicit task request.
+  stages:
+  - Analyse selected subtopic and coverage aspects; generate useful vocabulary candidates without exercises.
+  - Deduplicate against the global registry; report cross-subtopic references separately.
+  - Audit coverage, add missing high-value senses and approve the final inventory.
+  - Generate exercises in batches of 5–10 approved senses (15–30 exercises total), each batch covering all three
+    parts for those senses.
+  - Validate mechanically and with a separate language review; revise failed exercises, preserving IDs where appropriate.
+  - Merge validated partial packages by subtopic and part, confirm identical sense sets and publish only complete
+    parts after cross-part validation.
+  vocabulary_inventory_contract:
+    note: Intermediate manifest, not extra fields in the final exercises. One entry per approved sense, owning subtopic
+      supplied by the enclosing package.
+    required_fields:
+    - expression
+    - sense_key
+    - meaning_ru
+    optional_metadata: Coverage audit and reference links are external reports, not exercise fields.
+  package_contract:
+    required_fields:
+      subtopic_id: Exact curriculum subtopic ID.
+      part: Integer 1, 2 or 3.
+      exercises: Array of exercise objects with exactly the eight required fields.
+    rule: A package can be a partial generation batch until all approved senses are present. No part or subtopic
+      field inside an exercise.
+  tasks:
+    select_vocabulary:
+      inputs:
+      - scope
+      - subtopic_id_or_topic_id
+      - global_registry_or_matches
+      - optional_tier
+      - optional_learner_gaps
+      - optional_reference_data
+      output_fields:
+      - inventories
+      - existing_references
+      - coverage_report
+      - warnings
+      - checkpoint
+    audit_vocabulary:
+      inputs:
+      - scope
+      - subtopic_id_or_topic_id
+      - candidate_inventories
+      - global_registry_or_matches
+      output_fields:
+      - revised_inventories
+      - existing_references
+      - coverage_report
+      - warnings
+      - checkpoint
+    generate_sentence_assembly:
+      inputs:
+      - scope
+      - subtopic_id_or_topic_id
+      - approved_inventories
+      - existing_exercise_ids
+      - optional_checkpoint
+      - optional_batch_size
+      output_fields:
+      - packages
+      - warnings
+      - checkpoint
+    validate_sentence_assembly:
+      inputs:
+      - scope
+      - approved_inventories
+      - packages
+      - existing_exercise_ids
+      - optional_existing_packages
+      output_fields:
+      - accepted_ids
+      - issues
+      - revised_exercises
+      - completeness_report
+      - warnings
+      - checkpoint
+  output_contract:
+    format: Valid JSON only for task results. Use the specified output fields; empty arrays for absent collections;
+      no invented external references or IDs.
+    inventories: Array of objects with subtopic_id and vocabulary (array of the three-field vocabulary inventory
+      records).
+    existing_references: Array of records identifying existing expression, sense_key, owning_subtopic_id and requested_subtopic_id;
+      only when supported by registry.
+    packages: Array of package objects with subtopic_id, part and exercises. For a batch generate three packages
+      per subtopic represented.
+    checkpoint: Null if task complete; otherwise object with task, scope, next_subtopic_id, remaining_senses_or_subtopics
+      and relevant stage. Caller persists approved inventories, completed packages, registry and checkpoint.
+    warnings: Array of strings for missing registry, estimates, coverage limitations or other unresolved issues.
+    validation_issues: Each issue identifies exercise ID or subtopic and part, violated rule and suggested fix;
+      report outside exercise objects.
+  example_requests:
+  - task: select_vocabulary
+    scope: subtopic
+    subtopic_id: daily_life.habits
+    global_registry: []
+    tier: essential
+  - task: select_vocabulary
+    scope: topic
+    topic_id: daily_life
+    global_registry: []
+  - task: generate_sentence_assembly
+    scope: subtopic
+    subtopic_id: daily_life.habits
+    approved_inventories: PROVIDED_BY_CALLER
+    batch_size: 10
+  - task: validate_sentence_assembly
+    scope: subtopic
+    subtopic_id: daily_life.habits
+    approved_inventories: PROVIDED_BY_CALLER
+    packages: PROVIDED_BY_CALLER
+  request_note: Example requests are templates only. Empty registry is valid only for a new empty inventory. Replace
+    placeholders with actual data and send checkpoint when resuming.
+validation:
+  mechanical_checks:
+  - Valid JSON and exact eight-field exercise schema; no obsolete fields.
+  - Nonempty string fields; arrays of nonempty strings; alternative_examples may be empty.
+  - Valid subtopic ID and part number on package; unique exercise IDs across all parts and registry (except explicit
+    revisions).
+  - Canonical examples contain 6–14 word tokens; distractors contain 2–6 single word tokens; no contractions.
+  - Alternatives are unique after normalisation, differ from canonical answer and are constructible from the available
+    multiset.
+  - Compare approved expression + sense_key sets across three parts; exactly one per sense per part, identical meaning_ru,
+    three distinct examples; no missing or extra items.
+  - Detect exact and near duplicate sentences; manually or semantically review template similarity.
+  language_review:
+  - Target sense and grammatical usage are correct; canonical sentence and alternatives are natural.
+  - Russian prompt is accurate, natural and sufficiently specific; meaning_ru matches approved sense.
+  - Distractors are plausible context-specific errors, not random filler; check for inadvertently valid non-target
+    translations.
+  - Search for additional natural alternative answers; revise ambiguities and regenerate alternative list after
+    revisions.
+  - Three examples differ meaningfully and exhibit appropriate gradual difficulty progression.
+  - Ensure no unnecessary obscure supporting vocabulary or artificial sentences.
+  publish_rule: Do not label incomplete or unvalidated content as finished. Report outstanding issues and audit
+    coverage limitations. Review or regenerate failed items before publication.
+topics:
+- id: daily_life
+  number: 1
+  title: Daily Life & Routines
+  block: thematic
+  group: everyday_life
+  priority: P0
+  subtopics:
+  - id: daily_life.routines
+    title: Daily routines
+    coverage_aspects:
+    - daily sequence
+    - recurring tasks
+    - everyday disruptions
+    seed_examples:
+    - go about your day
+    - get ready
+    - get on with your day
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: daily_life.morning_evening
+    title: Morning and evening activities
+    coverage_aspects:
+    - waking
+    - getting ready
+    - winding down
+    seed_examples:
+    - sleep in
+    - hit snooze
+    - wind down
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: daily_life.habits
+    title: Habits
+    coverage_aspects:
+    - formation
+    - maintenance
+    - breaking habits
+    - self-discipline
+    - frequency
+    - behaviour change
+    seed_examples:
+    - get into the habit of
+    - stick to a routine
+    - break a habit
+    - fall back into old habits
+    - get used to
+    - resist temptation
+    - out of habit
+    recommended_vocabulary_range:
+      min: 25
+      max: 40
+  - id: daily_life.time_management
+    title: Time management
+    coverage_aspects:
+    - scheduling
+    - punctuality
+    - time allocation
+    - competing demands
+    seed_examples:
+    - make time for
+    - be pressed for time
+    - lose track of time
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: daily_life.household_chores
+    title: Household chores
+    coverage_aspects:
+    - laundry
+    - dishes
+    - tidying
+    - sharing tasks
+    seed_examples:
+    - hang out the washing
+    - do the dishes
+    - take out the rubbish
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: daily_life.errands
+    title: Errands
+    coverage_aspects:
+    - small tasks
+    - collecting items
+    - practical arrangements
+    - appointments and everyday services
+    seed_examples:
+    - run errands
+    - pick up a parcel
+    - drop something off
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: daily_life.productivity
+    title: Productivity
+    coverage_aspects:
+    - focus
+    - procrastination
+    - workload
+    - efficiency
+    seed_examples:
+    - get things done
+    - put off
+    - stay on track
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: daily_life.rest_relaxation
+    title: Rest and relaxation
+    coverage_aspects:
+    - recharging
+    - leisure
+    - breaks
+    - switching off
+    seed_examples:
+    - take a breather
+    - unwind
+    - put your feet up
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+- id: home
+  number: 2
+  title: Home & Accommodation
+  block: thematic
+  group: everyday_life
+  priority: P1
+  subtopics:
+  - id: home.rooms_furniture
+    title: Rooms and furniture
+    coverage_aspects:
+    - rooms
+    - furnishings
+    - fixtures
+    - arrangement
+    - common household objects
+    seed_examples:
+    - chest of drawers
+    - bedside table
+    - storage space
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: home.appliances
+    title: Household appliances
+    coverage_aspects:
+    - devices
+    - operation
+    - common faults
+    seed_examples:
+    - kettle
+    - tumble dryer
+    - plug something in
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: home.renting_moving
+    title: Renting and moving
+    coverage_aspects:
+    - tenancy
+    - deposits
+    - moving belongings
+    - housing search
+    seed_examples:
+    - security deposit
+    - move in
+    - give notice
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: home.repairs_maintenance
+    title: Repairs and maintenance
+    coverage_aspects:
+    - faults
+    - tools
+    - repairs
+    - maintenance
+    seed_examples:
+    - leak
+    - tighten a screw
+    - wear out
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: home.cleaning
+    title: Cleaning
+    coverage_aspects:
+    - surfaces
+    - dirt
+    - cleaning equipment
+    - waste
+    seed_examples:
+    - wipe down
+    - scrub
+    - get rid of clutter
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: home.neighbourhood
+    title: Neighbourhood
+    coverage_aspects:
+    - amenities
+    - neighbours
+    - accessibility
+    - local conditions
+    seed_examples:
+    - within walking distance
+    - residential area
+    - noisy neighbours
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: home.living_conditions
+    title: Comfort and living conditions
+    coverage_aspects:
+    - space
+    - temperature
+    - light
+    - insulation
+    seed_examples:
+    - cramped
+    - draughty
+    - well-lit
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: food
+  number: 3
+  title: Food & Cooking
+  block: thematic
+  group: everyday_life
+  priority: P1
+  subtopics:
+  - id: food.ingredients
+    title: Ingredients
+    coverage_aspects:
+    - food groups
+    - ingredients
+    - quantities
+    - substitutes
+    - common food names
+    seed_examples:
+    - seasoning
+    - a clove of garlic
+    - a pinch of salt
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: food.cooking_methods
+    title: Cooking methods
+    coverage_aspects:
+    - preparation
+    - heat
+    - utensils
+    - cooking results
+    seed_examples:
+    - simmer
+    - chop
+    - stir-fry
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: food.taste_texture
+    title: Taste and texture
+    coverage_aspects:
+    - flavour
+    - consistency
+    - freshness
+    - doneness
+    seed_examples:
+    - bland
+    - tangy
+    - chewy
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: food.eating_habits
+    title: Eating habits
+    coverage_aspects:
+    - meal timing
+    - portions
+    - snacking
+    - appetite
+    seed_examples:
+    - skip a meal
+    - grab a bite
+    - eat out
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: food.restaurants
+    title: Restaurants
+    coverage_aspects:
+    - service
+    - seating
+    - menu
+    - bill
+    seed_examples:
+    - book a table
+    - split the bill
+    - service charge
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: food.ordering_food
+    title: Ordering food
+    coverage_aspects:
+    - requests
+    - customisation
+    - takeaway
+    - dietary restrictions
+    seed_examples:
+    - order a side
+    - on the side
+    - leave out
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: food.preferences
+    title: Food preferences
+    coverage_aspects:
+    - likes
+    - dislikes
+    - tolerance
+    - dietary choices
+    seed_examples:
+    - be keen on
+    - have a sweet tooth
+    - be allergic to
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: food.storage
+    title: Food storage
+    coverage_aspects:
+    - freshness
+    - expiration
+    - leftovers
+    - refrigeration
+    seed_examples:
+    - go off
+    - leftovers
+    - shelf life
+    recommended_vocabulary_range:
+      min: 7
+      max: 12
+- id: shopping
+  number: 4
+  title: Shopping & Consumer Experience
+  block: thematic
+  group: everyday_life
+  priority: P1
+  subtopics:
+  - id: shopping.choosing_products
+    title: Choosing products
+    coverage_aspects:
+    - comparison
+    - suitability
+    - features
+    - reviews
+    seed_examples:
+    - shop around
+    - narrow down your options
+    - fit the bill
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: shopping.prices_discounts
+    title: Prices and discounts
+    coverage_aspects:
+    - affordability
+    - deals
+    - pricing
+    - value
+    seed_examples:
+    - good value for money
+    - on sale
+    - overpriced
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: shopping.purchases
+    title: Making purchases
+    coverage_aspects:
+    - payment
+    - availability
+    - checkout
+    - receipts
+    seed_examples:
+    - out of stock
+    - make a purchase
+    - receipt
+    recommended_vocabulary_range:
+      min: 20
+      max: 30
+  - id: shopping.online_shopping
+    title: Online shopping
+    coverage_aspects:
+    - orders
+    - delivery
+    - tracking
+    - checkout
+    seed_examples:
+    - place an order
+    - shipping costs
+    - track a parcel
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: shopping.returns_refunds
+    title: Returns and refunds
+    coverage_aspects:
+    - returns
+    - exchanges
+    - warranty
+    - refunds
+    seed_examples:
+    - get a refund
+    - exchange an item
+    - return policy
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: shopping.quality
+    title: Product quality
+    coverage_aspects:
+    - durability
+    - defects
+    - reliability
+    - workmanship
+    seed_examples:
+    - flimsy
+    - faulty
+    - built to last
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: shopping.complaints
+    title: Complaints
+    coverage_aspects:
+    - dissatisfaction
+    - reporting
+    - resolution
+    - escalation
+    seed_examples:
+    - make a complaint
+    - defective item
+    - resolve a complaint
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: shopping.sizes_measurements
+    title: Sizes and measurements
+    coverage_aspects:
+    - dimensions
+    - fit
+    - units
+    - adjustments
+    seed_examples:
+    - true to size
+    - waist measurement
+    - run small
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+- id: money
+  number: 5
+  title: Money & Personal Finance
+  block: thematic
+  group: everyday_life
+  priority: P1
+  subtopics:
+  - id: money.income_expenses
+    title: Income and expenses
+    coverage_aspects:
+    - earnings
+    - bills
+    - recurring costs
+    - cash flow
+    seed_examples:
+    - living expenses
+    - disposable income
+    - cover expenses
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: money.saving
+    title: Saving
+    coverage_aspects:
+    - saving goals
+    - reserves
+    - spending restraint
+    seed_examples:
+    - set money aside
+    - build up savings
+    - dip into savings
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: money.budgeting
+    title: Budgeting
+    coverage_aspects:
+    - spending plans
+    - limits
+    - trade-offs
+    - tracking
+    seed_examples:
+    - stick to a budget
+    - make ends meet
+    - cut back on spending
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: money.banking
+    title: Banking
+    coverage_aspects:
+    - accounts
+    - deposits
+    - withdrawals
+    - fees
+    seed_examples:
+    - bank statement
+    - withdraw cash
+    - overdraft
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: money.payments
+    title: Payments
+    coverage_aspects:
+    - payment methods
+    - instalments
+    - charges
+    - transfers
+    seed_examples:
+    - direct debit
+    - make a payment
+    - pay in instalments
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: money.borrowing_lending
+    title: Borrowing and lending
+    coverage_aspects:
+    - loans
+    - lending
+    - interest
+    - repayment
+    seed_examples:
+    - take out a loan
+    - lend someone money
+    - pay back
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: money.debt
+    title: Debt
+    coverage_aspects:
+    - obligations
+    - overdue payments
+    - repayment difficulty
+    seed_examples:
+    - fall behind on payments
+    - outstanding balance
+    - get into debt
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: money.financial_decisions
+    title: Financial decisions
+    coverage_aspects:
+    - affordability
+    - value
+    - risk
+    - unexpected expenses
+    seed_examples:
+    - afford to
+    - set a spending limit
+    - an unexpected expense
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: health
+  number: 6
+  title: Health & Lifestyle
+  block: thematic
+  group: everyday_life
+  priority: P1
+  subtopics:
+  - id: health.body_condition
+    title: Body and physical condition
+    coverage_aspects:
+    - body parts
+    - sensations
+    - physical limitations
+    - everyday anatomy and body functions
+    seed_examples:
+    - stiff neck
+    - sore muscles
+    - feel dizzy
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: health.symptoms
+    title: Symptoms
+    coverage_aspects:
+    - pain
+    - discomfort
+    - onset
+    - severity
+    seed_examples:
+    - shortness of breath
+    - come down with
+    - throbbing pain
+    recommended_vocabulary_range:
+      min: 20
+      max: 35
+  - id: health.illnesses
+    title: Illnesses
+    coverage_aspects:
+    - common conditions
+    - infection
+    - injury
+    - severity
+    seed_examples:
+    - catch a cold
+    - sprain an ankle
+    - contagious
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: health.appointments
+    title: Medical appointments
+    coverage_aspects:
+    - booking
+    - describing symptoms
+    - consultation
+    - referrals
+    seed_examples:
+    - make an appointment
+    - get referred to
+    - medical history
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: health.treatment_recovery
+    title: Treatment and recovery
+    coverage_aspects:
+    - treatment
+    - medication
+    - healing
+    - follow-up
+    seed_examples:
+    - ease the pain
+    - recover from
+    - side effect
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: health.exercise
+    title: Exercise
+    coverage_aspects:
+    - training
+    - movement
+    - endurance
+    - fitness goals
+    seed_examples:
+    - work out
+    - build up stamina
+    - cool down
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: health.nutrition
+    title: Nutrition
+    coverage_aspects:
+    - nutrients
+    - balanced diet
+    - portions
+    - dietary changes
+    seed_examples:
+    - balanced diet
+    - cut down on sugar
+    - nutrient-rich
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: health.sleep
+    title: Sleep
+    coverage_aspects:
+    - sleep habits
+    - quality
+    - fatigue
+    - disruptions
+    seed_examples:
+    - doze off
+    - sleep deprivation
+    - toss and turn
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: health.mental_wellbeing
+    title: Mental well-being
+    coverage_aspects:
+    - stress
+    - rest
+    - support
+    - emotional health
+    seed_examples:
+    - burnout
+    - take a toll on
+    - seek support
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+- id: appearance
+  number: 7
+  title: Appearance & Clothing
+  block: thematic
+  group: everyday_life
+  priority: P2
+  subtopics:
+  - id: appearance.physical_appearance
+    title: Physical appearance
+    coverage_aspects:
+    - build
+    - height
+    - visible traits
+    - neutral descriptions
+    seed_examples:
+    - slim build
+    - broad-shouldered
+    - well-built
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: appearance.facial_features
+    title: Facial features
+    coverage_aspects:
+    - eyes
+    - skin
+    - hair
+    - expressions
+    seed_examples:
+    - freckles
+    - complexion
+    - receding hairline
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: appearance.clothing
+    title: Clothing
+    coverage_aspects:
+    - garments
+    - fabrics
+    - layers
+    - accessories
+    seed_examples:
+    - sleeveless
+    - cardigan
+    - roll up your sleeves
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: appearance.personal_style
+    title: Personal style
+    coverage_aspects:
+    - outfits
+    - occasions
+    - preferences
+    - coordination
+    seed_examples:
+    - dress up
+    - casual wear
+    - go with
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: appearance.grooming
+    title: Grooming
+    coverage_aspects:
+    - hair care
+    - hygiene
+    - personal care
+    seed_examples:
+    - trim your beard
+    - part your hair
+    - get a haircut
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: appearance.describing_people
+    title: Describing people
+    coverage_aspects:
+    - identifying features
+    - overall appearance
+    - distinguishing details
+    seed_examples:
+    - in his early thirties
+    - distinctive feature
+    - look familiar
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: appearance.fit_comfort
+    title: Fit and comfort
+    coverage_aspects:
+    - tightness
+    - looseness
+    - movement
+    - adjustments
+    seed_examples:
+    - snug
+    - loose-fitting
+    - rub against
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: relationships
+  number: 8
+  title: Relationships & Family
+  block: thematic
+  group: people_relationships
+  priority: P1
+  subtopics:
+  - id: relationships.family
+    title: Family relationships
+    coverage_aspects:
+    - relatives
+    - family roles
+    - closeness
+    - obligations
+    seed_examples:
+    - close-knit family
+    - extended family
+    - take after
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: relationships.friendships
+    title: Friendships
+    coverage_aspects:
+    - making friends
+    - closeness
+    - keeping contact
+    - support
+    seed_examples:
+    - hit it off
+    - keep in touch
+    - lose touch
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: relationships.romantic
+    title: Romantic relationships
+    coverage_aspects:
+    - dating
+    - commitment
+    - attraction
+    - compatibility
+    seed_examples:
+    - have feelings for
+    - settle down
+    - be in a relationship
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: relationships.trust_loyalty
+    title: Trust and loyalty
+    coverage_aspects:
+    - reliability
+    - betrayal
+    - confidence
+    - promises
+    seed_examples:
+    - count on
+    - keep your word
+    - betray someone's trust
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: relationships.boundaries
+    title: Personal boundaries
+    coverage_aspects:
+    - privacy
+    - limits
+    - respect
+    - assertiveness
+    seed_examples:
+    - set boundaries
+    - respect someone's privacy
+    - overstep the mark
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: relationships.conflicts
+    title: Conflicts
+    coverage_aspects:
+    - arguments
+    - resentment
+    - misunderstandings
+    - reconciliation
+    seed_examples:
+    - hold a grudge
+    - fall out with
+    - clear the air
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: relationships.maintaining
+    title: Maintaining relationships
+    coverage_aspects:
+    - effort
+    - mutual support
+    - contact
+    - appreciation
+    seed_examples:
+    - take someone for granted
+    - make an effort
+    - be there for
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: relationships.breaking_up
+    title: Breaking up
+    coverage_aspects:
+    - separation
+    - emotional recovery
+    - changing relationships
+    seed_examples:
+    - grow apart
+    - break up
+    - move on
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+- id: personality
+  number: 9
+  title: Personality & Behaviour
+  block: thematic
+  group: people_relationships
+  priority: P0
+  subtopics:
+  - id: personality.traits
+    title: Character traits
+    coverage_aspects:
+    - temperament
+    - sociability
+    - values
+    - dispositions
+    seed_examples:
+    - laid-back
+    - stubborn
+    - considerate
+    recommended_vocabulary_range:
+      min: 40
+      max: 65
+  - id: personality.strengths_weaknesses
+    title: Strengths and weaknesses
+    coverage_aspects:
+    - abilities
+    - limitations
+    - self-awareness
+    - reliability
+    seed_examples:
+    - resourceful
+    - absent-minded
+    - dependable
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: personality.attitudes
+    title: Attitudes
+    coverage_aspects:
+    - openness
+    - willingness
+    - outlook
+    - judgement
+    seed_examples:
+    - open-minded
+    - reluctant to
+    - take something seriously
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: personality.social_behaviour
+    title: Social behaviour
+    coverage_aspects:
+    - interaction style
+    - impressions
+    - manners
+    - inclusion
+    seed_examples:
+    - come across as
+    - show off
+    - keep to yourself
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: personality.motivation
+    title: Motivation
+    coverage_aspects:
+    - initiative
+    - drive
+    - persistence
+    - lack of interest
+    seed_examples:
+    - self-motivated
+    - take the initiative
+    - lose motivation
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: personality.responsibility
+    title: Responsibility
+    coverage_aspects:
+    - obligations
+    - accountability
+    - consequences
+    - dependability
+    seed_examples:
+    - take responsibility for
+    - own up to
+    - let someone down
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: personality.values
+    title: Values
+    coverage_aspects:
+    - principles
+    - integrity
+    - fairness
+    - priorities
+    seed_examples:
+    - stand up for
+    - stick to your principles
+    - sense of fairness
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: personality.patterns
+    title: Behaviour patterns
+    coverage_aspects:
+    - tendencies
+    - impulsiveness
+    - reactions
+    - repeated behaviour
+    seed_examples:
+    - act on impulse
+    - get carried away
+    - seek attention
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: emotions
+  number: 10
+  title: Emotions & Feelings
+  block: thematic
+  group: people_relationships
+  priority: P0
+  subtopics:
+  - id: emotions.positive
+    title: Positive emotions
+    coverage_aspects:
+    - joy
+    - relief
+    - pride
+    - excitement
+    seed_examples:
+    - thrilled
+    - relieved
+    - feel on top of the world
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: emotions.negative
+    title: Negative emotions
+    coverage_aspects:
+    - sadness
+    - guilt
+    - shame
+    - loneliness
+    seed_examples:
+    - feel down
+    - ashamed of
+    - feel left out
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: emotions.anxiety_stress
+    title: Anxiety and stress
+    coverage_aspects:
+    - worry
+    - pressure
+    - overwhelm
+    - nervousness
+    seed_examples:
+    - feel overwhelmed
+    - on edge
+    - work yourself up
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: emotions.anger_frustration
+    title: Anger and frustration
+    coverage_aspects:
+    - irritation
+    - anger intensity
+    - expression
+    - tolerance
+    seed_examples:
+    - fed up with
+    - lose your temper
+    - irritated
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: emotions.disappointment
+    title: Disappointment
+    coverage_aspects:
+    - unmet expectations
+    - regret
+    - discouragement
+    seed_examples:
+    - feel let down
+    - a setback
+    - get your hopes up
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: emotions.surprise
+    title: Surprise
+    coverage_aspects:
+    - unexpected events
+    - disbelief
+    - shock
+    - reactions
+    seed_examples:
+    - catch someone off guard
+    - taken aback
+    - out of the blue
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: emotions.empathy
+    title: Empathy
+    coverage_aspects:
+    - understanding
+    - compassion
+    - reassurance
+    - perspective
+    seed_examples:
+    - put yourself in someone's shoes
+    - feel for someone
+    - be sympathetic
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: emotions.reactions
+    title: Emotional reactions
+    coverage_aspects:
+    - immediate responses
+    - expression
+    - restraint
+    - intensity
+    seed_examples:
+    - burst into tears
+    - choke up
+    - hold back tears
+    recommended_vocabulary_range:
+      min: 30
+      max: 50
+  - id: emotions.coping
+    title: Coping with emotions
+    coverage_aspects:
+    - regulation
+    - acceptance
+    - recovery
+    - support
+    seed_examples:
+    - let off steam
+    - come to terms with
+    - get over something
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+- id: life_events
+  number: 11
+  title: Life Events & Personal Growth
+  block: thematic
+  group: people_relationships
+  priority: P1
+  subtopics:
+  - id: life_events.childhood
+    title: Childhood and upbringing
+    coverage_aspects:
+    - family background
+    - growing up
+    - early experiences
+    seed_examples:
+    - bring up a child
+    - upbringing
+    - look up to
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: life_events.milestones
+    title: Life milestones
+    coverage_aspects:
+    - adulthood
+    - graduation
+    - family events
+    - transitions
+    seed_examples:
+    - come of age
+    - reach a milestone
+    - start a family
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: life_events.major_changes
+    title: Major life changes
+    coverage_aspects:
+    - relocation
+    - new stages
+    - adjustment
+    - transitions
+    seed_examples:
+    - turning point
+    - start over
+    - settle into
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: life_events.achievements
+    title: Personal achievements
+    coverage_aspects:
+    - accomplishments
+    - recognition
+    - effort
+    - success
+    seed_examples:
+    - accomplish a goal
+    - pay off
+    - take pride in
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: life_events.failures_regrets
+    title: Failures and regrets
+    coverage_aspects:
+    - mistakes
+    - missed chances
+    - reflection
+    - lessons
+    seed_examples:
+    - dwell on
+    - have second thoughts
+    - learn the hard way
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: life_events.goals_ambitions
+    title: Goals and ambitions
+    coverage_aspects:
+    - aspirations
+    - targets
+    - motivation
+    - persistence
+    seed_examples:
+    - aspire to
+    - pursue a goal
+    - set your sights on
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: life_events.experience
+    title: Life experience
+    coverage_aspects:
+    - memories
+    - lessons
+    - exposure
+    - perspective
+    seed_examples:
+    - broaden your horizons
+    - look back on
+    - firsthand experience
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: life_events.self_improvement
+    title: Self-improvement
+    coverage_aspects:
+    - skills
+    - personal reflection
+    - confidence
+    - habits
+    seed_examples:
+    - work on yourself
+    - step out of your comfort zone
+    - build confidence
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+- id: social
+  number: 12
+  title: Social Interaction
+  block: thematic
+  group: people_relationships
+  priority: P1
+  subtopics:
+  - id: social.meeting_people
+    title: Meeting people
+    coverage_aspects:
+    - introductions
+    - first impressions
+    - acquaintances
+    - contact
+    seed_examples:
+    - strike up a conversation
+    - acquaintance
+    - mutual friend
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: social.small_talk
+    title: Small talk
+    coverage_aspects:
+    - opening
+    - showing interest
+    - topic transitions
+    - closing
+    seed_examples:
+    - How have you been?
+    - What have you been up to?
+    - by the way
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: social.invitations
+    title: Invitations
+    coverage_aspects:
+    - inviting
+    - accepting
+    - declining
+    - informal plans
+    seed_examples:
+    - feel free to join
+    - take a rain check
+    - be up for
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: social.arrangements
+    title: Making arrangements
+    coverage_aspects:
+    - availability
+    - scheduling
+    - confirming
+    - changing plans
+    seed_examples:
+    - does that work for you?
+    - pencil something in
+    - rearrange plans
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: social.etiquette
+    title: Social etiquette
+    coverage_aspects:
+    - politeness
+    - turn-taking
+    - tact
+    - boundaries
+    seed_examples:
+    - after you
+    - excuse yourself
+    - be mindful of
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: social.compliments
+    title: Giving compliments
+    coverage_aspects:
+    - praise
+    - appreciation
+    - receiving compliments
+    seed_examples:
+    - That suits you.
+    - give someone credit
+    - flattering
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: social.apologising
+    title: Apologising
+    coverage_aspects:
+    - apology
+    - responsibility
+    - repair
+    - forgiveness
+    seed_examples:
+    - my apologies
+    - make up for
+    - no hard feelings
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: social.support
+    title: Offering support
+    coverage_aspects:
+    - offers
+    - encouragement
+    - reassurance
+    - practical help
+    seed_examples:
+    - lend a hand
+    - reach out to
+    - hang in there
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: social.gatherings
+    title: Social gatherings
+    coverage_aspects:
+    - hosting
+    - attending
+    - introductions
+    - atmosphere
+    seed_examples:
+    - get-together
+    - have people over
+    - mingle
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+- id: education
+  number: 13
+  title: Education & Learning
+  block: thematic
+  group: work_education_leisure
+  priority: P1
+  subtopics:
+  - id: education.school_university
+    title: School and university
+    coverage_aspects:
+    - courses
+    - institutions
+    - assignments
+    - enrolment
+    seed_examples:
+    - enrol in a course
+    - attend lectures
+    - drop out
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: education.learning_methods
+    title: Learning methods
+    coverage_aspects:
+    - practice
+    - revision
+    - feedback
+    - independent study
+    seed_examples:
+    - go over
+    - learn by heart
+    - hands-on learning
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: education.knowledge_skills
+    title: Knowledge and skills
+    coverage_aspects:
+    - acquisition
+    - competence
+    - application
+    - gaps
+    - general science literacy
+    seed_examples:
+    - pick up a skill
+    - gain insight into
+    - grasp a concept
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: education.exams
+    title: Exams and assessment
+    coverage_aspects:
+    - preparation
+    - marks
+    - assessment
+    - results
+    seed_examples:
+    - sit an exam
+    - pass with flying colours
+    - resit
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: education.concentration_memory
+    title: Concentration and memory
+    coverage_aspects:
+    - focus
+    - distraction
+    - retention
+    - recall
+    seed_examples:
+    - stay focused
+    - jog your memory
+    - retain information
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: education.difficulties
+    title: Learning difficulties
+    coverage_aspects:
+    - confusion
+    - gaps
+    - pace
+    - overcoming barriers
+    seed_examples:
+    - fall behind
+    - struggle with
+    - get the hang of
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: education.qualifications
+    title: Qualifications
+    coverage_aspects:
+    - degrees
+    - certificates
+    - credentials
+    - requirements
+    seed_examples:
+    - hold a degree
+    - meet entry requirements
+    - vocational training
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+- id: work
+  number: 14
+  title: Work & Career
+  block: thematic
+  group: work_education_leisure
+  priority: P1
+  subtopics:
+  - id: work.employment
+    title: Employment
+    coverage_aspects:
+    - hiring
+    - contracts
+    - job status
+    - leaving jobs
+    seed_examples:
+    - be made redundant
+    - hand in your notice
+    - permanent position
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: work.workplace
+    title: Workplace environment
+    coverage_aspects:
+    - culture
+    - conditions
+    - resources
+    - arrangements
+    seed_examples:
+    - flexible working hours
+    - workplace culture
+    - remote work
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: work.responsibilities
+    title: Responsibilities
+    coverage_aspects:
+    - duties
+    - delegation
+    - accountability
+    - expectations
+    seed_examples:
+    - be in charge of
+    - take on responsibility
+    - delegate tasks
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: work.colleagues
+    title: Colleagues
+    coverage_aspects:
+    - cooperation
+    - team relationships
+    - support
+    - conflict
+    seed_examples:
+    - get along with
+    - cover for someone
+    - pull your weight
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: work.workload
+    title: Workload
+    coverage_aspects:
+    - deadlines
+    - pressure
+    - prioritisation
+    - capacity
+    seed_examples:
+    - meet a deadline
+    - be swamped with work
+    - manageable workload
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: work.career
+    title: Career development
+    coverage_aspects:
+    - promotion
+    - development
+    - job changes
+    - opportunities
+    seed_examples:
+    - move up the career ladder
+    - career prospects
+    - transferable skills
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: work.communication
+    title: Workplace communication
+    coverage_aspects:
+    - updates
+    - requests
+    - meetings
+    - feedback
+    seed_examples:
+    - keep someone posted
+    - follow up on
+    - touch base
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: work.achievements
+    title: Achievements
+    coverage_aspects:
+    - results
+    - recognition
+    - contributions
+    - goals
+    seed_examples:
+    - exceed expectations
+    - receive recognition
+    - make a contribution
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: work.balance
+    title: Work-life balance
+    coverage_aspects:
+    - boundaries
+    - time off
+    - flexibility
+    - well-being
+    seed_examples:
+    - take time off
+    - switch off from work
+    - work overtime
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: hobbies
+  number: 15
+  title: Hobbies & Entertainment
+  block: thematic
+  group: work_education_leisure
+  priority: P2
+  subtopics:
+  - id: hobbies.sports
+    title: Sports
+    coverage_aspects:
+    - participation
+    - competition
+    - performance
+    - rules
+    seed_examples:
+    - keep score
+    - take part in
+    - win by a narrow margin
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: hobbies.outdoors
+    title: Outdoor activities
+    coverage_aspects:
+    - hiking
+    - camping
+    - gear
+    - conditions
+    seed_examples:
+    - pitch a tent
+    - hiking trail
+    - scenic route
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: hobbies.music
+    title: Music
+    coverage_aspects:
+    - listening
+    - performance
+    - genres
+    - preferences
+    seed_examples:
+    - catchy tune
+    - play by ear
+    - live performance
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: hobbies.films_tv
+    title: Films and TV shows
+    coverage_aspects:
+    - plot
+    - characters
+    - genres
+    - reviews
+    seed_examples:
+    - plot twist
+    - binge-watch
+    - gripping storyline
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: hobbies.books
+    title: Books
+    coverage_aspects:
+    - genres
+    - reading habits
+    - plot
+    - evaluation
+    seed_examples:
+    - page-turner
+    - skim through
+    - paperback
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: hobbies.games
+    title: Games
+    coverage_aspects:
+    - rules
+    - gameplay
+    - skill
+    - competition
+    seed_examples:
+    - take turns
+    - level up
+    - turn-based
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: hobbies.creative
+    title: Creative activities
+    coverage_aspects:
+    - crafts
+    - making things
+    - design
+    - expression
+    - art and visual design
+    seed_examples:
+    - sketch
+    - knit
+    - put together
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: hobbies.events
+    title: Events
+    coverage_aspects:
+    - tickets
+    - venues
+    - schedules
+    - attendance
+    seed_examples:
+    - sold out
+    - venue
+    - admission fee
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: hobbies.interests
+    title: Personal interests
+    coverage_aspects:
+    - preferences
+    - discovering interests
+    - participation
+    - commitment
+    seed_examples:
+    - take up a hobby
+    - be into
+    - pursue an interest
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+- id: technology
+  number: 16
+  title: Technology & Digital Life
+  block: thematic
+  group: work_education_leisure
+  priority: P2
+  subtopics:
+  - id: technology.devices
+    title: Electronic devices
+    coverage_aspects:
+    - hardware
+    - charging
+    - settings
+    - accessories
+    seed_examples:
+    - battery life
+    - power bank
+    - pair a device
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: technology.internet
+    title: Internet
+    coverage_aspects:
+    - connectivity
+    - browsing
+    - downloads
+    - access
+    seed_examples:
+    - lose connection
+    - browse the web
+    - bandwidth
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: technology.social_media
+    title: Social media
+    coverage_aspects:
+    - posts
+    - accounts
+    - engagement
+    - feed
+    seed_examples:
+    - scroll through
+    - go viral
+    - unfollow
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: technology.online_communication
+    title: Online communication
+    coverage_aspects:
+    - messages
+    - video calls
+    - sharing
+    - etiquette
+    seed_examples:
+    - mute your microphone
+    - forward a message
+    - leave someone on read
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: technology.digital_services
+    title: Digital services
+    coverage_aspects:
+    - subscriptions
+    - accounts
+    - transactions
+    - settings
+    seed_examples:
+    - sign up for
+    - cancel a subscription
+    - reset a password
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: technology.privacy
+    title: Privacy
+    coverage_aspects:
+    - permissions
+    - personal data
+    - security habits
+    - consent
+    seed_examples:
+    - privacy settings
+    - opt out of
+    - data breach
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: technology.issues
+    title: Technical issues
+    coverage_aspects:
+    - errors
+    - connectivity
+    - troubleshooting
+    - support
+    seed_examples:
+    - freeze up
+    - glitch
+    - reboot a device
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: technology.everyday_tech
+    title: Technology in everyday life
+    coverage_aspects:
+    - convenience
+    - accessibility
+    - automation
+    - dependence
+    seed_examples:
+    - user-friendly
+    - contactless
+    - rely on technology
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: media
+  number: 17
+  title: Media & Information
+  block: thematic
+  group: work_education_leisure
+  priority: P2
+  subtopics:
+  - id: media.news
+    title: News
+    coverage_aspects:
+    - headlines
+    - reporting
+    - events
+    - updates
+    seed_examples:
+    - breaking news
+    - news coverage
+    - make headlines
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: media.journalism
+    title: Journalism
+    coverage_aspects:
+    - reporters
+    - sources
+    - investigations
+    - interviews
+    seed_examples:
+    - press release
+    - eyewitness account
+    - investigate a claim
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: media.advertising
+    title: Advertising
+    coverage_aspects:
+    - promotion
+    - audiences
+    - persuasion
+    - claims
+    seed_examples:
+    - target audience
+    - misleading advertisement
+    - word of mouth
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: media.sources
+    title: Sources of information
+    coverage_aspects:
+    - references
+    - evidence
+    - access
+    - attribution
+    seed_examples:
+    - reliable source
+    - verify a claim
+    - firsthand account
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: media.misinformation
+    title: Misinformation
+    coverage_aspects:
+    - false claims
+    - rumours
+    - manipulation
+    - verification
+    seed_examples:
+    - spread a rumour
+    - fact-check
+    - take something with a grain of salt
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: media.online_content
+    title: Online content
+    coverage_aspects:
+    - formats
+    - creators
+    - distribution
+    - engagement
+    seed_examples:
+    - clickbait
+    - paywall
+    - user-generated content
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: media.public_opinion
+    title: Public opinion
+    coverage_aspects:
+    - debate
+    - sentiment
+    - consensus
+    - influence
+    seed_examples:
+    - shape public opinion
+    - public backlash
+    - widespread support
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: media.credibility
+    title: Credibility
+    coverage_aspects:
+    - bias
+    - evidence
+    - accuracy
+    - trust
+    seed_examples:
+    - biased
+    - credible evidence
+    - lack credibility
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: travel
+  number: 18
+  title: Travel & Tourism
+  block: thematic
+  group: travel_services
+  priority: P1
+  subtopics:
+  - id: travel.planning
+    title: Trip planning
+    coverage_aspects:
+    - itinerary
+    - timing
+    - budget
+    - preparation
+    seed_examples:
+    - plan ahead
+    - itinerary
+    - travel light
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: travel.booking
+    title: Booking
+    coverage_aspects:
+    - reservations
+    - availability
+    - cancellation
+    - rates
+    seed_examples:
+    - make a reservation
+    - non-refundable
+    - fully booked
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: travel.flights
+    title: Airports and flights
+    coverage_aspects:
+    - check-in
+    - boarding
+    - baggage
+    - connections
+    seed_examples:
+    - carry-on luggage
+    - boarding gate
+    - miss a connecting flight
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: travel.hotels
+    title: Hotels
+    coverage_aspects:
+    - check-in
+    - amenities
+    - requests
+    - room problems
+    seed_examples:
+    - check out
+    - room rate
+    - complimentary breakfast
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: travel.sightseeing
+    title: Sightseeing
+    coverage_aspects:
+    - attractions
+    - tours
+    - exploration
+    - access
+    seed_examples:
+    - go sightseeing
+    - off the beaten track
+    - guided tour
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: travel.experiences
+    title: Travel experiences
+    coverage_aspects:
+    - journeys
+    - discoveries
+    - memories
+    - impressions
+    seed_examples:
+    - set off on a journey
+    - breathtaking view
+    - get away from it all
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: travel.problems
+    title: Travel problems
+    coverage_aspects:
+    - delays
+    - lost luggage
+    - cancellations
+    - unexpected changes
+    seed_examples:
+    - get stranded
+    - missed connection
+    - claim compensation
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: travel.abroad
+    title: Living abroad
+    coverage_aspects:
+    - relocation
+    - adaptation
+    - language
+    - practical life
+    - immigration and everyday relocation paperwork
+    seed_examples:
+    - feel homesick
+    - settle in
+    - residence permit
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: transport
+  number: 19
+  title: Transport & Getting Around
+  block: thematic
+  group: travel_services
+  priority: P2
+  subtopics:
+  - id: transport.public_transport
+    title: Public transport
+    coverage_aspects:
+    - routes
+    - fares
+    - stops
+    - transfers
+    seed_examples:
+    - get on
+    - change trains
+    - return ticket
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: transport.driving
+    title: Driving
+    coverage_aspects:
+    - manoeuvres
+    - parking
+    - driving rules
+    - road conditions
+    seed_examples:
+    - pull over
+    - give way
+    - reverse into a space
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: transport.traffic
+    title: Traffic
+    coverage_aspects:
+    - congestion
+    - incidents
+    - road flow
+    - delays
+    seed_examples:
+    - get stuck in traffic
+    - rush hour
+    - roadworks
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: transport.vehicles
+    title: Vehicles
+    coverage_aspects:
+    - vehicle parts
+    - types
+    - operation
+    - features
+    - cycling and micromobility
+    seed_examples:
+    - windscreen
+    - boot
+    - fuel gauge
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: transport.directions
+    title: Directions
+    coverage_aspects:
+    - navigation
+    - landmarks
+    - routes
+    - getting lost
+    seed_examples:
+    - go straight ahead
+    - take a shortcut
+    - around the corner
+    recommended_vocabulary_range:
+      min: 25
+      max: 40
+  - id: transport.commuting
+    title: Commuting
+    coverage_aspects:
+    - travel to work
+    - timing
+    - routes
+    - convenience
+    seed_examples:
+    - daily commute
+    - commute to work
+    - peak hours
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: transport.delays
+    title: Delays
+    coverage_aspects:
+    - disruptions
+    - schedules
+    - waiting
+    - alternatives
+    seed_examples:
+    - run late
+    - service disruption
+    - replacement bus
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: transport.maintenance
+    title: Vehicle maintenance
+    coverage_aspects:
+    - faults
+    - repairs
+    - inspections
+    - running costs
+    seed_examples:
+    - flat tyre
+    - break down
+    - get a car serviced
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+- id: services
+  number: 20
+  title: Services & Administrative Matters
+  block: thematic
+  group: travel_services
+  priority: P2
+  subtopics:
+  - id: services.customer_service
+    title: Customer service
+    coverage_aspects:
+    - requests
+    - support
+    - escalation
+    - resolution
+    seed_examples:
+    - put someone through
+    - speak to a representative
+    - get back to someone
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: services.documents
+    title: Documents
+    coverage_aspects:
+    - identification
+    - proof
+    - copies
+    - validity
+    seed_examples:
+    - proof of address
+    - certified copy
+    - expiry date
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: services.forms
+    title: Applications and forms
+    coverage_aspects:
+    - submission
+    - required fields
+    - eligibility
+    - supporting documents
+    seed_examples:
+    - fill out a form
+    - submit an application
+    - supporting documents
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: services.appointments
+    title: Appointments
+    coverage_aspects:
+    - scheduling
+    - availability
+    - cancellation
+    - confirmation
+    seed_examples:
+    - reschedule an appointment
+    - available slot
+    - confirm a booking
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: services.government
+    title: Government services
+    coverage_aspects:
+    - public offices
+    - permits
+    - registration
+    - procedures
+    - utilities and local administration
+    seed_examples:
+    - apply for a permit
+    - local authority
+    - register an address
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: services.postal
+    title: Postal services
+    coverage_aspects:
+    - sending
+    - delivery
+    - addresses
+    - collection
+    seed_examples:
+    - postage
+    - registered mail
+    - delivery attempt
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: services.contracts
+    title: Contracts
+    coverage_aspects:
+    - terms
+    - obligations
+    - signing
+    - renewal
+    seed_examples:
+    - terms and conditions
+    - binding agreement
+    - renew a contract
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: services.procedures
+    title: Administrative procedures
+    coverage_aspects:
+    - requirements
+    - processing
+    - status
+    - deadlines
+    seed_examples:
+    - processing time
+    - comply with requirements
+    - pending approval
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: safety
+  number: 21
+  title: Safety & Emergencies
+  block: thematic
+  group: travel_services
+  priority: P2
+  subtopics:
+  - id: safety.accidents
+    title: Accidents
+    coverage_aspects:
+    - injuries
+    - causes
+    - reporting
+    - aftermath
+    seed_examples:
+    - trip over
+    - sustain an injury
+    - report an accident
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: safety.emergencies
+    title: Emergencies
+    coverage_aspects:
+    - urgent help
+    - evacuation
+    - response
+    - contact
+    seed_examples:
+    - call for help
+    - emergency exit
+    - seek medical attention
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: safety.risk_danger
+    title: Risk and danger
+    coverage_aspects:
+    - hazards
+    - exposure
+    - likelihood
+    - consequences
+    seed_examples:
+    - pose a risk
+    - hazardous
+    - put someone at risk
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: safety.crime
+    title: Crime
+    coverage_aspects:
+    - common offences
+    - reporting
+    - witnesses
+    - legal consequences
+    seed_examples:
+    - break-in
+    - witness a crime
+    - press charges
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: safety.theft_loss
+    title: Theft and loss
+    coverage_aspects:
+    - missing belongings
+    - reporting
+    - recovery
+    - prevention
+    seed_examples:
+    - pickpocket
+    - misplace
+    - lost property
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: safety.measures
+    title: Safety measures
+    coverage_aspects:
+    - prevention
+    - protection
+    - warnings
+    - checks
+    seed_examples:
+    - take precautions
+    - safety hazard
+    - protective gear
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: safety.asking_help
+    title: Asking for help
+    coverage_aspects:
+    - urgent requests
+    - location
+    - describing needs
+    - assistance
+    seed_examples:
+    - I need assistance.
+    - Is anyone hurt?
+    - get hold of
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: safety.unexpected
+    title: Unexpected situations
+    coverage_aspects:
+    - disruption
+    - improvisation
+    - response
+    - backup plans
+    seed_examples:
+    - in case of emergency
+    - caught unprepared
+    - contingency plan
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+- id: society
+  number: 22
+  title: Society & Social Issues
+  block: thematic
+  group: society_environment
+  priority: P2
+  subtopics:
+  - id: society.communities
+    title: Communities
+    coverage_aspects:
+    - neighbourhood groups
+    - participation
+    - belonging
+    - support
+    seed_examples:
+    - sense of belonging
+    - community centre
+    - get involved
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: society.norms
+    title: Social norms
+    coverage_aspects:
+    - expectations
+    - conventions
+    - behaviour
+    - acceptance
+    seed_examples:
+    - social convention
+    - peer pressure
+    - socially acceptable
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: society.rights
+    title: Rights and responsibilities
+    coverage_aspects:
+    - civil rights
+    - obligations
+    - fairness
+    - freedom
+    seed_examples:
+    - exercise a right
+    - freedom of speech
+    - fulfil an obligation
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: society.equality
+    title: Equality
+    coverage_aspects:
+    - opportunity
+    - discrimination
+    - inclusion
+    - barriers
+    seed_examples:
+    - equal opportunities
+    - face discrimination
+    - inclusive
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: society.public_services
+    title: Public services
+    coverage_aspects:
+    - access
+    - funding
+    - provision
+    - quality
+    seed_examples:
+    - public healthcare
+    - access to services
+    - public funding
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: society.population
+    title: Population
+    coverage_aspects:
+    - demographics
+    - migration
+    - urbanisation
+    - ageing
+    seed_examples:
+    - ageing population
+    - population density
+    - rural area
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: society.living_standard
+    title: Standard of living
+    coverage_aspects:
+    - housing
+    - income
+    - affordability
+    - well-being
+    - basic economic conditions and inflation
+    seed_examples:
+    - cost of living
+    - living standards
+    - affordable housing
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: society.law_government
+    title: Law and government
+    coverage_aspects:
+    - rules
+    - legislation
+    - institutions
+    - civic participation
+    - elections and civic institutions
+    seed_examples:
+    - enforce a law
+    - pass legislation
+    - local council
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: society.social_problems
+    title: Social problems
+    coverage_aspects:
+    - poverty
+    - inequality
+    - exclusion
+    - intervention
+    seed_examples:
+    - social inequality
+    - food insecurity
+    - raise awareness
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+- id: culture
+  number: 23
+  title: Culture & Traditions
+  block: thematic
+  group: society_environment
+  priority: P2
+  subtopics:
+  - id: culture.differences
+    title: Cultural differences
+    coverage_aspects:
+    - communication styles
+    - expectations
+    - adaptation
+    - norms
+    seed_examples:
+    - cultural gap
+    - cultural misunderstanding
+    - different customs
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: culture.customs
+    title: Customs
+    coverage_aspects:
+    - rituals
+    - etiquette
+    - traditions
+    - social practices
+    seed_examples:
+    - observe a custom
+    - local etiquette
+    - customary
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: culture.celebrations
+    title: Celebrations
+    coverage_aspects:
+    - holidays
+    - gatherings
+    - ceremonies
+    - festivities
+    seed_examples:
+    - festive atmosphere
+    - mark an occasion
+    - annual celebration
+    recommended_vocabulary_range:
+      min: 15
+      max: 25
+  - id: culture.beliefs
+    title: Beliefs
+    coverage_aspects:
+    - worldviews
+    - faith
+    - convictions
+    - tolerance
+    seed_examples:
+    - hold a belief
+    - religious observance
+    - respect different beliefs
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: culture.language
+    title: Language
+    coverage_aspects:
+    - dialects
+    - communication
+    - multilingualism
+    - identity
+    seed_examples:
+    - mother tongue
+    - pick up an accent
+    - language barrier
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: culture.identity
+    title: Cultural identity
+    coverage_aspects:
+    - heritage
+    - roots
+    - belonging
+    - continuity
+    seed_examples:
+    - cultural heritage
+    - trace your roots
+    - preserve traditions
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: culture.stereotypes
+    title: Stereotypes
+    coverage_aspects:
+    - assumptions
+    - prejudice
+    - generalisation
+    - perception
+    seed_examples:
+    - challenge a stereotype
+    - preconceived notion
+    - generalise
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: culture.adaptation
+    title: Adapting to another culture
+    coverage_aspects:
+    - culture shock
+    - integration
+    - adjustment
+    - understanding
+    seed_examples:
+    - culture shock
+    - adapt to new surroundings
+    - fit in
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: environment
+  number: 24
+  title: Nature & Environment
+  block: thematic
+  group: society_environment
+  priority: P2
+  subtopics:
+  - id: environment.weather
+    title: Weather
+    coverage_aspects:
+    - conditions
+    - forecasts
+    - temperature
+    - extremes
+    seed_examples:
+    - overcast
+    - drizzle
+    - heatwave
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: environment.climate
+    title: Climate
+    coverage_aspects:
+    - patterns
+    - seasonal changes
+    - warming
+    - regional conditions
+    seed_examples:
+    - humid climate
+    - rising temperatures
+    - mild winters
+    recommended_vocabulary_range:
+      min: 10
+      max: 20
+  - id: environment.animals
+    title: Animals
+    coverage_aspects:
+    - pets
+    - wildlife
+    - behaviour
+    - habitats
+    seed_examples:
+    - stray animal
+    - nocturnal
+    - endangered species
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: environment.landscapes
+    title: Landscapes
+    coverage_aspects:
+    - terrain
+    - water
+    - vegetation
+    - geographical features
+    - plants and gardening vocabulary
+    seed_examples:
+    - steep slope
+    - coastline
+    - dense forest
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: environment.resources
+    title: Natural resources
+    coverage_aspects:
+    - water
+    - energy
+    - materials
+    - availability
+    seed_examples:
+    - renewable resource
+    - deplete natural resources
+    - water supply
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: environment.pollution
+    title: Pollution
+    coverage_aspects:
+    - waste
+    - emissions
+    - contamination
+    - effects
+    seed_examples:
+    - air pollution
+    - exhaust fumes
+    - waste disposal
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: environment.issues
+    title: Environmental issues
+    coverage_aspects:
+    - habitat loss
+    - climate impacts
+    - conservation
+    - biodiversity
+    seed_examples:
+    - habitat loss
+    - biodiversity
+    - environmental impact
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: environment.sustainability
+    title: Sustainability
+    coverage_aspects:
+    - reuse
+    - consumption
+    - conservation
+    - energy
+    seed_examples:
+    - reduce waste
+    - carbon footprint
+    - energy-efficient
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: environment.disasters
+    title: Natural disasters
+    coverage_aspects:
+    - extreme events
+    - damage
+    - displacement
+    - recovery
+    seed_examples:
+    - flooding
+    - drought
+    - landslide
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: physical_actions
+  number: 25
+  title: Physical Actions & Perception
+  block: functional_core
+  group: perception_description
+  priority: P0
+  subtopics:
+  - id: physical_actions.physical_actions
+    title: Physical actions
+    coverage_aspects:
+    - body movement
+    - posture
+    - gestures
+    - exertion
+    seed_examples:
+    - bend
+    - lean
+    - crouch
+    - stretch
+    - shrug
+    recommended_vocabulary_range:
+      min: 60
+      max: 100
+  - id: physical_actions.objects
+    title: Manipulating objects
+    coverage_aspects:
+    - grasping
+    - moving
+    - separating
+    - applying force
+    - accidental actions
+    seed_examples:
+    - grip
+    - squeeze
+    - drag
+    - spill
+    - scratch
+    - wipe
+    recommended_vocabulary_range:
+      min: 40
+      max: 70
+  - id: physical_actions.touch_pressure
+    title: Touch and pressure
+    coverage_aspects:
+    - contact
+    - pressure
+    - friction
+    - surface properties
+    seed_examples:
+    - rub
+    - press against
+    - prick
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: physical_actions.sight
+    title: Sight
+    coverage_aspects:
+    - looking
+    - noticing
+    - visibility
+    - visual attention
+    seed_examples:
+    - glance at
+    - stare at
+    - catch a glimpse of
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: physical_actions.sounds
+    title: Sounds
+    coverage_aspects:
+    - volume
+    - sound quality
+    - noises
+    - auditory perception
+    seed_examples:
+    - muffled
+    - rattling noise
+    - overhear
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: physical_actions.smell
+    title: Smell
+    coverage_aspects:
+    - odours
+    - intensity
+    - detection
+    - smell-related actions
+    seed_examples:
+    - musty
+    - give off a smell
+    - sniff
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: physical_actions.sensations
+    title: Sensations
+    coverage_aspects:
+    - temperature
+    - touch
+    - physical feelings
+    - bodily reactions
+    - taste and other bodily sensations
+    seed_examples:
+    - tingling
+    - shiver
+    - numb
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+- id: space
+  number: 26
+  title: Space, Position & Movement
+  block: functional_core
+  group: perception_description
+  priority: P1
+  subtopics:
+  - id: space.location
+    title: Location
+    coverage_aspects:
+    - relative location
+    - landmarks
+    - placement
+    - proximity
+    seed_examples:
+    - alongside
+    - adjacent to
+    - underneath
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: space.direction
+    title: Direction
+    coverage_aspects:
+    - orientation
+    - routes
+    - changes of direction
+    - destination
+    seed_examples:
+    - head towards
+    - turn around
+    - in the opposite direction
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: space.distance
+    title: Distance
+    coverage_aspects:
+    - proximity
+    - separation
+    - range
+    - reach
+    seed_examples:
+    - a short distance away
+    - within reach
+    - far apart
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: space.movement
+    title: Movement
+    coverage_aspects:
+    - speed
+    - approach
+    - departure
+    - crossing
+    - trajectories
+    seed_examples:
+    - approach
+    - pass by
+    - make your way through
+    recommended_vocabulary_range:
+      min: 40
+      max: 70
+  - id: space.arrangement
+    title: Arrangement
+    coverage_aspects:
+    - organisation
+    - distribution
+    - grouping
+    - alignment
+    seed_examples:
+    - spread out
+    - line up
+    - stack
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: space.orientation
+    title: Orientation
+    coverage_aspects:
+    - facing
+    - angles
+    - relative directions
+    - perspective
+    seed_examples:
+    - upside down
+    - face away from
+    - at an angle
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: space.boundaries
+    title: Physical boundaries
+    coverage_aspects:
+    - edges
+    - enclosures
+    - limits
+    - crossing
+    seed_examples:
+    - on the edge of
+    - surround
+    - enclosed
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: time
+  number: 27
+  title: Time, Frequency & Duration
+  block: functional_core
+  group: perception_description
+  priority: P0
+  subtopics:
+  - id: time.past_future
+    title: Past and future
+    coverage_aspects:
+    - time reference
+    - retrospect
+    - anticipation
+    - deadlines
+    seed_examples:
+    - back then
+    - from now on
+    - in the foreseeable future
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: time.duration
+    title: Duration
+    coverage_aspects:
+    - length of time
+    - elapsed time
+    - time spans
+    seed_examples:
+    - for an extended period
+    - throughout
+    - last for
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: time.frequency
+    title: Frequency
+    coverage_aspects:
+    - regularity
+    - repetition
+    - rarity
+    - habitual actions
+    seed_examples:
+    - every now and then
+    - on a regular basis
+    - once in a while
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: time.timing
+    title: Timing
+    coverage_aspects:
+    - punctuality
+    - appropriate moments
+    - advance notice
+    seed_examples:
+    - in advance
+    - just in time
+    - at short notice
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: time.sequence
+    title: Sequence
+    coverage_aspects:
+    - order
+    - simultaneous events
+    - transitions
+    - intervals
+    seed_examples:
+    - prior to
+    - afterwards
+    - in the meantime
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: time.delays
+    title: Delays
+    coverage_aspects:
+    - postponement
+    - waiting
+    - rescheduling
+    - overdue events
+    seed_examples:
+    - hold up
+    - run behind schedule
+    - overdue
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: time.temporary_permanent
+    title: Temporary and permanent situations
+    coverage_aspects:
+    - temporary states
+    - continuity
+    - endings
+    - permanence
+    seed_examples:
+    - so far
+    - temporarily
+    - for good
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+- id: quantity
+  number: 28
+  title: Quantity, Degree & Intensity
+  block: functional_core
+  group: perception_description
+  priority: P0
+  subtopics:
+  - id: quantity.amount
+    title: Amount
+    coverage_aspects:
+    - counts
+    - volumes
+    - quantities
+    - accumulation
+    seed_examples:
+    - a handful of
+    - a large amount of
+    - scarce
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: quantity.proportion
+    title: Proportion
+    coverage_aspects:
+    - shares
+    - ratios
+    - fractions
+    - relative quantities
+    seed_examples:
+    - account for
+    - a substantial proportion of
+    - make up
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: quantity.approximation
+    title: Approximation
+    coverage_aspects:
+    - estimates
+    - uncertainty in numbers
+    - ranges
+    seed_examples:
+    - roughly
+    - more or less
+    - somewhere in the region of
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: quantity.sufficiency
+    title: Sufficiency
+    coverage_aspects:
+    - adequacy
+    - shortages
+    - requirements
+    - needs
+    seed_examples:
+    - sufficient
+    - make do with
+    - barely enough
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: quantity.excess
+    title: Excess
+    coverage_aspects:
+    - surplus
+    - overuse
+    - limits
+    - unnecessary amounts
+    seed_examples:
+    - excessive
+    - surplus
+    - go overboard
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: quantity.intensity
+    title: Intensity
+    coverage_aspects:
+    - strength
+    - severity
+    - emphasis
+    - degree
+    seed_examples:
+    - considerably
+    - slightly
+    - utterly
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: quantity.limits
+    title: Limits
+    coverage_aspects:
+    - maximums
+    - minimums
+    - thresholds
+    - constraints
+    seed_examples:
+    - up to
+    - at most
+    - beyond the limit
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: quantity.extent
+    title: Extent
+    coverage_aspects:
+    - scope
+    - partial degree
+    - coverage
+    - completeness
+    seed_examples:
+    - to some extent
+    - largely
+    - entirely
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+- id: description
+  number: 29
+  title: Description & Comparison
+  block: functional_core
+  group: perception_description
+  priority: P0
+  subtopics:
+  - id: description.characteristics
+    title: Characteristics
+    coverage_aspects:
+    - qualities
+    - properties
+    - appearance
+    - typical features
+    seed_examples:
+    - distinctive
+    - characteristic of
+    - consistent
+    recommended_vocabulary_range:
+      min: 40
+      max: 70
+  - id: description.shape_size
+    title: Shape and size
+    coverage_aspects:
+    - dimensions
+    - shapes
+    - relative size
+    - proportions
+    seed_examples:
+    - bulky
+    - narrow
+    - oval-shaped
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: description.materials
+    title: Materials
+    coverage_aspects:
+    - texture
+    - composition
+    - properties
+    - construction
+    - common materials and everyday objects
+    seed_examples:
+    - sturdy
+    - brittle
+    - made of
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: description.quality
+    title: Quality
+    coverage_aspects:
+    - standards
+    - reliability
+    - defects
+    - evaluation
+    seed_examples:
+    - adequate
+    - substandard
+    - worthwhile
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: description.similarities
+    title: Similarities
+    coverage_aspects:
+    - resemblance
+    - shared properties
+    - equivalence
+    seed_examples:
+    - resemble
+    - have in common
+    - much the same
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: description.differences
+    title: Differences
+    coverage_aspects:
+    - contrast
+    - distinctions
+    - deviation
+    - variation
+    seed_examples:
+    - distinguish between
+    - subtle difference
+    - differ from
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: description.advantages
+    title: Advantages
+    coverage_aspects:
+    - benefits
+    - suitability
+    - strengths
+    - usefulness
+    seed_examples:
+    - beneficial
+    - an added benefit
+    - come in handy
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: description.disadvantages
+    title: Disadvantages
+    coverage_aspects:
+    - limitations
+    - shortcomings
+    - costs
+    - compromises
+    seed_examples:
+    - drawback
+    - downside
+    - fall short of
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: change
+  number: 30
+  title: Change, Progress & Development
+  block: functional_core
+  group: actions_changes_problem_solving
+  priority: P0
+  subtopics:
+  - id: change.improvement
+    title: Improvement
+    coverage_aspects:
+    - performance
+    - quality
+    - progress
+    - refinement
+    seed_examples:
+    - enhance
+    - make progress
+    - pick up
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: change.deterioration
+    title: Deterioration
+    coverage_aspects:
+    - decline
+    - worsening
+    - damage
+    - setbacks
+    seed_examples:
+    - deteriorate
+    - go downhill
+    - worsen
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: change.gradual_changes
+    title: Gradual changes
+    coverage_aspects:
+    - pace
+    - stages
+    - gradual transition
+    - accumulation
+    seed_examples:
+    - gradually
+    - phase out
+    - build up
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: change.sudden_changes
+    title: Sudden changes
+    coverage_aspects:
+    - abrupt shifts
+    - unexpected changes
+    - sharp variation
+    seed_examples:
+    - abrupt
+    - sudden shift
+    - surge
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: change.growth_decline
+    title: Growth and decline
+    coverage_aspects:
+    - increases
+    - decreases
+    - stagnation
+    - fluctuations
+    seed_examples:
+    - decline
+    - shrink
+    - fluctuate
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: change.adaptation
+    title: Adaptation
+    coverage_aspects:
+    - adjustment
+    - flexibility
+    - new conditions
+    - change of approach
+    seed_examples:
+    - adjust to
+    - adapt
+    - accommodate
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: change.trends
+    title: Trends
+    coverage_aspects:
+    - patterns
+    - direction
+    - stability
+    - forecasts
+    seed_examples:
+    - upward trend
+    - level off
+    - remain unchanged
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: cause_effect
+  number: 31
+  title: Cause, Effect & Conditions
+  block: functional_core
+  group: actions_changes_problem_solving
+  priority: P0
+  subtopics:
+  - id: cause_effect.causes
+    title: Causes
+    coverage_aspects:
+    - origins
+    - triggers
+    - contributing factors
+    - mechanisms
+    seed_examples:
+    - stem from
+    - trigger
+    - underlying cause
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: cause_effect.consequences
+    title: Consequences
+    coverage_aspects:
+    - outcomes
+    - impact
+    - side effects
+    - chain reactions
+    seed_examples:
+    - lead to
+    - give rise to
+    - unintended consequences
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: cause_effect.reasons
+    title: Reasons
+    coverage_aspects:
+    - motivation
+    - explanation
+    - justification
+    - circumstances
+    seed_examples:
+    - on account of
+    - due to
+    - reason behind
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: cause_effect.influence
+    title: Influence
+    coverage_aspects:
+    - direct and indirect impact
+    - contribution
+    - shaping outcomes
+    seed_examples:
+    - contribute to
+    - affect
+    - have a bearing on
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: cause_effect.dependencies
+    title: Dependencies
+    coverage_aspects:
+    - requirements
+    - reliance
+    - relationships
+    - prerequisites
+    seed_examples:
+    - depend on
+    - rely on
+    - be subject to
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: cause_effect.conditions
+    title: Conditions
+    coverage_aspects:
+    - constraints
+    - assumptions
+    - exceptions
+    - contingencies
+    seed_examples:
+    - provided that
+    - unless
+    - as long as
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: cause_effect.prevention
+    title: Prevention
+    coverage_aspects:
+    - avoiding outcomes
+    - reducing likelihood
+    - protective action
+    seed_examples:
+    - prevent someone from doing something
+    - avoid
+    - minimise the risk of
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: decision_making
+  number: 32
+  title: Decision-Making & Planning
+  block: functional_core
+  group: actions_changes_problem_solving
+  priority: P0
+  subtopics:
+  - id: decision_making.intentions
+    title: Intentions
+    coverage_aspects:
+    - goals
+    - intended actions
+    - determination
+    - changes of mind
+    seed_examples:
+    - intend to
+    - mean to
+    - have something in mind
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: decision_making.priorities
+    title: Priorities
+    coverage_aspects:
+    - importance
+    - ranking
+    - urgency
+    - resource allocation
+    seed_examples:
+    - prioritise
+    - take precedence over
+    - put first
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: decision_making.preferences
+    title: Preferences
+    coverage_aspects:
+    - likes
+    - alternatives
+    - inclinations
+    - comparative choices
+    seed_examples:
+    - would rather
+    - lean towards
+    - have a preference for
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: decision_making.alternatives
+    title: Alternatives
+    coverage_aspects:
+    - options
+    - substitutes
+    - backup plans
+    - exclusions
+    seed_examples:
+    - consider an alternative
+    - rule out
+    - opt for
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: decision_making.choices
+    title: Choices
+    coverage_aspects:
+    - selection
+    - deliberation
+    - reconsideration
+    - compromise
+    seed_examples:
+    - settle for
+    - make up your mind
+    - reconsider
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: decision_making.tradeoffs
+    title: Trade-offs
+    coverage_aspects:
+    - pros and cons
+    - compromises
+    - opportunity cost
+    - evaluation
+    seed_examples:
+    - weigh up
+    - trade-off
+    - strike a balance
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: decision_making.risks
+    title: Risks
+    coverage_aspects:
+    - uncertain outcomes
+    - assessment
+    - mitigation
+    - willingness
+    seed_examples:
+    - take a chance
+    - assess the risk
+    - risk outweighs the benefit
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: decision_making.planning
+    title: Planning
+    coverage_aspects:
+    - preparation
+    - scheduling
+    - steps
+    - constraints
+    seed_examples:
+    - take into account
+    - draw up a plan
+    - plan for
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: decision_making.commitments
+    title: Commitments
+    coverage_aspects:
+    - promises
+    - obligations
+    - follow-through
+    - feasibility
+    seed_examples:
+    - commit to
+    - follow through on
+    - back out of
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: problems
+  number: 33
+  title: Problems & Solutions
+  block: functional_core
+  group: actions_changes_problem_solving
+  priority: P0
+  subtopics:
+  - id: problems.identification
+    title: Identifying problems
+    coverage_aspects:
+    - symptoms
+    - diagnosis
+    - causes
+    - scope
+    seed_examples:
+    - pinpoint the problem
+    - identify the root cause
+    - narrow down
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: problems.difficulties
+    title: Difficulties
+    coverage_aspects:
+    - obstacles
+    - complications
+    - inconvenience
+    - challenges
+    seed_examples:
+    - run into an issue
+    - obstacle
+    - struggle to
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: problems.attempts
+    title: Attempts
+    coverage_aspects:
+    - trying
+    - approaches
+    - persistence
+    - experiments
+    seed_examples:
+    - give it a try
+    - make an attempt
+    - trial and error
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: problems.mistakes
+    title: Mistakes
+    coverage_aspects:
+    - errors
+    - oversights
+    - misjudgement
+    - correction
+    seed_examples:
+    - mess up
+    - make a mistake
+    - misjudge
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: problems.solutions
+    title: Finding solutions
+    coverage_aspects:
+    - ideas
+    - reasoning
+    - remedies
+    - alternatives
+    seed_examples:
+    - come up with a solution
+    - figure out
+    - sort out
+    recommended_vocabulary_range:
+      min: 40
+      max: 70
+  - id: problems.action
+    title: Taking action
+    coverage_aspects:
+    - implementation
+    - response
+    - initiative
+    - repair
+    seed_examples:
+    - take action
+    - tackle
+    - address an issue
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: problems.overcoming
+    title: Overcoming obstacles
+    coverage_aspects:
+    - coping
+    - persistence
+    - recovery
+    - resolution
+    seed_examples:
+    - overcome
+    - cope with
+    - work around a problem
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+- id: thinking
+  number: 34
+  title: Thinking, Knowledge & Understanding
+  block: functional_core
+  group: thinking_communication
+  priority: P0
+  subtopics:
+  - id: thinking.awareness
+    title: Awareness
+    coverage_aspects:
+    - noticing
+    - recognition
+    - consciousness
+    - attention
+    seed_examples:
+    - be aware of
+    - become aware of
+    - notice
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: thinking.understanding
+    title: Understanding
+    coverage_aspects:
+    - comprehension
+    - interpretation
+    - clarity
+    - confusion
+    seed_examples:
+    - make sense of
+    - comprehend
+    - get the point
+    recommended_vocabulary_range:
+      min: 35
+      max: 60
+  - id: thinking.learning
+    title: Learning
+    coverage_aspects:
+    - discovery
+    - acquisition
+    - knowledge development
+    - practice
+    seed_examples:
+    - find out
+    - learn from
+    - deepen your understanding
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: thinking.remembering
+    title: Remembering
+    coverage_aspects:
+    - recall
+    - recollection
+    - reminders
+    - recognition
+    seed_examples:
+    - recall
+    - ring a bell
+    - keep in mind
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: thinking.forgetting
+    title: Forgetting
+    coverage_aspects:
+    - lapses
+    - overlooked details
+    - memory failures
+    seed_examples:
+    - slip your mind
+    - forget about
+    - overlook
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: thinking.realising
+    title: Realising
+    coverage_aspects:
+    - insight
+    - recognition
+    - discovery
+    - sudden understanding
+    seed_examples:
+    - realise
+    - it dawned on me
+    - it occurred to me
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: thinking.reasoning
+    title: Reasoning
+    coverage_aspects:
+    - deduction
+    - inference
+    - evaluation
+    - conclusions
+    seed_examples:
+    - draw a conclusion
+    - infer
+    - come to a conclusion
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: thinking.assumptions
+    title: Assumptions
+    coverage_aspects:
+    - belief without proof
+    - expectations
+    - premises
+    - verification
+    seed_examples:
+    - assume
+    - make an assumption
+    - take it for granted that
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+- id: certainty
+  number: 35
+  title: Certainty, Possibility & Uncertainty
+  block: functional_core
+  group: thinking_communication
+  priority: P0
+  subtopics:
+  - id: certainty.probability
+    title: Probability
+    coverage_aspects:
+    - likelihood
+    - chances
+    - relative probability
+    seed_examples:
+    - be likely to
+    - chances are
+    - highly unlikely
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: certainty.predictions
+    title: Predictions
+    coverage_aspects:
+    - future outcomes
+    - forecasts
+    - anticipation
+    seed_examples:
+    - be bound to
+    - foresee
+    - predict
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: certainty.doubt
+    title: Doubt
+    coverage_aspects:
+    - hesitation
+    - scepticism
+    - questioning
+    - reservations
+    seed_examples:
+    - have doubts about
+    - be sceptical of
+    - questionable
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: certainty.confidence
+    title: Confidence
+    coverage_aspects:
+    - certainty
+    - conviction
+    - assurance
+    - evidence
+    seed_examples:
+    - be convinced that
+    - without a doubt
+    - feel confident about
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: certainty.possibility
+    title: Possibility
+    coverage_aspects:
+    - feasibility
+    - alternatives
+    - potential outcomes
+    seed_examples:
+    - be feasible
+    - there is a chance that
+    - cannot rule out
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: certainty.expectations
+    title: Expectations
+    coverage_aspects:
+    - anticipated results
+    - norms
+    - deviations
+    - obligations
+    seed_examples:
+    - be expected to
+    - be supposed to
+    - live up to expectations
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: certainty.speculation
+    title: Speculation
+    coverage_aspects:
+    - inference
+    - unconfirmed claims
+    - tentative conclusions
+    seed_examples:
+    - apparently
+    - presumably
+    - I would imagine that
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: opinions
+  number: 36
+  title: Opinions, Arguments & Discussion
+  block: functional_core
+  group: thinking_communication
+  priority: P0
+  subtopics:
+  - id: opinions.opinions
+    title: Expressing opinions
+    coverage_aspects:
+    - viewpoints
+    - tentative positions
+    - personal judgements
+    seed_examples:
+    - from my perspective
+    - as far as I'm concerned
+    - in my view
+    recommended_vocabulary_range:
+      min: 35
+      max: 50
+  - id: opinions.agreement
+    title: Agreement
+    coverage_aspects:
+    - shared views
+    - partial agreement
+    - acknowledgement
+    seed_examples:
+    - I couldn't agree more.
+    - see your point
+    - be on the same page
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: opinions.disagreement
+    title: Disagreement
+    coverage_aspects:
+    - dissent
+    - objections
+    - tact
+    - counterpoints
+    seed_examples:
+    - I'm not so sure about that.
+    - disagree with
+    - beg to differ
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: opinions.justification
+    title: Justification
+    coverage_aspects:
+    - reasons
+    - evidence
+    - explanation
+    - defence
+    seed_examples:
+    - justify
+    - back up a claim
+    - the reason is that
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: opinions.persuasion
+    title: Persuasion
+    coverage_aspects:
+    - convincing
+    - influence
+    - recommendations
+    - argumentation
+    seed_examples:
+    - talk someone into
+    - make a case for
+    - persuade
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: opinions.criticism
+    title: Criticism
+    coverage_aspects:
+    - evaluation
+    - shortcomings
+    - constructive feedback
+    - objections
+    seed_examples:
+    - point out a flaw
+    - constructive criticism
+    - take issue with
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: opinions.clarification
+    title: Clarification
+    coverage_aspects:
+    - checking understanding
+    - resolving ambiguity
+    - defining terms
+    seed_examples:
+    - could you clarify what you mean?
+    - to be clear
+    - elaborate on
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: opinions.compromise
+    title: Compromise
+    coverage_aspects:
+    - negotiation
+    - concessions
+    - reconciliation
+    - mutual agreement
+    seed_examples:
+    - meet halfway
+    - reach a compromise
+    - concede a point
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+- id: communication
+  number: 37
+  title: Communication & Storytelling
+  block: functional_core
+  group: thinking_communication
+  priority: P0
+  subtopics:
+  - id: communication.explaining
+    title: Explaining
+    coverage_aspects:
+    - definitions
+    - steps
+    - examples
+    - simplification
+    seed_examples:
+    - the point is that
+    - to put it simply
+    - for instance
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: communication.experiences
+    title: Describing experiences
+    coverage_aspects:
+    - narrative sequence
+    - background
+    - outcomes
+    - reactions
+    seed_examples:
+    - it turned out that
+    - end up doing
+    - before I knew it
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: communication.connecting
+    title: Connecting ideas
+    coverage_aspects:
+    - addition
+    - contrast
+    - concessions
+    - transitions
+    seed_examples:
+    - on top of that
+    - nevertheless
+    - having said that
+    recommended_vocabulary_range:
+      min: 40
+      max: 70
+  - id: communication.rephrasing
+    title: Rephrasing
+    coverage_aspects:
+    - repair
+    - reformulation
+    - precision
+    - restatement
+    seed_examples:
+    - in other words
+    - what I mean is
+    - let me rephrase that
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: communication.emphasising
+    title: Emphasising
+    coverage_aspects:
+    - focus
+    - emphasis
+    - correction
+    - highlighting
+    seed_examples:
+    - as a matter of fact
+    - above all
+    - what matters is
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: communication.interrupting
+    title: Interrupting
+    coverage_aspects:
+    - polite interruption
+    - clarification
+    - turn-taking
+    - resumption
+    seed_examples:
+    - sorry to interrupt
+    - may I jump in?
+    - go ahead
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: communication.summarising
+    title: Summarising
+    coverage_aspects:
+    - main ideas
+    - conclusions
+    - concise restatement
+    seed_examples:
+    - to sum up
+    - in a nutshell
+    - the bottom line is
+    recommended_vocabulary_range:
+      min: 15
+      max: 30
+  - id: communication.requests
+    title: Requests
+    coverage_aspects:
+    - polite requests
+    - permission
+    - offers
+    - practical assistance
+    seed_examples:
+    - would you mind doing something?
+    - could you possibly
+    - do you happen to know
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: communication.suggestions
+    title: Suggestions
+    coverage_aspects:
+    - advice
+    - possibilities
+    - recommendations
+    - responses
+    seed_examples:
+    - why don't we
+    - how about
+    - it might be worth doing
+    recommended_vocabulary_range:
+      min: 25
+      max: 45
+  - id: communication.conversation_management
+    title: Conversation management
+    coverage_aspects:
+    - topic changes
+    - pauses
+    - repair
+    - closing
+    - checking comprehension and repairing communication
+    seed_examples:
+    - speaking of
+    - anyway
+    - let me think for a moment
+    recommended_vocabulary_range:
+      min: 40
+      max: 70

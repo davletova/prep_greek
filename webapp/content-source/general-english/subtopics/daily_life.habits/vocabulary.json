@@ -1,0 +1,95 @@
+{
+  "subtopic_id": "daily_life.habits",
+  "vocabulary": [
+    {
+      "expression": "habit",
+      "sense_key": "regular_behaviour",
+      "meaning_ru": "привычка, регулярно повторяющееся действие"
+    },
+    {
+      "expression": "get into the habit of",
+      "sense_key": "begin_doing_regularly",
+      "meaning_ru": "приобрести привычку регулярно что-либо делать"
+    },
+    {
+      "expression": "make a habit of",
+      "sense_key": "deliberately_do_regularly",
+      "meaning_ru": "взять за правило регулярно что-либо делать"
+    },
+    {
+      "expression": "stick to a routine",
+      "sense_key": "maintain_regular_pattern",
+      "meaning_ru": "придерживаться привычного распорядка"
+    },
+    {
+      "expression": "keep up",
+      "sense_key": "continue_regular_practice",
+      "meaning_ru": "продолжать регулярно что-либо делать, не забрасывать"
+    },
+    {
+      "expression": "break a habit",
+      "sense_key": "stop_habitual_behaviour",
+      "meaning_ru": "избавиться от привычки"
+    },
+    {
+      "expression": "cut down on",
+      "sense_key": "reduce_habitual_consumption_or_activity",
+      "meaning_ru": "сократить привычное потребление или частоту какого-либо занятия"
+    },
+    {
+      "expression": "give up",
+      "sense_key": "stop_regular_activity",
+      "meaning_ru": "бросить привычное занятие, перестать что-либо делать"
+    },
+    {
+      "expression": "fall back into old habits",
+      "sense_key": "resume_previous_unwanted_behaviour",
+      "meaning_ru": "снова вернуться к прежним нежелательным привычкам"
+    },
+    {
+      "expression": "slip into the habit of",
+      "sense_key": "gradually_begin_without_intending",
+      "meaning_ru": "незаметно для себя привыкнуть что-либо делать"
+    },
+    {
+      "expression": "out of habit",
+      "sense_key": "because_of_habit_not_deliberate_choice",
+      "meaning_ru": "по привычке, а не по осознанному решению"
+    },
+    {
+      "expression": "second nature",
+      "sense_key": "learned_behaviour_feels_automatic",
+      "meaning_ru": "то, что стало совершенно привычным и выполняется автоматически"
+    },
+    {
+      "expression": "creature of habit",
+      "sense_key": "person_prefers_familiar_routines",
+      "meaning_ru": "человек, который любит привычный распорядок и неохотно его меняет"
+    },
+    {
+      "expression": "used to",
+      "sense_key": "past_habit_no_longer_current",
+      "meaning_ru": "раньше регулярно делать что-либо, но больше не делать"
+    },
+    {
+      "expression": "self-discipline",
+      "sense_key": "control_behaviour_to_follow_intentions",
+      "meaning_ru": "самодисциплина, способность следовать своим намерениям"
+    },
+    {
+      "expression": "willpower",
+      "sense_key": "determination_to_control_impulses",
+      "meaning_ru": "сила воли, способность сдерживать свои порывы"
+    },
+    {
+      "expression": "resist temptation",
+      "sense_key": "avoid_doing_something_appealing",
+      "meaning_ru": "устоять перед искушением"
+    },
+    {
+      "expression": "give in to",
+      "sense_key": "stop_resisting_desire_or_temptation",
+      "meaning_ru": "поддаться желанию или искушению"
+    }
+  ]
+}

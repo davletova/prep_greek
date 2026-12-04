@@ -1,0 +1,108 @@
+{
+  "subtopic_id": "daily_life.habits",
+  "status": "partial",
+  "inventory_status": "approved",
+  "approval_basis": "explicit_user_approval",
+  "approved_sense_count": 18,
+  "selection_decisions_path": "selection-decisions.json",
+  "pending_vocabulary_path": "../../pending-vocabulary.json",
+  "aspects": [
+    {
+      "aspect": "formation",
+      "approved_expressions": [
+        "habit",
+        "get into the habit of",
+        "make a habit of",
+        "slip into the habit of"
+      ],
+      "note": "Представлены приобретение привычки, намеренное введение правила и незаметное привыкание. Form a habit отложено до расширения; routine передано в daily_life.routines."
+    },
+    {
+      "aspect": "maintenance",
+      "approved_expressions": [
+        "stick to a routine",
+        "keep up",
+        "second nature",
+        "creature of habit"
+      ],
+      "note": "Поддержание регулярных действий, автоматизация и предпочтение привычного распорядка. Consistently запланировано в time.frequency."
+    },
+    {
+      "aspect": "breaking habits",
+      "approved_expressions": [
+        "break a habit",
+        "cut down on",
+        "give up",
+        "fall back into old habits"
+      ],
+      "note": "Различаются полный отказ, сокращение и возврат к прежнему поведению."
+    },
+    {
+      "aspect": "self-discipline",
+      "approved_expressions": ["self-discipline", "willpower", "resist temptation", "give in to"],
+      "note": "Самоконтроль и сопротивление соблазну. Hold yourself accountable запланировано в personality.responsibility. Избегать морализаторских примеров."
+    },
+    {
+      "aspect": "frequency",
+      "approved_expressions": ["used to"],
+      "note": "Used to описывает прошлую привычку, но не закрывает аспект частотности целиком. Every other day, more often than not и consistently запланированы в time.frequency; tend to — в personality.patterns, skip — в daily_life.routines. После их утверждения можно учитывать ссылки на эти значения."
+    },
+    {
+      "aspect": "behaviour change",
+      "approved_expressions": [
+        "get into the habit of",
+        "slip into the habit of",
+        "break a habit",
+        "cut down on",
+        "give up",
+        "fall back into old habits",
+        "out of habit"
+      ],
+      "note": "Представлены начало, сокращение, прекращение и возврат привычного поведения. Общие средства описания адаптации, усилий и небольших шагов перенесены в профильные подтемы. Replace one habit with another допустимо в примерах, но не как самостоятельная словарная единица."
+    }
+  ],
+  "existing_references": [],
+  "deduplication": {
+    "registry_path": "../../registry.json",
+    "scope": "new_general_english_inventory",
+    "approved_registry_sense_count": 18,
+    "exact_inventory_duplicates": [],
+    "near_duplicate_review": [
+      {
+        "expressions": ["get into the habit of", "make a habit of"],
+        "decision": "approved",
+        "note": "Приобретение привычки и намеренное введение правила имеют различимые акценты. Третий оборот form a habit отложен; в будущих примерах различие оставшихся конструкций должно быть выражено."
+      },
+      {
+        "expressions": ["out of habit", "second nature"],
+        "decision": "approved",
+        "note": "Причина действия и освоенный автоматизм имеют самостоятельную ценность. Without thinking перенесено в personality.patterns."
+      },
+      {
+        "expressions": ["self-discipline", "willpower"],
+        "decision": "approved",
+        "note": "Следование правилам и сопротивление текущему импульсу пересекаются, но имеют самостоятельную практическую ценность."
+      }
+    ],
+    "potential_cross_subtopic_overlaps": [
+      {
+        "subtopic_id": "personality.patterns",
+        "expressions": ["creature of habit"],
+        "note": "Утверждено в daily_life.habits как характеристика предпочтения привычного распорядка; в другой подтеме можно использовать ссылку на зарегистрированное значение."
+      }
+    ],
+    "ownership_note": "12 согласованных направлений переноса сохранены в pending-vocabulary.json. Это предложения для последующего отбора в основных подтемах, не существующие утверждённые ссылки. 18 оставшихся значений зарегистрированы за daily_life.habits; для пробной партии на 5 значений зарегистрированы 15 ID упражнений."
+  },
+  "gaps_and_limits": [
+    "Все шесть аспектов рассмотрены, но полноценное покрытие не заявляется. Частотность требует будущих межтематических ссылок; планируемые переносы ещё не считаются покрытием утверждённой лексикой.",
+    "Редакторские решения о переносах и двух исключениях применены. Оставшиеся 18 значений утверждены пользователем и зафиксированы в реестре. Утверждение словаря не означает завершённый независимый аудит или исчерпывающее покрытие подтемы.",
+    "Базовые always, often и never не добавлены отдельными целевыми значениями: они могут использоваться как знакомая вспомогательная лексика.",
+    "Рекомендуемый объём 25–40 не является минимумом. Список не дополнен искусственно ради количества.",
+    "Частотность и оценка полезности редакторские; внешние словарные или корпусные подтверждения не предоставлены."
+  ],
+  "warnings": [
+    "Словарь утверждён; создана пробная партия на 5 значений (15 упражнений), но полный банк ещё не создан и не опубликован. Состояние проверки описано в pilot-review.json.",
+    "Реестр содержит 18 утверждённых значений; глобальная уникальность относительно внешних или не переданных наборов не проверена.",
+    "Из требуемых 54 упражнений созданы и зарегистрированы 15: по 5 в каждой из трёх частей. Осталось 13 значений и 39 упражнений; части пока неполные."
+  ]
+}
