@@ -5,12 +5,14 @@ interface PracticeHomeScreenProps {
   onOpenSingleChoiceTopics: VoidHandler;
   onOpenInputTopics: VoidHandler;
   onOpenListeningTopics: VoidHandler;
+  onOpenSentenceAssembly: VoidHandler;
 }
 
 export default function PracticeHomeScreen({
   onOpenSingleChoiceTopics,
   onOpenInputTopics,
   onOpenListeningTopics,
+  onOpenSentenceAssembly,
 }: PracticeHomeScreenProps) {
   const { pack } = useLanguage();
   return (
@@ -34,6 +36,14 @@ export default function PracticeHomeScreen({
               {pack.id === "el" ? "Напиши на греческом" : "Напиши на английском"}
             </span>
             <span className="card-button__subtitle">Введите ответ самостоятельно</span>
+          </div>
+          <span className="card-button__chevron">›</span>
+        </button>
+
+        <button className="card-button" type="button" onClick={onOpenSentenceAssembly}>
+          <div className="card-button__text">
+            <span className="card-button__title">Собери перевод</span>
+            <span className="card-button__subtitle">Составьте перевод из предложенных слов</span>
           </div>
           <span className="card-button__chevron">›</span>
         </button>

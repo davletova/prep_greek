@@ -52,6 +52,10 @@ export const greekLanguagePack = {
       indexUrl: `${baseUrl}practice/listening/index.json`,
       baseUrl: `${baseUrl}practice/listening/`,
     },
+    sentenceAssembly: {
+      indexUrl: `${baseUrl}practice/sentence_assembly/index.json`,
+      baseUrl: `${baseUrl}practice/sentence_assembly/`,
+    },
     inputTopics,
     inputTopicList: [
       inputTopics.alphaTypeVerbConjugation,

@@ -10,6 +10,7 @@ interface HomeScreenProps {
   onOpenSingleChoiceTopics: VoidHandler;
   onOpenInputTopics: VoidHandler;
   onOpenListeningTopics: VoidHandler;
+  onOpenSentenceAssembly: VoidHandler;
 }
 
 export default function HomeScreen({
@@ -19,6 +20,7 @@ export default function HomeScreen({
   onOpenSingleChoiceTopics,
   onOpenInputTopics,
   onOpenListeningTopics,
+  onOpenSentenceAssembly,
 }: HomeScreenProps) {
   if (tab === "practice") {
     return (
@@ -26,6 +28,7 @@ export default function HomeScreen({
         onOpenSingleChoiceTopics={onOpenSingleChoiceTopics}
         onOpenInputTopics={onOpenInputTopics}
         onOpenListeningTopics={onOpenListeningTopics}
+        onOpenSentenceAssembly={onOpenSentenceAssembly}
       />
     );
   }

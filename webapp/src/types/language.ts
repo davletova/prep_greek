@@ -1,3 +1,4 @@
+import type { SentenceAssemblyContentConfig } from "./sentence-assembly-catalog.ts";
 import type { InputPracticeTopicDefinition } from "./practice-topic.ts";
 
 export type LanguageId = "el" | "en";
@@ -17,5 +18,6 @@ export interface LanguagePack {
     listening: { indexUrl: string; baseUrl: string };
     inputTopics?: Readonly<Record<string, InputPracticeTopicDefinition>>;
     inputTopicList: readonly InputPracticeTopicDefinition[];
+    sentenceAssembly: SentenceAssemblyContentConfig;
   };
 }

@@ -1,0 +1,68 @@
+{
+  "subtopic_id": "daily_life.habits",
+  "part": 3,
+  "exercises": [
+    {
+      "id": "sentence_assembly.daily_life.habits.habit_regular_behaviour.p3",
+      "expression": "habit",
+      "sense_key": "regular_behaviour",
+      "meaning_ru": "привычка, регулярно повторяющееся действие",
+      "example": "Despite several reminders, his habit of leaving doors unlocked has not changed.",
+      "example_ru": "Несмотря на несколько напоминаний, его привычка оставлять двери незапертыми не изменилась.",
+      "alternative_examples": [
+        "His habit of leaving doors unlocked has not changed despite several reminders.",
+        "His habit of leaving doors unlocked, despite several reminders, has not changed."
+      ],
+      "distractors": ["leave", "have", "changing", "unlocks"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.get_into_the_habit_of_begin_doing_regularly.p3",
+      "expression": "get into the habit of",
+      "sense_key": "begin_doing_regularly",
+      "meaning_ru": "приобрести привычку регулярно что-либо делать",
+      "example": "Have you got into the habit of checking prices before making a purchase?",
+      "example_ru": "У тебя появилась привычка проверять цены перед покупкой?",
+      "alternative_examples": [],
+      "distractors": ["has", "check", "on", "make"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.stick_to_a_routine_maintain_regular_pattern.p3",
+      "expression": "stick to a routine",
+      "sense_key": "maintain_regular_pattern",
+      "meaning_ru": "придерживаться привычного распорядка",
+      "example": "Although my working hours vary, I try to stick to a routine.",
+      "example_ru": "Хотя мой рабочий график меняется, я стараюсь придерживаться привычного распорядка.",
+      "alternative_examples": ["I try to stick to a routine although my working hours vary."],
+      "distractors": ["on", "sticks", "varies", "trying"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.break_a_habit_stop_habitual_behaviour.p3",
+      "expression": "break a habit",
+      "sense_key": "stop_habitual_behaviour",
+      "meaning_ru": "избавиться от привычки",
+      "example": "You may find it easier to break a habit by changing your surroundings.",
+      "example_ru": "Возможно, тебе будет легче избавиться от привычки, если ты сменишь обстановку.",
+      "alternative_examples": [
+        "By changing your surroundings, you may find it easier to break a habit."
+      ],
+      "distractors": ["breaking", "change", "on", "easy"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.out_of_habit_because_of_habit_not_deliberate_choice.p3",
+      "expression": "out of habit",
+      "sense_key": "because_of_habit_not_deliberate_choice",
+      "meaning_ru": "по привычке, а не по осознанному решению",
+      "example": "Even after moving away, he drove towards his old house out of habit.",
+      "example_ru": "Даже после переезда он по привычке поехал в сторону своего прежнего дома.",
+      "alternative_examples": [
+        "Even after moving away, out of habit, he drove towards his old house.",
+        "Even after moving away, he drove out of habit towards his old house.",
+        "Out of habit, even after moving away, he drove towards his old house.",
+        "He drove towards his old house out of habit even after moving away.",
+        "Out of habit, he drove towards his old house even after moving away.",
+        "He drove out of habit towards his old house even after moving away."
+      ],
+      "distractors": ["for", "drive", "off", "driving"]
+    }
+  ]
+}

@@ -18,5 +18,9 @@ export const englishLanguagePack = {
       baseUrl: `${baseUrl}practice/listening/`,
     },
     inputTopicList: [],
+    sentenceAssembly: {
+      indexUrl: `${baseUrl}practice/sentence_assembly/index.json`,
+      baseUrl: `${baseUrl}practice/sentence_assembly/`,
+    },
   },
 } as const satisfies LanguagePack;

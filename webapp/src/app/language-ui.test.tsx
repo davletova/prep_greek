@@ -41,9 +41,11 @@ describe("language-specific screens", () => {
         onOpenSingleChoiceTopics={vi.fn()}
         onOpenInputTopics={vi.fn()}
         onOpenListeningTopics={vi.fn()}
+        onOpenSentenceAssembly={vi.fn()}
       />
     );
     expect(html).toContain("Напиши на английском");
+    expect(html).toContain("Собери перевод");
     expect(html).not.toContain("греческом");
   });
 

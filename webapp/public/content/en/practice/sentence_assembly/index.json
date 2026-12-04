@@ -1,0 +1,138 @@
+{
+  "status": "pilot",
+  "entries": [
+    {
+      "kind": "domain",
+      "id": "general_english",
+      "title": "Общий английский",
+      "subtitle": "Активная лексика",
+      "children": [
+        {
+          "kind": "block",
+          "id": "thematic",
+          "title": "Тематическая лексика",
+          "subtitle": "Ситуации повседневной жизни",
+          "children": [
+            {
+              "kind": "group",
+              "id": "everyday_life",
+              "title": "Повседневная жизнь",
+              "subtitle": "Быт и повседневные занятия",
+              "children": [
+                {
+                  "kind": "topic",
+                  "id": "daily_life",
+                  "title": "Повседневные дела и распорядок",
+                  "subtitle": "Привычки и повседневные занятия",
+                  "children": [
+                    {
+                      "kind": "subtopic",
+                      "id": "daily_life.habits",
+                      "title": "Привычки",
+                      "subtitle": "5 значений · 15 заданий в трёх частях",
+                      "children": [
+                        {
+                          "kind": "part",
+                          "id": "daily_life.habits.p1",
+                          "title": "Часть 1 · Знакомство",
+                          "subtitle": "5 заданий",
+                          "subtopic_id": "daily_life.habits",
+                          "part": 1,
+                          "fileName": "daily_life.habits/parts/1.json",
+                          "status": "pilot",
+                          "exercise_count": 5,
+                          "expected_exercise_count": 18
+                        },
+                        {
+                          "kind": "part",
+                          "id": "daily_life.habits.p2",
+                          "title": "Часть 2 · Закрепление",
+                          "subtitle": "5 заданий",
+                          "subtopic_id": "daily_life.habits",
+                          "part": 2,
+                          "fileName": "daily_life.habits/parts/2.json",
+                          "status": "pilot",
+                          "exercise_count": 5,
+                          "expected_exercise_count": 18
+                        },
+                        {
+                          "kind": "part",
+                          "id": "daily_life.habits.p3",
+                          "title": "Часть 3 · Применение",
+                          "subtitle": "5 заданий",
+                          "subtopic_id": "daily_life.habits",
+                          "part": 3,
+                          "fileName": "daily_life.habits/parts/3.json",
+                          "status": "pilot",
+                          "exercise_count": 5,
+                          "expected_exercise_count": 18
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "kind": "group",
+              "id": "people_relationships",
+              "title": "Люди и отношения",
+              "subtitle": "Материалы скоро появятся",
+              "children": []
+            },
+            {
+              "kind": "group",
+              "id": "work_education_leisure",
+              "title": "Работа, учёба и досуг",
+              "subtitle": "Материалы скоро появятся",
+              "children": []
+            },
+            {
+              "kind": "group",
+              "id": "travel_services",
+              "title": "Путешествия и услуги",
+              "subtitle": "Материалы скоро появятся",
+              "children": []
+            },
+            {
+              "kind": "group",
+              "id": "society_environment",
+              "title": "Общество и окружающая среда",
+              "subtitle": "Материалы скоро появятся",
+              "children": []
+            }
+          ]
+        },
+        {
+          "kind": "block",
+          "id": "functional_core",
+          "title": "Функциональная и базовая лексика",
+          "subtitle": "Материалы скоро появятся",
+          "children": [
+            {
+              "kind": "group",
+              "id": "perception_description",
+              "title": "Восприятие и описание",
+              "subtitle": "Материалы скоро появятся",
+              "children": []
+            },
+            {
+              "kind": "group",
+              "id": "actions_changes_problem_solving",
+              "title": "Действия, изменения и решение проблем",
+              "subtitle": "Материалы скоро появятся",
+              "children": []
+            },
+            {
+              "kind": "group",
+              "id": "thinking_communication",
+              "title": "Мышление и общение",
+              "subtitle": "Материалы скоро появятся",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

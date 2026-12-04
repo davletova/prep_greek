@@ -20,7 +20,8 @@ export type Screen =
   | "practice-listening-topics"
   | "practice-input-topic"
   | "practice-single-choice-topic"
-  | "practice-listening-topic";
+  | "practice-listening-topic"
+  | "practice-sentence-assembly";
 
 export type VoidHandler = () => void;
 

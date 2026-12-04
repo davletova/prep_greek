@@ -10,6 +10,7 @@ import ListeningPracticeTopicScreen from "../screens/listening-practice-topic-sc
 import ListeningPracticeTopicsScreen from "../screens/listening-practice-topics-screen.tsx";
 import SingleChoicePracticeTopicScreen from "../screens/single-choice-practice-topic-screen.tsx";
 import SingleChoicePracticeTopicsScreen from "../screens/single-choice-practice-topics-screen.tsx";
+import SentenceAssemblyCatalogScreen from "../screens/sentence-assembly-catalog-screen.tsx";
 import InputPracticeTopicsScreen from "../screens/input-practice-topics-screen.tsx";
 import type { Screen, SpeakHandler, TabKey, VoidHandler } from "../types/ui.ts";
 import type { PracticeContentState } from "./use-practice-content-state.ts";
@@ -20,6 +21,7 @@ interface AppScreenRendererProps {
   isHomeScreen: boolean;
   tab: TabKey;
   onTabChange: (tab: TabKey) => void;
+  onOpenSentenceAssembly: VoidHandler;
   theory: TheoryContentState;
   practice: PracticeContentState;
   onExit: VoidHandler;
@@ -31,6 +33,7 @@ export default function AppScreenRenderer({
   isHomeScreen,
   tab,
   onTabChange,
+  onOpenSentenceAssembly,
   theory,
   practice,
   onExit,
@@ -47,7 +50,10 @@ export default function AppScreenRenderer({
           onOpenSingleChoiceTopics={practice.openSingleChoiceTopics}
           onOpenInputTopics={practice.openInputTopics}
           onOpenListeningTopics={practice.openListeningTopics}
+          onOpenSentenceAssembly={onOpenSentenceAssembly}
         />
+      ) : screen === "practice-sentence-assembly" ? (
+        <SentenceAssemblyCatalogScreen onExit={onExit} />
       ) : !pack.theory && (screen === "alphabet" || screen === "diphthongs") ? (
         <>
           <DetailScreenHeader title="Теория" onClose={onExit} />

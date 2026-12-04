@@ -45,10 +45,10 @@
     ],
     "batch_has_identical_sense_sets_in_three_parts": true,
     "published": false,
-    "preview_available": false,
+    "preview_available": true,
     "preview_status": "pilot",
     "preview_path": "webapp/public/content/en/practice/sentence_assembly/",
-    "publication_note": "Подготовлены исходники пробной партии; публичные пакеты, каталог и экран подключаются отдельно. Готовая проверенная подтема не опубликована."
+    "publication_note": "Опубликован только явно запрошенный тестовый каталог и неполные пакеты. published=false означает, что готовая проверенная подтема не опубликована; экран сборки ответа и цветная обратная связь подключены, статистика ещё не реализована."
   },
   "mechanical_validation": {
     "test_path": "../../../../src/schemas/sentence-assembly-content.test.ts",

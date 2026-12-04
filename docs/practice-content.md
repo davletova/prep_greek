@@ -12,7 +12,8 @@ retain Greek defaults. Runtime practice catalogs come from the selected package
 through `LanguageProvider`; exercise screens and mechanics are shared.
 
 English configuration lives in `webapp/src/config/language-packs/en.ts`, with
-empty practice indexes under `webapp/public/content/en/`. Add topics to these
+practice indexes under `webapp/public/content/en/`. Legacy modes are still empty;
+Sentence Assembly has a pilot catalog tracked in internal metadata. Add topics to these
 indexes as content becomes available; register input topics in `inputTopicList`.
 English theory is intentionally unavailable and displays a placeholder.
 The validator checks both languages' indexed practice; Greek generators still
@@ -32,6 +33,64 @@ content. Legacy `audio-to-greek` remains supported. Voice availability depends
 on the browser/device; verify playback in Telegram on target devices.
 
 One file contains a collection of exercises for one topic or set.
+
+## Sentence Assembly catalog and navigation
+
+Each language config exposes `practice.sentenceAssembly` with `indexUrl` and
+`baseUrl`, targeting `content/<language>/practice/sentence_assembly/`.
+The strict catalog is separate from the eight-field exercise contract:
+`{ status: "pilot" | "ready", entries: [...] }`. Nested entries preserve the
+curriculum hierarchy: domain → block → group → topic → subtopic → part.
+Sections contain `id`, `kind`, Russian `title`/`subtitle`, and `children`.
+Parts contain `subtopic_id`, `part`, a relative JSON `fileName`, `status`,
+`exercise_count`, and `expected_exercise_count` alongside their display fields.
+Do not add catalog metadata to exercise packages.
+
+The shared content service validates catalogs, package schemas, and agreement
+of subtopic, part number, and exercise count. Unsafe relative paths, duplicate
+IDs/files/part numbers, invalid hierarchy and incomplete parts labelled ready
+are rejected. Catalog and public/source parity checks run in `npm run test`;
+the legacy standalone JSON validator continues to cover the existing modes.
+
+English currently exposes only the `daily_life.habits` preview: 5 of 18 senses,
+three partial packages with 5 of 18 exercises each. Both catalog and leaves are
+marked `pilot` in metadata; this is explicitly requested preview availability,
+not a finished or independently language-reviewed publication. The UI shows
+ordinary descriptions and available exercise counts, without pilot/test badges
+or incomplete-content notices. Greek has an empty catalog
+and uses the same screen's placeholder.
+
+After editing pilot source packages, run from the repository root:
+
+```bash
+node webapp/scripts/sync-sentence-assembly-pilot.mjs
+npm run test --prefix webapp
+```
+
+This synchronization script is deliberately limited to the current 15-exercise
+pilot. Expanding it requires reviewing the source, catalog counts and completeness
+metadata together. Do not edit the generated public copies independently.
+
+The practice card opens `#/practice/sentence-assembly` directly to a flat list of
+all eight logical groups from both Thematic Vocabulary and Functional & Core
+Vocabulary. Domain/block remain in the data and URLs, but are not extra UI steps.
+Groups without content are visible and open the shared empty-state placeholder.
+Descendant hashes contain the URI-encoded full catalog path, so reload and browser
+back/forward restore selections. Old domain/block links show the same flat group
+list. The in-app back action from a group returns straight to that list; below
+the group it returns to the parent. Unknown or obsolete paths offer a return to
+the catalog. Language changes remount the mode with the selected
+language's catalog. Selecting a part now opens `SentenceAssemblyPracticeScreen`
+with the Russian prompt, assembled answer, stable word-bank slots, and a check
+button. Clicking an answer tile returns it to its original bank slot. Any nonempty
+answer can be checked; checked attempts lock editing and show a next button.
+Correct user answers are green; incorrect answers are red. After every check,
+the canonical translation is displayed in green directly below, including for
+accepted alternatives, without a visible heading or success/error explanation.
+The next button uses the existing success or light danger palette. Repeated checks preserve the same
+result; next clears feedback. Statistics integration remains a subsequent step. Canonical answers and target expressions are not exposed
+during assembly. Loading, error/retry and empty states remain supported, and stale
+packages are hidden while another part loads.
 
 ## Single-choice topic index
 

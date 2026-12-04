@@ -1,3 +1,4 @@
+import { SENTENCE_ASSEMBLY_HASH } from "./sentence-assembly-navigation.ts";
 import type { Screen, TabKey } from "../types/ui.ts";
 
 const HOME_HASH = "#/";
@@ -13,6 +14,7 @@ const SCREEN_TO_HASH: Record<Screen, string> = {
   "practice-input-topic": "#/practice/input",
   "practice-single-choice-topic": "#/practice/single-choice",
   "practice-listening-topic": "#/practice/listening",
+  "practice-sentence-assembly": SENTENCE_ASSEMBLY_HASH,
 };
 
 const HASH_TO_SCREEN: Record<string, Screen> = {
@@ -22,6 +24,7 @@ const HASH_TO_SCREEN: Record<string, Screen> = {
   "#/practice/single-choice": "practice-single-choice-topics",
   "#/practice/input": "practice-input-topics",
   "#/practice/listening": "practice-listening-topics",
+  [SENTENCE_ASSEMBLY_HASH]: "practice-sentence-assembly",
 };
 
 export function normalizeScreenHash(hash: string): string {
@@ -41,7 +44,9 @@ export function screenToHash(screen: Screen): string {
 }
 
 export function screenFromHash(hash: string): Screen {
-  return HASH_TO_SCREEN[normalizeScreenHash(hash)] ?? "home";
+  const normalized = normalizeScreenHash(hash);
+  if (normalized.startsWith(`${SENTENCE_ASSEMBLY_HASH}/`)) return "practice-sentence-assembly";
+  return HASH_TO_SCREEN[normalized] ?? "home";
 }
 
 export function homeTabForScreen(screen: Screen): TabKey {

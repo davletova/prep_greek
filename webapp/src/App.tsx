@@ -34,6 +34,7 @@ function AppSession({ tab, setTab }: { tab: TabKey; setTab: (tab: TabKey) => voi
       isHomeScreen={isHomeScreen}
       tab={tab}
       onTabChange={setTab}
+      onOpenSentenceAssembly={() => setScreen("practice-sentence-assembly")}
       theory={theory}
       practice={practice}
       onExit={handleExitWithHomeTab}
