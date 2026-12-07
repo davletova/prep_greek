@@ -52,6 +52,12 @@
   font-size: var(--text-title-small);
 }
 
+.app__title--detail {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
 .app__title--centered {
   text-align: center;
 }

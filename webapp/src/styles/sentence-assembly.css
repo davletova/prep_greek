@@ -39,6 +39,8 @@
 }
 
 .sentence-assembly-card .practice-card__question {
+  font-size: 23px;
+  font-weight: 500;
   overflow-wrap: anywhere;
 }
 

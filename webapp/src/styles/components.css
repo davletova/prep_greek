@@ -270,16 +270,17 @@
 }
 
 .close-button {
-  border: var(--border-width-surface) solid var(--color-surface-border);
-  background: var(--color-surface-translucent);
+  border: none;
+  background: transparent;
   color: var(--color-text-interactive);
   min-width: var(--control-hit-target);
   width: var(--control-hit-target);
   min-height: var(--control-hit-target);
   height: var(--control-hit-target);
-  border-radius: var(--radius-control);
-  font-size: 22px;
-  font-weight: 600;
+  padding: 0;
+  flex-shrink: 0;
+  font-size: 18px;
+  font-weight: 500;
   cursor: pointer;
   line-height: 1;
 }

@@ -14,7 +14,7 @@ export default function DetailScreenHeader({
   return (
     <header className="app__header app__header--compact">
       <div>
-        <h1 className="app__title app__title--small">{title}</h1>
+        <h1 className="app__title app__title--detail">{title}</h1>
       </div>
       <button className="close-button" type="button" onClick={onClose} aria-label={closeLabel}>
         ×
