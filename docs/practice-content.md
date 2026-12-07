@@ -101,6 +101,10 @@ Canonical answers and target expressions are not exposed
 during assembly. Loading, error/retry and empty states remain supported, and stale
 packages are hidden while another part loads.
 
+Full browser QA, known legacy issues, and the remaining real-Telegram checklist
+are documented in [sentence-assembly-qa.md](sentence-assembly-qa.md).
+Run the isolated Chrome scenarios with `npm run test:browser --prefix webapp`.
+
 ## Single-choice topic index
 
 `webapp/public/content/el/practice/single_choice/index.json` stores topic metadata:
