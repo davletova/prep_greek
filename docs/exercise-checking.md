@@ -88,7 +88,20 @@ or success/error explanation. The answer retains an accessible label and polite
 live announcement. The next button uses success colors or light danger
 background/red text. Repeated checks are no-ops, including late saved handlers;
 next clears the result and correction.
-Statistics writes are still deferred to their separate integration step. The UI displays no test-material notices. Mounted
+Checked results are persisted by the hook through `recordPracticeAnswer`, using
+the existing shared storage key and serialized write queue. A per-instance
+WeakSet of runtime question objects marks each attempt before starting storage:
+effect replay, rerenders, double checks and stale callbacks do not enqueue a
+second write. New visits to the same source exercise have new runtime objects and
+count as new attempts. Empty, unchecked and abandoned answers are not counted.
+Language/part changes reset only training state; pending writes continue without
+modifying the new attempt. Storage failures are logged, do not block next, and
+are not automatically retried because the remote write may already have applied.
+The profile's `loadPracticeStats` waits for queued writes/resets; internal queue
+operations use a non-waiting private read to avoid a self-deadlock.
+
+The UI displays no test-material notices. Audio, hints, dragging and reporting
+unlisted answers remain out of scope. Mounted
 hook tests use React 18's matching dev-only `react-test-renderer`; no production
 dependency or DOM emulation was added.
 

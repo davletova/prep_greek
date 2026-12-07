@@ -4,6 +4,7 @@ import { LanguageContext } from "../app/language-context.ts";
 import { englishLanguagePack } from "../config/language-packs/en.ts";
 import { sentenceAssemblyPackageSchema } from "../schemas/sentence-assembly.ts";
 import { tokenizeSentenceAssemblyText } from "../lib/exercises/sentence-assembly-text.ts";
+import { createEmptyPracticeStats } from "../lib/practice-stats.ts";
 import { recordPracticeAnswer } from "../lib/practice-stats-storage.ts";
 import pilot from "../../content-source/general-english/subtopics/daily_life.habits/parts/3.json";
 import SentenceAssemblyPracticeScreen from "./sentence-assembly-practice-screen.tsx";
@@ -86,6 +87,7 @@ function action(root: ReactTestInstance, label: string) {
 
 beforeEach(() => {
   vi.clearAllMocks();
+  vi.mocked(recordPracticeAnswer).mockResolvedValue(createEmptyPracticeStats());
   vi.stubGlobal("window", {
     setTimeout: globalThis.setTimeout,
     clearTimeout: globalThis.clearTimeout,
@@ -178,7 +180,7 @@ describe("Sentence Assembly practice screen", () => {
     });
     expect(action(root, "Проверить").props.disabled).toBe(true);
     expect(root.findAllByProps({ "aria-label": "Собранный ответ" })).toHaveLength(0);
-    expect(recordPracticeAnswer).not.toHaveBeenCalled();
+    expect(recordPracticeAnswer).toHaveBeenCalledExactlyOnceWith(false);
   });
 
   it("can assemble and check the complete canonical answer without reordering the bank", () => {
@@ -215,7 +217,7 @@ describe("Sentence Assembly practice screen", () => {
     expect(
       root.findByProps({ className: "sentence-assembly-card__correct-answer" }).props.children
     ).toBe(target.example);
-    expect(recordPracticeAnswer).not.toHaveBeenCalled();
+    expect(recordPracticeAnswer).toHaveBeenCalledExactlyOnceWith(true);
   });
 
   it("marks an accepted alternative green and still shows the canonical answer", () => {
@@ -267,7 +269,7 @@ describe("Sentence Assembly practice screen", () => {
     expect(root.findAllByProps({ role: "status" })).toHaveLength(0);
     expect(action(root, "Проверить").props.disabled).toBe(true);
     expect(action(root, "Проверить").props.className).toBe("nav-button nav-button--primary");
-    expect(recordPracticeAnswer).not.toHaveBeenCalled();
+    expect(recordPracticeAnswer).toHaveBeenCalledExactlyOnceWith(false);
   });
 
   it("does not show stale questions while another part loads and supports retry", () => {

@@ -48,7 +48,7 @@
     "preview_available": true,
     "preview_status": "pilot",
     "preview_path": "webapp/public/content/en/practice/sentence_assembly/",
-    "publication_note": "Опубликован только явно запрошенный тестовый каталог и неполные пакеты. published=false означает, что готовая проверенная подтема не опубликована; экран сборки ответа и цветная обратная связь подключены, статистика ещё не реализована."
+    "publication_note": "Опубликован только явно запрошенный тестовый каталог и неполные пакеты. published=false означает, что готовая проверенная подтема не опубликована; экран сборки ответа, цветная обратная связь и общая статистика практики подключены."
   },
   "mechanical_validation": {
     "test_path": "../../../../src/schemas/sentence-assembly-content.test.ts",

@@ -88,7 +88,16 @@ Correct user answers are green; incorrect answers are red. After every check,
 the canonical translation is displayed in green directly below, including for
 accepted alternatives, without a visible heading or success/error explanation.
 The next button uses the existing success or light danger palette. Repeated checks preserve the same
-result; next clears feedback. Statistics integration remains a subsequent step. Canonical answers and target expressions are not exposed
+result; next clears feedback. Checked attempts are recorded once in the existing
+shared `practice_stats` key, including accepted alternatives and incomplete
+incorrect answers. Unchecked or abandoned answers are not counted. Reopening an
+exercise creates a new attempt; changing part or language clears the training
+state without clearing totals. Each part uses its own independently shuffled
+session order through the shared session index shuffler. The profile waits for
+pending queued writes before reading totals, so an immediate exit does not show
+stale statistics. Storage failures are logged without blocking further practice;
+there is no automatic retry that could duplicate an ambiguously applied write.
+Canonical answers and target expressions are not exposed
 during assembly. Loading, error/retry and empty states remain supported, and stale
 packages are hidden while another part loads.
 

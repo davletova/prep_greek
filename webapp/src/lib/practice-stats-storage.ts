@@ -17,9 +17,16 @@ function parsePracticeStatsJson(value: string | null): PracticeStats {
   return normalizePracticeStats(JSON.parse(value));
 }
 
-export async function loadPracticeStats(): Promise<PracticeStats> {
+async function readPracticeStats(): Promise<PracticeStats> {
   const rawStats = await getStorageItem(PRACTICE_STATS_STORAGE_KEY);
   return prunePracticeStats(parsePracticeStatsJson(rawStats));
+}
+
+export async function loadPracticeStats(): Promise<PracticeStats> {
+  // The profile can open before an answer's asynchronous write finishes.
+  // Internal queued writes use readPracticeStats directly to avoid self-waiting.
+  await statsWriteQueue;
+  return readPracticeStats();
 }
 
 export async function savePracticeStats(stats: PracticeStats): Promise<void> {
@@ -30,7 +37,7 @@ let statsWriteQueue: Promise<unknown> = Promise.resolve();
 
 export async function recordPracticeAnswer(correct: boolean): Promise<PracticeStats> {
   const write = statsWriteQueue.then(async () => {
-    const stats = await loadPracticeStats();
+    const stats = await readPracticeStats();
     const nextStats = recordPracticeAnswerInStats(stats, correct);
     await savePracticeStats(nextStats);
     return nextStats;

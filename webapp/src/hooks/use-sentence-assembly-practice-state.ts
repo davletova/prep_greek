@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useReducer, useRef } from "react";
+import { recordPracticeAnswer } from "../lib/practice-stats-storage.ts";
 import {
   createSentenceAssemblySession,
   currentSentenceAssemblyExercise,
@@ -28,6 +29,16 @@ export function useSentenceAssemblyPracticeState(
   }, [initialSession]);
   const advancedQuestionRef = useRef<SentenceAssemblyRuntimeQuestion | null>(null);
   const question = session.question;
+  const recordedAttemptsRef = useRef(new WeakSet<SentenceAssemblyRuntimeQuestion>());
+  useEffect(() => {
+    if (!question || !session.result || recordedAttemptsRef.current.has(question)) return;
+    // Mark before starting asynchronous storage: effect replay and repeated clicks
+    // must not enqueue a second write, even if the first request is still pending.
+    recordedAttemptsRef.current.add(question);
+    void recordPracticeAnswer(session.result.correct).catch((error) => {
+      console.warn("Failed to save practice stats", error);
+    });
+  }, [question, session.result]);
   const activeQuestionRef = useRef<SentenceAssemblyRuntimeQuestion | null>(null);
   useEffect(() => {
     activeQuestionRef.current = question;

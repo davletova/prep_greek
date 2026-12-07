@@ -1,12 +1,17 @@
 import { StrictMode } from "react";
 import { act, create, type ReactTestRenderer } from "react-test-renderer";
-import { afterEach, describe, expect, it, vi } from "vitest";
+import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import pilot from "../../content-source/general-english/subtopics/daily_life.habits/parts/1.json";
 import { sentenceAssemblyPackageSchema } from "../schemas/sentence-assembly.ts";
 import * as runtime from "../lib/exercises/build-sentence-assembly-runtime-question.ts";
+import { recordPracticeAnswer } from "../lib/practice-stats-storage.ts";
+import { createEmptyPracticeStats } from "../lib/practice-stats.ts";
+import * as randomHelpers from "../lib/random.ts";
 import { tokenizeSentenceAssemblyText } from "../lib/exercises/sentence-assembly-text.ts";
 import type { SentenceAssemblyExercise } from "../types/sentence-assembly.ts";
 import { useSentenceAssemblyPracticeState } from "./use-sentence-assembly-practice-state.ts";
+
+vi.mock("../lib/practice-stats-storage.ts", () => ({ recordPracticeAnswer: vi.fn() }));
 
 const exercises = sentenceAssemblyPackageSchema.parse(pilot).exercises;
 type PracticeState = ReturnType<typeof useSentenceAssemblyPracticeState>;
@@ -68,6 +73,10 @@ function fillCanonical(session: ReturnType<typeof mount>) {
   });
   return ids;
 }
+
+beforeEach(() => {
+  vi.mocked(recordPracticeAnswer).mockReset().mockResolvedValue(createEmptyPracticeStats());
+});
 
 afterEach(() => {
   act(() => {
@@ -160,6 +169,7 @@ describe("Sentence Assembly practice state", () => {
     expect(session.state.hasChecked).toBe(true);
     expect(session.state.isCorrect).toBe(true);
     expect(session.state.correctAnswer).toBe(exercise.example);
+    expect(recordPracticeAnswer).toHaveBeenCalledExactlyOnceWith(true);
   });
 
   it("does not check an empty answer or advance before checking", () => {
@@ -175,6 +185,7 @@ describe("Sentence Assembly practice state", () => {
     expect(session.state.isCorrect).toBeNull();
     expect(session.state.question).toBe(original);
     expect(session.state.currentIndex).toBe(0);
+    expect(recordPracticeAnswer).not.toHaveBeenCalled();
   });
 
   it("checks incomplete answers and locks editing and repeat checks after an error", () => {
@@ -200,6 +211,7 @@ describe("Sentence Assembly practice state", () => {
       session.state.selectTile(second!.id);
     });
     expect(session.state.selectedTileIds).toEqual([first!.id]);
+    expect(recordPracticeAnswer).toHaveBeenCalledExactlyOnceWith(false);
   });
 
   it("advances once on a double click, clears feedback and ignores handlers from the old attempt", () => {
@@ -286,6 +298,116 @@ describe("Sentence Assembly practice state", () => {
     });
     expect(session.state.selectedTiles).toEqual([]);
     expect(builder).toHaveBeenCalledTimes(builds);
+  });
+
+  it("creates independent exercise orders for different parts using the shared session shuffler", () => {
+    const shuffler = vi
+      .spyOn(randomHelpers, "createShuffledIndices")
+      .mockReturnValueOnce([0, 1, 2, 3, 4])
+      .mockReturnValueOnce([4, 3, 2, 1, 0]);
+    const first = mount(exercises, "en:part:1");
+    const second = mount(exercises, "en:part:2");
+    expect(shuffler).toHaveBeenCalledTimes(2);
+    expect(first.state.question?.id).toBe(exercises[0]!.id);
+    expect(second.state.question?.id).toBe(exercises[4]!.id);
+    fillCanonical(first);
+    act(() => {
+      first.state.checkAnswer();
+    });
+    expect(second.state.hasChecked).toBe(false);
+    expect(second.state.answerText).toBe("");
+    expect(recordPracticeAnswer).toHaveBeenCalledExactlyOnceWith(true);
+  });
+
+  it("writes once while saving is pending and counts a later attempt at the same exercise separately", async () => {
+    let finish!: (value: ReturnType<typeof createEmptyPracticeStats>) => void;
+    vi.mocked(recordPracticeAnswer).mockReturnValueOnce(
+      new Promise((resolve) => {
+        finish = resolve;
+      })
+    );
+    const only = [exercises[0]!];
+    const session = mount(only, "en:part:1", true);
+    fillCanonical(session);
+    const check = session.state.checkAnswer;
+    act(() => {
+      check();
+      check();
+    });
+    session.update(only);
+    act(() => {
+      check();
+    });
+    expect(recordPracticeAnswer).toHaveBeenCalledExactlyOnceWith(true);
+    act(() => {
+      session.state.nextQuestion();
+    });
+    fillCanonical(session);
+    act(() => {
+      session.state.checkAnswer();
+    });
+    expect(recordPracticeAnswer).toHaveBeenCalledTimes(2);
+    expect(vi.mocked(recordPracticeAnswer).mock.calls).toEqual([[true], [true]]);
+    await act(async () => {
+      finish(createEmptyPracticeStats());
+    });
+    expect(session.state.hasChecked).toBe(true);
+    expect(recordPracticeAnswer).toHaveBeenCalledTimes(2);
+  });
+
+  it("does not block the next question or retry a possibly applied write when storage rejects", async () => {
+    const warning = vi.spyOn(console, "warn").mockImplementation(() => {});
+    vi.mocked(recordPracticeAnswer).mockRejectedValueOnce(new Error("Cloud unavailable"));
+    const session = mount();
+    const tile = session.state.question!.tiles[0]!;
+    act(() => {
+      session.state.selectTile(tile.id);
+    });
+    const check = session.state.checkAnswer;
+    await act(async () => {
+      check();
+      check();
+    });
+    expect(session.state.canNext).toBe(true);
+    expect(recordPracticeAnswer).toHaveBeenCalledExactlyOnceWith(false);
+    expect(warning).toHaveBeenCalledWith("Failed to save practice stats", expect.any(Error));
+    act(() => {
+      check();
+      session.state.nextQuestion();
+    });
+    expect(session.state.hasChecked).toBe(false);
+    expect(recordPracticeAnswer).toHaveBeenCalledTimes(1);
+  });
+
+  it("resets language/part state without losing a pending result or counting abandoned answers", async () => {
+    let finish!: (value: ReturnType<typeof createEmptyPracticeStats>) => void;
+    vi.mocked(recordPracticeAnswer).mockReturnValueOnce(
+      new Promise((resolve) => {
+        finish = resolve;
+      })
+    );
+    const session = mount(exercises, "en:part:1");
+    fillCanonical(session);
+    act(() => {
+      session.state.checkAnswer();
+    });
+    const old = session.state;
+    session.update(exercises, "el:part:1");
+    expect(session.state.hasChecked).toBe(false);
+    expect(session.state.answerText).toBe("");
+    act(() => {
+      session.state.selectTile(session.state.question!.tiles[0]!.id);
+    });
+    session.update(exercises, "en:part:2");
+    act(() => {
+      old.checkAnswer();
+    });
+    await act(async () => {
+      finish(createEmptyPracticeStats());
+    });
+    expect(session.state.correctAnswer).toBeNull();
+    expect(session.state.answerText).toBe("");
+    expect(recordPracticeAnswer).toHaveBeenCalledExactlyOnceWith(true);
   });
 
   it("handles empty/loading content and StrictMode rerenders without stale selections", () => {
