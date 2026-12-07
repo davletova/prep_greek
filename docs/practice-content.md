@@ -52,8 +52,8 @@ IDs/files/part numbers, invalid hierarchy and incomplete parts labelled ready
 are rejected. Catalog and public/source parity checks run in `npm run test`;
 the legacy standalone JSON validator continues to cover the existing modes.
 
-English currently exposes only the `daily_life.habits` preview: 5 of 18 senses,
-three partial packages with 5 of 18 exercises each. Both catalog and leaves are
+English currently exposes all 18 approved `daily_life.habits` senses:
+three complete packages with 18 exercises each (54 total). Both catalog and leaves are
 marked `pilot` in metadata; this is explicitly requested preview availability,
 not a finished or independently language-reviewed publication. The UI shows
 ordinary descriptions and available exercise counts, without pilot/test badges
@@ -67,9 +67,11 @@ node webapp/scripts/sync-sentence-assembly-pilot.mjs
 npm run test --prefix webapp
 ```
 
-This synchronization script is deliberately limited to the current 15-exercise
-pilot. Expanding it requires reviewing the source, catalog counts and completeness
-metadata together. Do not edit the generated public copies independently.
+This synchronization script is deliberately limited to the current 54-exercise
+habits pilot and updates catalog counts together with public packages. The new
+39 exercises were merged using `node webapp/scripts/merge-habits-drafts.mjs`;
+this command is idempotent and rejects conflicting revisions. Expanding the
+inventory requires reviewing source, catalog counts and completeness metadata together. Do not edit the generated public copies independently.
 
 The practice card opens `#/practice/sentence-assembly` directly to a flat list of
 all eight logical groups from both Thematic Vocabulary and Functional & Core

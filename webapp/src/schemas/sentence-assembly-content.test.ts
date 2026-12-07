@@ -41,18 +41,8 @@ describe("Sentence Assembly pilot content", () => {
     const partIdentities: string[][] = [];
     const examplesBySense = new Map<string, Set<string>>();
     const approved = new Map(registry.approved_senses.map((sense) => [identity(sense), sense]));
-    const pilot = [
-      "habit",
-      "get into the habit of",
-      "stick to a routine",
-      "break a habit",
-      "out of habit",
-    ];
-    const expectedIdentities = inventory.vocabulary
-      .filter((sense) => pilot.includes(sense.expression))
-      .map(identity)
-      .sort();
-    expect(expectedIdentities).toHaveLength(5);
+    const expectedIdentities = inventory.vocabulary.map(identity).sort();
+    expect(expectedIdentities).toHaveLength(18);
 
     for (const part of [1, 2, 3]) {
       const pack = sentenceAssemblyPackageSchema.parse(
@@ -61,7 +51,7 @@ describe("Sentence Assembly pilot content", () => {
       expect(Object.keys(pack).sort()).toEqual(["exercises", "part", "subtopic_id"]);
       expect(pack.subtopic_id).toBe("daily_life.habits");
       expect(pack.part).toBe(part);
-      expect(pack.exercises).toHaveLength(5);
+      expect(pack.exercises).toHaveLength(18);
       partIdentities.push(pack.exercises.map(identity).sort());
       for (const exercise of pack.exercises) {
         expect(Object.keys(exercise).sort()).toEqual([
@@ -129,7 +119,7 @@ describe("Sentence Assembly pilot content", () => {
       }
     }
     for (const identities of partIdentities) expect(identities).toEqual(expectedIdentities);
-    expect(seenIds.size).toBe(15);
+    expect(seenIds.size).toBe(54);
     for (const examples of examplesBySense.values()) expect(examples.size).toBe(3);
     expect(inventory.vocabulary).toHaveLength(18);
     expect(new Set(registry.exercise_ids).size).toBe(registry.exercise_ids.length);

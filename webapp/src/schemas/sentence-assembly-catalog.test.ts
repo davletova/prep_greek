@@ -59,6 +59,7 @@ describe("Sentence Assembly catalog schema", () => {
 
   it("does not present incomplete pilot material as ready", () => {
     const { catalog, parts } = sample();
+    parts[0]!.exercise_count = 5;
     parts[0]!.status = "ready";
     expect(sentenceAssemblyCatalogSchema.safeParse(catalog).success).toBe(false);
     parts[0]!.status = "pilot";

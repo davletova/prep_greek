@@ -59,7 +59,7 @@ describe("Sentence Assembly catalog screens", () => {
     expect(parts).toContain("Часть 1 · Знакомство");
     expect(parts).toContain("Часть 2 · Закрепление");
     expect(parts).toContain("Часть 3 · Применение");
-    expect(parts).toContain("5 заданий");
+    expect(parts).toContain("18 заданий");
     expect(parts).not.toContain("Тестовый набор");
   });
 

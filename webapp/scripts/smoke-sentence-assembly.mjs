@@ -342,16 +342,16 @@ try {
         }
       }
     }
-    assert.equal(visited.size, 15);
+    assert.equal(visited.size, 54);
     report.scenarios.push({
       name,
       exercises: visited.size,
-      attempts: 45,
+      attempts: 162,
       alternativeAnswers: alternativeCount,
       repeatedWordAttempts: repeatedWordCount,
       statistics: { ...expected },
     });
-    console.log(`${name}: all 15 exercises, 45 attempts, totals ${JSON.stringify(expected)}`);
+    console.log(`${name}: all 54 exercises, 162 attempts, totals ${JSON.stringify(expected)}`);
 
     // Verify native keyboard interaction without relying on pointer clicks.
     await openPart(page, definitions[0]);

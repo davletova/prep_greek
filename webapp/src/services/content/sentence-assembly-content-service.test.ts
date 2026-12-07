@@ -41,7 +41,7 @@ describe("Sentence Assembly content loading", () => {
     expect(parts.map((part) => part.part)).toEqual([1, 2, 3]);
     for (const part of parts) {
       expect(part.status).toBe("pilot");
-      expect(part.exercise_count).toBe(5);
+      expect(part.exercise_count).toBe(18);
       expect(part.expected_exercise_count).toBe(18);
       const content = await loadSentenceAssemblyPart(config, part);
       const source = new URL(

@@ -1,0 +1,312 @@
+{
+  "packages": [
+    {
+      "subtopic_id": "daily_life.habits",
+      "part": 1,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.habits.creature_of_habit_person_prefers_familiar_routines.p1",
+          "expression": "creature of habit",
+          "sense_key": "person_prefers_familiar_routines",
+          "meaning_ru": "человек, который любит привычный распорядок и неохотно его меняет",
+          "example": "My father is a creature of habit.",
+          "example_ru": "Мой отец — человек, который любит привычный распорядок и неохотно его меняет.",
+          "alternative_examples": [],
+          "distractors": [
+            "an",
+            "on",
+            "creatures"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.used_to_past_habit_no_longer_current.p1",
+          "expression": "used to",
+          "sense_key": "past_habit_no_longer_current",
+          "meaning_ru": "раньше регулярно делать что-либо, но больше не делать",
+          "example": "I used to bite my nails as a child.",
+          "example_ru": "В детстве я грыз ногти, но теперь больше этого не делаю.",
+          "alternative_examples": [
+            "As a child, I used to bite my nails."
+          ],
+          "distractors": [
+            "use",
+            "biting",
+            "was"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.self_discipline_control_behaviour_to_follow_intentions.p1",
+          "expression": "self-discipline",
+          "sense_key": "control_behaviour_to_follow_intentions",
+          "meaning_ru": "самодисциплина, способность следовать своим намерениям",
+          "example": "Learning alone requires a lot of self-discipline.",
+          "example_ru": "Для самостоятельного обучения нужно много самодисциплины.",
+          "alternative_examples": [],
+          "distractors": [
+            "require",
+            "self-disciplined",
+            "many"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.willpower_determination_to_control_impulses.p1",
+          "expression": "willpower",
+          "sense_key": "determination_to_control_impulses",
+          "meaning_ru": "сила воли, способность сдерживать свои порывы",
+          "example": "It takes willpower to stop checking messages.",
+          "example_ru": "Нужна сила воли, чтобы перестать проверять сообщения.",
+          "alternative_examples": [],
+          "distractors": [
+            "take",
+            "stopping",
+            "check"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.resist_temptation_avoid_doing_something_appealing.p1",
+          "expression": "resist temptation",
+          "sense_key": "avoid_doing_something_appealing",
+          "meaning_ru": "устоять перед искушением",
+          "example": "I find it hard to resist temptation.",
+          "example_ru": "Мне трудно устоять перед искушением.",
+          "alternative_examples": [],
+          "distractors": [
+            "resisting",
+            "hardly",
+            "finds"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.give_in_to_stop_resisting_desire_or_temptation.p1",
+          "expression": "give in to",
+          "sense_key": "stop_resisting_desire_or_temptation",
+          "meaning_ru": "поддаться желанию или искушению",
+          "example": "He gave in to the temptation to smoke.",
+          "example_ru": "Он поддался искушению закурить.",
+          "alternative_examples": [],
+          "distractors": [
+            "give",
+            "on",
+            "smoking"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.habits",
+      "part": 2,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.habits.creature_of_habit_person_prefers_familiar_routines.p2",
+          "expression": "creature of habit",
+          "sense_key": "person_prefers_familiar_routines",
+          "meaning_ru": "человек, который любит привычный распорядок и неохотно его меняет",
+          "example": "As a creature of habit, I prefer the same seat.",
+          "example_ru": "Как человек, приверженный своим привычкам, я предпочитаю одно и то же место.",
+          "alternative_examples": [],
+          "distractors": [
+            "an",
+            "on",
+            "prefers",
+            "creatures"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.used_to_past_habit_no_longer_current.p2",
+          "expression": "used to",
+          "sense_key": "past_habit_no_longer_current",
+          "meaning_ru": "раньше регулярно делать что-либо, но больше не делать",
+          "example": "She used to drive to work, but now she walks.",
+          "example_ru": "Раньше она ездила на работу на машине, а теперь ходит пешком.",
+          "alternative_examples": [
+            "She used to drive to work, but she walks now."
+          ],
+          "distractors": [
+            "use",
+            "driving",
+            "is",
+            "walk"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.self_discipline_control_behaviour_to_follow_intentions.p2",
+          "expression": "self-discipline",
+          "sense_key": "control_behaviour_to_follow_intentions",
+          "meaning_ru": "самодисциплина, способность следовать своим намерениям",
+          "example": "It takes self-discipline to study when your friends are having fun.",
+          "example_ru": "Нужна самодисциплина, чтобы заниматься, когда твои друзья развлекаются.",
+          "alternative_examples": [
+            "When your friends are having fun, it takes self-discipline to study."
+          ],
+          "distractors": [
+            "take",
+            "studying",
+            "self-disciplined",
+            "is"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.willpower_determination_to_control_impulses.p2",
+          "expression": "willpower",
+          "sense_key": "determination_to_control_impulses",
+          "meaning_ru": "сила воли, способность сдерживать свои порывы",
+          "example": "She used all her willpower to avoid buying more clothes.",
+          "example_ru": "Она собрала всю свою силу воли, чтобы не покупать ещё больше одежды.",
+          "alternative_examples": [
+            "To avoid buying more clothes, she used all her willpower."
+          ],
+          "distractors": [
+            "use",
+            "avoiding",
+            "buy",
+            "many"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.resist_temptation_avoid_doing_something_appealing.p2",
+          "expression": "resist temptation",
+          "sense_key": "avoid_doing_something_appealing",
+          "meaning_ru": "устоять перед искушением",
+          "example": "She resisted temptation and left the last biscuit untouched.",
+          "example_ru": "Она устояла перед искушением и оставила последнее печенье нетронутым.",
+          "alternative_examples": [],
+          "distractors": [
+            "resist",
+            "leaving",
+            "touching",
+            "an"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.give_in_to_stop_resisting_desire_or_temptation.p2",
+          "expression": "give in to",
+          "sense_key": "stop_resisting_desire_or_temptation",
+          "meaning_ru": "поддаться желанию или искушению",
+          "example": "I sometimes give in to the urge to check messages.",
+          "example_ru": "Я иногда поддаюсь желанию проверить сообщения.",
+          "alternative_examples": [
+            "Sometimes I give in to the urge to check messages.",
+            "I give in to the urge to check messages sometimes."
+          ],
+          "distractors": [
+            "giving",
+            "on",
+            "checking",
+            "gives"
+          ]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.habits",
+      "part": 3,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.habits.creature_of_habit_person_prefers_familiar_routines.p3",
+          "expression": "creature of habit",
+          "sense_key": "person_prefers_familiar_routines",
+          "meaning_ru": "человек, который любит привычный распорядок и неохотно его меняет",
+          "example": "Being a creature of habit, she finds sudden changes to her routine difficult.",
+          "example_ru": "Она не любит менять привычный порядок, поэтому тяжело воспринимает внезапные изменения своего распорядка.",
+          "alternative_examples": [
+            "She finds sudden changes to her routine difficult, being a creature of habit."
+          ],
+          "distractors": [
+            "an",
+            "find",
+            "difficulty"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.used_to_past_habit_no_longer_current.p3",
+          "expression": "used to",
+          "sense_key": "past_habit_no_longer_current",
+          "meaning_ru": "раньше регулярно делать что-либо, но больше не делать",
+          "example": "We used to eat out every Friday until we started saving for a flat.",
+          "example_ru": "Раньше мы каждую пятницу ели вне дома, пока не начали копить на квартиру.",
+          "alternative_examples": [
+            "Every Friday, we used to eat out until we started saving for a flat."
+          ],
+          "distractors": [
+            "use",
+            "eating",
+            "were",
+            "start"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.self_discipline_control_behaviour_to_follow_intentions.p3",
+          "expression": "self-discipline",
+          "sense_key": "control_behaviour_to_follow_intentions",
+          "meaning_ru": "самодисциплина, способность следовать своим намерениям",
+          "example": "Working without supervision has helped me develop the self-discipline to finish tasks independently.",
+          "example_ru": "Работа без контроля помогла мне развить самодисциплину, необходимую для самостоятельного выполнения задач.",
+          "alternative_examples": [
+            "Working without supervision has helped me develop the self-discipline to independently finish tasks."
+          ],
+          "distractors": [
+            "works",
+            "have",
+            "self-disciplined",
+            "finishing"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.willpower_determination_to_control_impulses.p3",
+          "expression": "willpower",
+          "sense_key": "determination_to_control_impulses",
+          "meaning_ru": "сила воли, способность сдерживать свои порывы",
+          "example": "I rely on planning rather than willpower to avoid snacking when working late.",
+          "example_ru": "Чтобы не перекусывать, работая допоздна, я полагаюсь на планирование, а не на силу воли.",
+          "alternative_examples": [
+            "When working late, I rely on planning rather than willpower to avoid snacking.",
+            "To avoid snacking when working late, I rely on planning rather than willpower."
+          ],
+          "distractors": [
+            "in",
+            "then",
+            "avoiding",
+            "snack"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.resist_temptation_avoid_doing_something_appealing.p3",
+          "expression": "resist temptation",
+          "sense_key": "avoid_doing_something_appealing",
+          "meaning_ru": "устоять перед искушением",
+          "example": "Having no snacks at home makes it easier for me to resist temptation.",
+          "example_ru": "Когда дома нет еды для перекусов, мне легче устоять перед искушением.",
+          "alternative_examples": [],
+          "distractors": [
+            "have",
+            "make",
+            "resisting",
+            "easily"
+          ]
+        },
+        {
+          "id": "sentence_assembly.daily_life.habits.give_in_to_stop_resisting_desire_or_temptation.p3",
+          "expression": "give in to",
+          "sense_key": "stop_resisting_desire_or_temptation",
+          "meaning_ru": "поддаться желанию или искушению",
+          "example": "Despite her plans to save money, she gave in to temptation and ordered dessert.",
+          "example_ru": "Несмотря на планы сэкономить, она поддалась искушению и заказала десерт.",
+          "alternative_examples": [
+            "She gave in to temptation and ordered dessert despite her plans to save money.",
+            "She, despite her plans to save money, gave in to temptation and ordered dessert."
+          ],
+          "distractors": [
+            "give",
+            "on",
+            "ordering",
+            "saving"
+          ]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Draft generation only. Language audit and cross-part validation are pending; do not publish. Existing pilot exercises are not included or modified."
+  ],
+  "checkpoint": null
+}

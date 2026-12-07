@@ -10,7 +10,11 @@
       "example": "He has a habit of biting his nails.",
       "example_ru": "У него есть привычка грызть ногти.",
       "alternative_examples": [],
-      "distractors": ["to", "bite", "an"]
+      "distractors": [
+        "to",
+        "bite",
+        "an"
+      ]
     },
     {
       "id": "sentence_assembly.daily_life.habits.get_into_the_habit_of_begin_doing_regularly.p1",
@@ -20,7 +24,11 @@
       "example": "I got into the habit of walking every day.",
       "example_ru": "У меня появилась привычка ежедневно ходить пешком.",
       "alternative_examples": [],
-      "distractors": ["on", "walk", "to"]
+      "distractors": [
+        "on",
+        "walk",
+        "to"
+      ]
     },
     {
       "id": "sentence_assembly.daily_life.habits.stick_to_a_routine_maintain_regular_pattern.p1",
@@ -29,8 +37,14 @@
       "meaning_ru": "придерживаться привычного распорядка",
       "example": "She sticks to a routine during the week.",
       "example_ru": "В будни она придерживается привычного распорядка.",
-      "alternative_examples": ["During the week, she sticks to a routine."],
-      "distractors": ["on", "stick", "of"]
+      "alternative_examples": [
+        "During the week, she sticks to a routine."
+      ],
+      "distractors": [
+        "on",
+        "stick",
+        "of"
+      ]
     },
     {
       "id": "sentence_assembly.daily_life.habits.break_a_habit_stop_habitual_behaviour.p1",
@@ -40,7 +54,11 @@
       "example": "I want to break the habit of snacking.",
       "example_ru": "Я хочу избавиться от привычки перекусывать.",
       "alternative_examples": [],
-      "distractors": ["breaking", "snack", "on"]
+      "distractors": [
+        "breaking",
+        "snack",
+        "on"
+      ]
     },
     {
       "id": "sentence_assembly.daily_life.habits.out_of_habit_because_of_habit_not_deliberate_choice.p1",
@@ -53,7 +71,200 @@
         "Out of habit, I check that drawer.",
         "I, out of habit, check that drawer."
       ],
-      "distractors": ["for", "off", "checking"]
+      "distractors": [
+        "for",
+        "off",
+        "checking"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.make_a_habit_of_deliberately_do_regularly.p1",
+      "expression": "make a habit of",
+      "sense_key": "deliberately_do_regularly",
+      "meaning_ru": "взять за правило регулярно что-либо делать",
+      "example": "I make a habit of checking receipts.",
+      "example_ru": "У меня правило — проверять чеки.",
+      "alternative_examples": [],
+      "distractors": [
+        "check",
+        "to",
+        "an"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.keep_up_continue_regular_practice.p1",
+      "expression": "keep up",
+      "sense_key": "continue_regular_practice",
+      "meaning_ru": "продолжать регулярно что-либо делать, не забрасывать",
+      "example": "She keeps up her daily reading routine.",
+      "example_ru": "Она продолжает читать каждый день.",
+      "alternative_examples": [
+        "She keeps her daily reading routine up."
+      ],
+      "distractors": [
+        "keep",
+        "on",
+        "read"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.cut_down_on_reduce_habitual_consumption_or_activity.p1",
+      "expression": "cut down on",
+      "sense_key": "reduce_habitual_consumption_or_activity",
+      "meaning_ru": "сократить привычное потребление или частоту какого-либо занятия",
+      "example": "I need to cut down on coffee.",
+      "example_ru": "Мне нужно сократить потребление кофе.",
+      "alternative_examples": [],
+      "distractors": [
+        "cutting",
+        "off",
+        "in"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.give_up_stop_regular_activity.p1",
+      "expression": "give up",
+      "sense_key": "stop_regular_activity",
+      "meaning_ru": "бросить привычное занятие, перестать что-либо делать",
+      "example": "My brother gave up smoking last year.",
+      "example_ru": "Мой брат бросил курить в прошлом году.",
+      "alternative_examples": [
+        "Last year, my brother gave up smoking."
+      ],
+      "distractors": [
+        "give",
+        "smoke",
+        "off"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.fall_back_into_old_habits_resume_previous_unwanted_behaviour.p1",
+      "expression": "fall back into old habits",
+      "sense_key": "resume_previous_unwanted_behaviour",
+      "meaning_ru": "снова вернуться к прежним нежелательным привычкам",
+      "example": "He fell back into old habits under stress.",
+      "example_ru": "Из-за стресса он вернулся к прежним нежелательным привычкам.",
+      "alternative_examples": [
+        "Under stress, he fell back into old habits."
+      ],
+      "distractors": [
+        "fall",
+        "on",
+        "habit"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.slip_into_the_habit_of_gradually_begin_without_intending.p1",
+      "expression": "slip into the habit of",
+      "sense_key": "gradually_begin_without_intending",
+      "meaning_ru": "незаметно для себя привыкнуть что-либо делать",
+      "example": "I slipped into the habit of skipping breakfast.",
+      "example_ru": "Я незаметно для себя привык пропускать завтрак.",
+      "alternative_examples": [],
+      "distractors": [
+        "slip",
+        "on",
+        "skip"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.second_nature_learned_behaviour_feels_automatic.p1",
+      "expression": "second nature",
+      "sense_key": "learned_behaviour_feels_automatic",
+      "meaning_ru": "то, что стало совершенно привычным и выполняется автоматически",
+      "example": "Fastening my seat belt is second nature to me.",
+      "example_ru": "Пристёгиваться ремнём безопасности для меня совершенно привычно: я делаю это автоматически.",
+      "alternative_examples": [],
+      "distractors": [
+        "fasten",
+        "for"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.creature_of_habit_person_prefers_familiar_routines.p1",
+      "expression": "creature of habit",
+      "sense_key": "person_prefers_familiar_routines",
+      "meaning_ru": "человек, который любит привычный распорядок и неохотно его меняет",
+      "example": "My father is a creature of habit.",
+      "example_ru": "Мой отец — человек, который любит привычный распорядок и неохотно его меняет.",
+      "alternative_examples": [],
+      "distractors": [
+        "an",
+        "on",
+        "creatures"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.used_to_past_habit_no_longer_current.p1",
+      "expression": "used to",
+      "sense_key": "past_habit_no_longer_current",
+      "meaning_ru": "раньше регулярно делать что-либо, но больше не делать",
+      "example": "I used to bite my nails as a child.",
+      "example_ru": "В детстве я грыз ногти, но теперь больше этого не делаю.",
+      "alternative_examples": [
+        "As a child, I used to bite my nails."
+      ],
+      "distractors": [
+        "use",
+        "biting",
+        "was"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.self_discipline_control_behaviour_to_follow_intentions.p1",
+      "expression": "self-discipline",
+      "sense_key": "control_behaviour_to_follow_intentions",
+      "meaning_ru": "самодисциплина, способность следовать своим намерениям",
+      "example": "Learning alone requires a lot of self-discipline.",
+      "example_ru": "Для самостоятельного обучения нужно много самодисциплины.",
+      "alternative_examples": [],
+      "distractors": [
+        "require",
+        "self-disciplined",
+        "many"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.willpower_determination_to_control_impulses.p1",
+      "expression": "willpower",
+      "sense_key": "determination_to_control_impulses",
+      "meaning_ru": "сила воли, способность сдерживать свои порывы",
+      "example": "It takes willpower to stop checking messages.",
+      "example_ru": "Нужна сила воли, чтобы перестать проверять сообщения.",
+      "alternative_examples": [],
+      "distractors": [
+        "take",
+        "stopping",
+        "check"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.resist_temptation_avoid_doing_something_appealing.p1",
+      "expression": "resist temptation",
+      "sense_key": "avoid_doing_something_appealing",
+      "meaning_ru": "устоять перед искушением",
+      "example": "I find it hard to resist temptation.",
+      "example_ru": "Мне трудно устоять перед искушением.",
+      "alternative_examples": [],
+      "distractors": [
+        "resisting",
+        "hardly",
+        "finds"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.give_in_to_stop_resisting_desire_or_temptation.p1",
+      "expression": "give in to",
+      "sense_key": "stop_resisting_desire_or_temptation",
+      "meaning_ru": "поддаться желанию или искушению",
+      "example": "He gave in to the temptation to smoke.",
+      "example_ru": "Он поддался искушению закурить.",
+      "alternative_examples": [],
+      "distractors": [
+        "give",
+        "on",
+        "smoking"
+      ]
     }
   ]
 }

@@ -13,7 +13,12 @@
         "His habit of leaving doors unlocked has not changed despite several reminders.",
         "His habit of leaving doors unlocked, despite several reminders, has not changed."
       ],
-      "distractors": ["leave", "have", "changing", "unlocks"]
+      "distractors": [
+        "leave",
+        "have",
+        "changing",
+        "unlocks"
+      ]
     },
     {
       "id": "sentence_assembly.daily_life.habits.get_into_the_habit_of_begin_doing_regularly.p3",
@@ -23,7 +28,12 @@
       "example": "Have you got into the habit of checking prices before making a purchase?",
       "example_ru": "У тебя появилась привычка проверять цены перед покупкой?",
       "alternative_examples": [],
-      "distractors": ["has", "check", "on", "make"]
+      "distractors": [
+        "has",
+        "check",
+        "on",
+        "make"
+      ]
     },
     {
       "id": "sentence_assembly.daily_life.habits.stick_to_a_routine_maintain_regular_pattern.p3",
@@ -32,8 +42,15 @@
       "meaning_ru": "придерживаться привычного распорядка",
       "example": "Although my working hours vary, I try to stick to a routine.",
       "example_ru": "Хотя мой рабочий график меняется, я стараюсь придерживаться привычного распорядка.",
-      "alternative_examples": ["I try to stick to a routine although my working hours vary."],
-      "distractors": ["on", "sticks", "varies", "trying"]
+      "alternative_examples": [
+        "I try to stick to a routine although my working hours vary."
+      ],
+      "distractors": [
+        "on",
+        "sticks",
+        "varies",
+        "trying"
+      ]
     },
     {
       "id": "sentence_assembly.daily_life.habits.break_a_habit_stop_habitual_behaviour.p3",
@@ -45,7 +62,12 @@
       "alternative_examples": [
         "By changing your surroundings, you may find it easier to break a habit."
       ],
-      "distractors": ["breaking", "change", "on", "easy"]
+      "distractors": [
+        "breaking",
+        "change",
+        "on",
+        "easy"
+      ]
     },
     {
       "id": "sentence_assembly.daily_life.habits.out_of_habit_because_of_habit_not_deliberate_choice.p3",
@@ -62,7 +84,231 @@
         "Out of habit, he drove towards his old house even after moving away.",
         "He drove out of habit towards his old house even after moving away."
       ],
-      "distractors": ["for", "drive", "off", "driving"]
+      "distractors": [
+        "for",
+        "drive",
+        "off",
+        "driving"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.make_a_habit_of_deliberately_do_regularly.p3",
+      "expression": "make a habit of",
+      "sense_key": "deliberately_do_regularly",
+      "meaning_ru": "взять за правило регулярно что-либо делать",
+      "example": "We have made a habit of discussing problems before they get worse.",
+      "example_ru": "Мы взяли за правило обсуждать проблемы, прежде чем они усугубятся.",
+      "alternative_examples": [],
+      "distractors": [
+        "making",
+        "discuss",
+        "has"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.keep_up_continue_regular_practice.p3",
+      "expression": "keep up",
+      "sense_key": "continue_regular_practice",
+      "meaning_ru": "продолжать регулярно что-либо делать, не забрасывать",
+      "example": "Keeping up regular exercise can be difficult when you travel for work.",
+      "example_ru": "Когда ездишь в командировки, бывает трудно продолжать регулярно заниматься физическими упражнениями.",
+      "alternative_examples": [
+        "When you travel for work, keeping up regular exercise can be difficult."
+      ],
+      "distractors": [
+        "keep",
+        "on",
+        "regularly",
+        "travels"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.cut_down_on_reduce_habitual_consumption_or_activity.p3",
+      "expression": "cut down on",
+      "sense_key": "reduce_habitual_consumption_or_activity",
+      "meaning_ru": "сократить привычное потребление или частоту какого-либо занятия",
+      "example": "Since January, we have cut down on watching television before going to bed.",
+      "example_ru": "С января мы стали меньше смотреть телевизор перед сном.",
+      "alternative_examples": [
+        "We have cut down on watching television before going to bed since January.",
+        "We have, since January, cut down on watching television before going to bed."
+      ],
+      "distractors": [
+        "cutting",
+        "off",
+        "watch",
+        "go"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.give_up_stop_regular_activity.p3",
+      "expression": "give up",
+      "sense_key": "stop_regular_activity",
+      "meaning_ru": "бросить привычное занятие, перестать что-либо делать",
+      "example": "After years of trying, he finally gave up biting his nails.",
+      "example_ru": "После многих лет попыток он наконец перестал грызть ногти.",
+      "alternative_examples": [
+        "He finally gave up biting his nails after years of trying.",
+        "After years of trying, he gave up biting his nails finally."
+      ],
+      "distractors": [
+        "give",
+        "bite",
+        "off",
+        "has"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.fall_back_into_old_habits_resume_previous_unwanted_behaviour.p3",
+      "expression": "fall back into old habits",
+      "sense_key": "resume_previous_unwanted_behaviour",
+      "meaning_ru": "снова вернуться к прежним нежелательным привычкам",
+      "example": "When life gets stressful, it is easy to fall back into old habits.",
+      "example_ru": "Когда жизнь становится напряжённой, легко снова вернуться к прежним нежелательным привычкам.",
+      "alternative_examples": [
+        "It is easy to fall back into old habits when life gets stressful."
+      ],
+      "distractors": [
+        "falling",
+        "onto",
+        "habit",
+        "easily"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.slip_into_the_habit_of_gradually_begin_without_intending.p3",
+      "expression": "slip into the habit of",
+      "sense_key": "gradually_begin_without_intending",
+      "meaning_ru": "незаметно для себя привыкнуть что-либо делать",
+      "example": "While working from home, I slipped into the habit of leaving dishes unwashed.",
+      "example_ru": "Работая из дома, я незаметно для себя привык оставлять посуду немытой.",
+      "alternative_examples": [
+        "I slipped into the habit of leaving dishes unwashed while working from home."
+      ],
+      "distractors": [
+        "slip",
+        "onto",
+        "leave",
+        "work"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.second_nature_learned_behaviour_feels_automatic.p3",
+      "expression": "second nature",
+      "sense_key": "learned_behaviour_feels_automatic",
+      "meaning_ru": "то, что стало совершенно привычным и выполняется автоматически",
+      "example": "After years of practice, saving a copy has become second nature to her.",
+      "example_ru": "После многих лет практики сохранять копию стало для неё совершенно привычным, автоматическим действием.",
+      "alternative_examples": [
+        "Saving a copy has become second nature to her after years of practice."
+      ],
+      "distractors": [
+        "became",
+        "for",
+        "save",
+        "have"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.creature_of_habit_person_prefers_familiar_routines.p3",
+      "expression": "creature of habit",
+      "sense_key": "person_prefers_familiar_routines",
+      "meaning_ru": "человек, который любит привычный распорядок и неохотно его меняет",
+      "example": "Being a creature of habit, she finds sudden changes to her routine difficult.",
+      "example_ru": "Она не любит менять привычный порядок, поэтому тяжело воспринимает внезапные изменения своего распорядка.",
+      "alternative_examples": [
+        "She finds sudden changes to her routine difficult, being a creature of habit."
+      ],
+      "distractors": [
+        "an",
+        "find",
+        "difficulty"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.used_to_past_habit_no_longer_current.p3",
+      "expression": "used to",
+      "sense_key": "past_habit_no_longer_current",
+      "meaning_ru": "раньше регулярно делать что-либо, но больше не делать",
+      "example": "We used to eat out every Friday until we started saving for a flat.",
+      "example_ru": "Раньше мы каждую пятницу ели вне дома, пока не начали копить на квартиру.",
+      "alternative_examples": [
+        "Every Friday, we used to eat out until we started saving for a flat."
+      ],
+      "distractors": [
+        "use",
+        "eating",
+        "were",
+        "start"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.self_discipline_control_behaviour_to_follow_intentions.p3",
+      "expression": "self-discipline",
+      "sense_key": "control_behaviour_to_follow_intentions",
+      "meaning_ru": "самодисциплина, способность следовать своим намерениям",
+      "example": "Working without supervision has helped me develop the self-discipline to finish tasks independently.",
+      "example_ru": "Работа без контроля помогла мне развить самодисциплину, необходимую для самостоятельного выполнения задач.",
+      "alternative_examples": [
+        "Working without supervision has helped me develop the self-discipline to independently finish tasks."
+      ],
+      "distractors": [
+        "works",
+        "have",
+        "self-disciplined",
+        "finishing"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.willpower_determination_to_control_impulses.p3",
+      "expression": "willpower",
+      "sense_key": "determination_to_control_impulses",
+      "meaning_ru": "сила воли, способность сдерживать свои порывы",
+      "example": "I rely on planning rather than willpower to avoid snacking when working late.",
+      "example_ru": "Чтобы не перекусывать, работая допоздна, я полагаюсь на планирование, а не на силу воли.",
+      "alternative_examples": [
+        "When working late, I rely on planning rather than willpower to avoid snacking.",
+        "To avoid snacking when working late, I rely on planning rather than willpower."
+      ],
+      "distractors": [
+        "in",
+        "then",
+        "avoiding",
+        "snack"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.resist_temptation_avoid_doing_something_appealing.p3",
+      "expression": "resist temptation",
+      "sense_key": "avoid_doing_something_appealing",
+      "meaning_ru": "устоять перед искушением",
+      "example": "Having no snacks at home makes it easier for me to resist temptation.",
+      "example_ru": "Когда дома нет еды для перекусов, мне легче устоять перед искушением.",
+      "alternative_examples": [],
+      "distractors": [
+        "have",
+        "make",
+        "resisting",
+        "easily"
+      ]
+    },
+    {
+      "id": "sentence_assembly.daily_life.habits.give_in_to_stop_resisting_desire_or_temptation.p3",
+      "expression": "give in to",
+      "sense_key": "stop_resisting_desire_or_temptation",
+      "meaning_ru": "поддаться желанию или искушению",
+      "example": "Despite her plans to save money, she gave in to temptation and ordered dessert.",
+      "example_ru": "Несмотря на планы сэкономить, она поддалась искушению и заказала десерт.",
+      "alternative_examples": [
+        "She gave in to temptation and ordered dessert despite her plans to save money.",
+        "She, despite her plans to save money, gave in to temptation and ordered dessert."
+      ],
+      "distractors": [
+        "give",
+        "on",
+        "ordering",
+        "saving"
+      ]
     }
   ]
 }

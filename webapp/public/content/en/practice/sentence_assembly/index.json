@@ -29,42 +29,42 @@
                       "kind": "subtopic",
                       "id": "daily_life.habits",
                       "title": "Привычки",
-                      "subtitle": "5 значений · 15 заданий в трёх частях",
+                      "subtitle": "18 значений · 54 задания в трёх частях",
                       "children": [
                         {
                           "kind": "part",
                           "id": "daily_life.habits.p1",
                           "title": "Часть 1 · Знакомство",
-                          "subtitle": "5 заданий",
+                          "subtitle": "18 заданий",
                           "subtopic_id": "daily_life.habits",
                           "part": 1,
                           "fileName": "daily_life.habits/parts/1.json",
                           "status": "pilot",
-                          "exercise_count": 5,
+                          "exercise_count": 18,
                           "expected_exercise_count": 18
                         },
                         {
                           "kind": "part",
                           "id": "daily_life.habits.p2",
                           "title": "Часть 2 · Закрепление",
-                          "subtitle": "5 заданий",
+                          "subtitle": "18 заданий",
                           "subtopic_id": "daily_life.habits",
                           "part": 2,
                           "fileName": "daily_life.habits/parts/2.json",
                           "status": "pilot",
-                          "exercise_count": 5,
+                          "exercise_count": 18,
                           "expected_exercise_count": 18
                         },
                         {
                           "kind": "part",
                           "id": "daily_life.habits.p3",
                           "title": "Часть 3 · Применение",
-                          "subtitle": "5 заданий",
+                          "subtitle": "18 заданий",
                           "subtopic_id": "daily_life.habits",
                           "part": 3,
                           "fileName": "daily_life.habits/parts/3.json",
                           "status": "pilot",
-                          "exercise_count": 5,
+                          "exercise_count": 18,
                           "expected_exercise_count": 18
                         }
                       ]
