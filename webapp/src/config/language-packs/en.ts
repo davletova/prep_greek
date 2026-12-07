@@ -9,6 +9,7 @@ export const englishLanguagePack = {
   baseUrl,
   theory: null,
   practice: {
+    availableModes: ["sentenceAssembly"],
     singleChoice: {
       indexUrl: `${baseUrl}practice/single_choice/index.json`,
       baseUrl: `${baseUrl}practice/single_choice/`,

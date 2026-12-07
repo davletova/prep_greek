@@ -44,6 +44,7 @@ export const greekLanguagePack = {
     diphthongs: { url: `${baseUrl}theory/diphthongs.json` },
   },
   practice: {
+    availableModes: ["singleChoice", "input", "listening"],
     singleChoice: {
       indexUrl: `${baseUrl}practice/single_choice/index.json`,
       baseUrl: `${baseUrl}practice/single_choice/`,

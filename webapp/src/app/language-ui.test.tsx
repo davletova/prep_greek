@@ -44,7 +44,9 @@ describe("language-specific screens", () => {
         onOpenSentenceAssembly={vi.fn()}
       />
     );
-    expect(html).toContain("Напиши на английском");
+    expect(html).not.toContain("Напиши на английском");
+    expect(html).not.toContain("Тесты");
+    expect(html).not.toContain("Аудирование");
     expect(html).toContain("Собери перевод");
     expect(html).not.toContain("греческом");
   });

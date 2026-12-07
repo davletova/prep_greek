@@ -14,6 +14,7 @@ export interface LanguagePack {
     diphthongs: { url: string };
   } | null;
   practice: {
+    availableModes?: readonly ("singleChoice" | "input" | "listening" | "sentenceAssembly")[];
     singleChoice: { indexUrl: string; baseUrl: string };
     listening: { indexUrl: string; baseUrl: string };
     inputTopics?: Readonly<Record<string, InputPracticeTopicDefinition>>;

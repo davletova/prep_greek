@@ -3,10 +3,21 @@ import { sentenceAssemblyCatalogSchema } from "../../schemas/sentence-assembly-c
 import { sentenceAssemblyPackageSchema } from "../../schemas/sentence-assembly.ts";
 import type {
   SentenceAssemblyCatalog,
+  SentenceAssemblyCatalogEntry,
   SentenceAssemblyContentConfig,
   SentenceAssemblyPartDefinition,
 } from "../../types/sentence-assembly-catalog.ts";
 import type { SentenceAssemblyPackage } from "../../types/sentence-assembly.ts";
+
+export function filterAvailableSentenceAssemblyEntries(
+  entries: SentenceAssemblyCatalogEntry[]
+): SentenceAssemblyCatalogEntry[] {
+  return entries.flatMap((entry): SentenceAssemblyCatalogEntry[] => {
+    if (entry.kind === "part") return entry.exercise_count > 0 ? [entry] : [];
+    const children = filterAvailableSentenceAssemblyEntries(entry.children);
+    return children.length ? [{ ...entry, children }] : [];
+  });
+}
 
 export async function loadSentenceAssemblyCatalog(
   config: SentenceAssemblyContentConfig
@@ -14,7 +25,7 @@ export async function loadSentenceAssemblyCatalog(
   const content = await loadJsonContent<unknown>(config.indexUrl);
   const result = sentenceAssemblyCatalogSchema.safeParse(content);
   if (!result.success) throw new Error("Некорректный каталог «Собери перевод».");
-  return result.data;
+  return { ...result.data, entries: filterAvailableSentenceAssemblyEntries(result.data.entries) };
 }
 
 export async function loadSentenceAssemblyPart(

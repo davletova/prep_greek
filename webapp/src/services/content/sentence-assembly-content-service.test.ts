@@ -4,6 +4,7 @@ import { afterEach, describe, expect, it, vi } from "vitest";
 import { englishLanguagePack } from "../../config/language-packs/en.ts";
 import { greekLanguagePack } from "../../config/language-packs/el.ts";
 import {
+  filterAvailableSentenceAssemblyEntries,
   loadSentenceAssemblyCatalog,
   loadSentenceAssemblyPart,
 } from "./sentence-assembly-content-service.ts";
@@ -39,6 +40,22 @@ describe("Sentence Assembly content loading", () => {
     const catalog = await loadSentenceAssemblyCatalog(config);
     const parts = allParts(catalog.entries);
     expect(parts).toHaveLength(6);
+    const assertPopulated = (entries: SentenceAssemblyCatalogEntry[]) => {
+      for (const entry of entries) {
+        if (entry.kind === "part") expect(entry.exercise_count).toBeGreaterThan(0);
+        else {
+          expect(entry.children.length).toBeGreaterThan(0);
+          assertPopulated(entry.children);
+        }
+      }
+    };
+    assertPopulated(catalog.entries);
+    expect(
+      filterAvailableSentenceAssemblyEntries([
+        { kind: "group", id: "empty", title: "Пусто", subtitle: "", children: [] },
+        { ...parts[0]!, exercise_count: 0 },
+      ])
+    ).toEqual([]);
     for (const [subtopic, count] of [
       ["daily_life.habits", 18],
       ["daily_life.routines", 14],
