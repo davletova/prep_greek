@@ -36,9 +36,6 @@ export default function SentenceAssemblyExerciseCard({
       aria-label="Задание на сборку перевода"
     >
       <div className="sentence-assembly-card__prompt">
-        <p className="sentence-assembly-card__instruction">
-          {language === "el" ? "Переведите на греческий" : "Переведите на английский"}
-        </p>
         <p className="practice-card__question" lang="ru">
           {question.prompt}
         </p>
@@ -46,7 +43,7 @@ export default function SentenceAssemblyExerciseCard({
 
       <section aria-labelledby={answerLabel}>
         <h2 className="sentence-assembly-card__label" id={answerLabel}>
-          Ваш перевод
+          {language === "el" ? "Перевод на греческий" : "Перевод на английский"}
         </h2>
         <div
           className={`sentence-assembly-card__answer${hasChecked ? ` sentence-assembly-card__answer--${isCorrect ? "correct" : "wrong"}` : ""}`}

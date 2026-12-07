@@ -103,8 +103,9 @@ describe("Sentence Assembly catalog screens", () => {
       .mockReturnValueOnce(mockState(catalog))
       .mockReturnValueOnce(mockState(contentJson));
     const html = render();
-    expect(html).toContain("Переведите на английский");
-    expect(html).toContain("Ваш перевод");
+    expect(html).not.toContain("Переведите на английский");
+    expect(html).not.toContain("Переведите на греческий");
+    expect(html).toContain("Перевод на английский");
     expect(html).toContain("Банк слов");
     expect(html).toContain("Проверить");
     expect(html).not.toContain("Тестовый набор");

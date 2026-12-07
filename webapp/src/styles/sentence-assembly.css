@@ -38,13 +38,6 @@
   min-height: 100px;
 }
 
-.sentence-assembly-card__instruction {
-  margin: 0;
-  color: var(--color-text-muted);
-  font-size: var(--text-card-subtitle);
-  text-align: center;
-}
-
 .sentence-assembly-card .practice-card__question {
   overflow-wrap: anywhere;
 }
