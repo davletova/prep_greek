@@ -2,6 +2,90 @@
   "curriculum_id": "general_english",
   "approved_senses": [
     {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "routine",
+      "sense_key": "usual_sequence_of_activities",
+      "meaning_ru": "привычный порядок действий; распорядок"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "daily tasks",
+      "sense_key": "everyday_things_to_be_done",
+      "meaning_ru": "повседневные дела"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "get ready",
+      "sense_key": "prepare_oneself_for_activity_or_departure",
+      "meaning_ru": "собраться, подготовиться"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "go about your day",
+      "sense_key": "do_normal_everyday_activities",
+      "meaning_ru": "заниматься своими обычными повседневными делами"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "get on with your day",
+      "sense_key": "continue_daily_activities_after_interruption",
+      "meaning_ru": "продолжить заниматься делами дня"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "start the day with",
+      "sense_key": "begin_day_with_activity_or_item",
+      "meaning_ru": "начинать день с чего-либо"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "end the day with",
+      "sense_key": "finish_day_with_activity_or_item",
+      "meaning_ru": "завершать день чем-либо"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "get back into a routine",
+      "sense_key": "resume_regular_pattern_after_break",
+      "meaning_ru": "вернуться к привычному распорядку после перерыва"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "settle into a routine",
+      "sense_key": "become_comfortable_with_regular_pattern",
+      "meaning_ru": "освоиться с распорядком, войти в устойчивый ритм"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "disrupt a routine",
+      "sense_key": "interrupt_usual_pattern_of_activities",
+      "meaning_ru": "нарушить привычный распорядок"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "a change of routine",
+      "sense_key": "alteration_to_usual_pattern_of_activities",
+      "meaning_ru": "изменение привычного распорядка"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "a break from routine",
+      "sense_key": "temporary_departure_from_usual_pattern",
+      "meaning_ru": "временное отступление от привычного распорядка"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "skip",
+      "sense_key": "omit_usual_activity",
+      "meaning_ru": "пропустить обычное или запланированное действие"
+    },
+    {
+      "owning_subtopic_id": "daily_life.routines",
+      "expression": "juggle",
+      "sense_key": "manage_several_activities_or_responsibilities",
+      "meaning_ru": "совмещать несколько дел или обязанностей"
+    },
+    {
       "owning_subtopic_id": "daily_life.habits",
       "expression": "habit",
       "sense_key": "regular_behaviour",
@@ -111,6 +195,48 @@
     }
   ],
   "exercise_ids": [
+    "sentence_assembly.daily_life.routines.routine_usual_sequence_of_activities.p1",
+    "sentence_assembly.daily_life.routines.daily_tasks_everyday_things_to_be_done.p1",
+    "sentence_assembly.daily_life.routines.get_ready_prepare_oneself_for_activity_or_departure.p1",
+    "sentence_assembly.daily_life.routines.go_about_your_day_do_normal_everyday_activities.p1",
+    "sentence_assembly.daily_life.routines.get_on_with_your_day_continue_daily_activities_after_interruption.p1",
+    "sentence_assembly.daily_life.routines.start_the_day_with_begin_day_with_activity_or_item.p1",
+    "sentence_assembly.daily_life.routines.end_the_day_with_finish_day_with_activity_or_item.p1",
+    "sentence_assembly.daily_life.routines.get_back_into_a_routine_resume_regular_pattern_after_break.p1",
+    "sentence_assembly.daily_life.routines.settle_into_a_routine_become_comfortable_with_regular_pattern.p1",
+    "sentence_assembly.daily_life.routines.disrupt_a_routine_interrupt_usual_pattern_of_activities.p1",
+    "sentence_assembly.daily_life.routines.a_change_of_routine_alteration_to_usual_pattern_of_activities.p1",
+    "sentence_assembly.daily_life.routines.a_break_from_routine_temporary_departure_from_usual_pattern.p1",
+    "sentence_assembly.daily_life.routines.skip_omit_usual_activity.p1",
+    "sentence_assembly.daily_life.routines.juggle_manage_several_activities_or_responsibilities.p1",
+    "sentence_assembly.daily_life.routines.routine_usual_sequence_of_activities.p2",
+    "sentence_assembly.daily_life.routines.daily_tasks_everyday_things_to_be_done.p2",
+    "sentence_assembly.daily_life.routines.get_ready_prepare_oneself_for_activity_or_departure.p2",
+    "sentence_assembly.daily_life.routines.go_about_your_day_do_normal_everyday_activities.p2",
+    "sentence_assembly.daily_life.routines.get_on_with_your_day_continue_daily_activities_after_interruption.p2",
+    "sentence_assembly.daily_life.routines.start_the_day_with_begin_day_with_activity_or_item.p2",
+    "sentence_assembly.daily_life.routines.end_the_day_with_finish_day_with_activity_or_item.p2",
+    "sentence_assembly.daily_life.routines.get_back_into_a_routine_resume_regular_pattern_after_break.p2",
+    "sentence_assembly.daily_life.routines.settle_into_a_routine_become_comfortable_with_regular_pattern.p2",
+    "sentence_assembly.daily_life.routines.disrupt_a_routine_interrupt_usual_pattern_of_activities.p2",
+    "sentence_assembly.daily_life.routines.a_change_of_routine_alteration_to_usual_pattern_of_activities.p2",
+    "sentence_assembly.daily_life.routines.a_break_from_routine_temporary_departure_from_usual_pattern.p2",
+    "sentence_assembly.daily_life.routines.skip_omit_usual_activity.p2",
+    "sentence_assembly.daily_life.routines.juggle_manage_several_activities_or_responsibilities.p2",
+    "sentence_assembly.daily_life.routines.routine_usual_sequence_of_activities.p3",
+    "sentence_assembly.daily_life.routines.daily_tasks_everyday_things_to_be_done.p3",
+    "sentence_assembly.daily_life.routines.get_ready_prepare_oneself_for_activity_or_departure.p3",
+    "sentence_assembly.daily_life.routines.go_about_your_day_do_normal_everyday_activities.p3",
+    "sentence_assembly.daily_life.routines.get_on_with_your_day_continue_daily_activities_after_interruption.p3",
+    "sentence_assembly.daily_life.routines.start_the_day_with_begin_day_with_activity_or_item.p3",
+    "sentence_assembly.daily_life.routines.end_the_day_with_finish_day_with_activity_or_item.p3",
+    "sentence_assembly.daily_life.routines.get_back_into_a_routine_resume_regular_pattern_after_break.p3",
+    "sentence_assembly.daily_life.routines.settle_into_a_routine_become_comfortable_with_regular_pattern.p3",
+    "sentence_assembly.daily_life.routines.disrupt_a_routine_interrupt_usual_pattern_of_activities.p3",
+    "sentence_assembly.daily_life.routines.a_change_of_routine_alteration_to_usual_pattern_of_activities.p3",
+    "sentence_assembly.daily_life.routines.a_break_from_routine_temporary_departure_from_usual_pattern.p3",
+    "sentence_assembly.daily_life.routines.skip_omit_usual_activity.p3",
+    "sentence_assembly.daily_life.routines.juggle_manage_several_activities_or_responsibilities.p3",
     "sentence_assembly.daily_life.habits.habit_regular_behaviour.p1",
     "sentence_assembly.daily_life.habits.get_into_the_habit_of_begin_doing_regularly.p1",
     "sentence_assembly.daily_life.habits.stick_to_a_routine_maintain_regular_pattern.p1",

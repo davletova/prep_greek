@@ -1,0 +1,75 @@
+{
+  "subtopic_id": "daily_life.routines",
+  "vocabulary": [
+    {
+      "expression": "routine",
+      "sense_key": "usual_sequence_of_activities",
+      "meaning_ru": "привычный порядок действий; распорядок"
+    },
+    {
+      "expression": "daily tasks",
+      "sense_key": "everyday_things_to_be_done",
+      "meaning_ru": "повседневные дела"
+    },
+    {
+      "expression": "get ready",
+      "sense_key": "prepare_oneself_for_activity_or_departure",
+      "meaning_ru": "собраться, подготовиться"
+    },
+    {
+      "expression": "go about your day",
+      "sense_key": "do_normal_everyday_activities",
+      "meaning_ru": "заниматься своими обычными повседневными делами"
+    },
+    {
+      "expression": "get on with your day",
+      "sense_key": "continue_daily_activities_after_interruption",
+      "meaning_ru": "продолжить заниматься делами дня"
+    },
+    {
+      "expression": "start the day with",
+      "sense_key": "begin_day_with_activity_or_item",
+      "meaning_ru": "начинать день с чего-либо"
+    },
+    {
+      "expression": "end the day with",
+      "sense_key": "finish_day_with_activity_or_item",
+      "meaning_ru": "завершать день чем-либо"
+    },
+    {
+      "expression": "get back into a routine",
+      "sense_key": "resume_regular_pattern_after_break",
+      "meaning_ru": "вернуться к привычному распорядку после перерыва"
+    },
+    {
+      "expression": "settle into a routine",
+      "sense_key": "become_comfortable_with_regular_pattern",
+      "meaning_ru": "освоиться с распорядком, войти в устойчивый ритм"
+    },
+    {
+      "expression": "disrupt a routine",
+      "sense_key": "interrupt_usual_pattern_of_activities",
+      "meaning_ru": "нарушить привычный распорядок"
+    },
+    {
+      "expression": "a change of routine",
+      "sense_key": "alteration_to_usual_pattern_of_activities",
+      "meaning_ru": "изменение привычного распорядка"
+    },
+    {
+      "expression": "a break from routine",
+      "sense_key": "temporary_departure_from_usual_pattern",
+      "meaning_ru": "временное отступление от привычного распорядка"
+    },
+    {
+      "expression": "skip",
+      "sense_key": "omit_usual_activity",
+      "meaning_ru": "пропустить обычное или запланированное действие"
+    },
+    {
+      "expression": "juggle",
+      "sense_key": "manage_several_activities_or_responsibilities",
+      "meaning_ru": "совмещать несколько дел или обязанностей"
+    }
+  ]
+}

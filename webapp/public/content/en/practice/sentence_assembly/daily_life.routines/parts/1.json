@@ -1,0 +1,149 @@
+{
+  "subtopic_id": "daily_life.routines",
+  "part": 1,
+  "exercises": [
+    {
+      "id": "sentence_assembly.daily_life.routines.routine_usual_sequence_of_activities.p1",
+      "expression": "routine",
+      "sense_key": "usual_sequence_of_activities",
+      "meaning_ru": "привычный порядок действий; распорядок",
+      "example": "My morning routine includes a short walk.",
+      "example_ru": "В мой утренний распорядок входит короткая прогулка.",
+      "alternative_examples": [],
+      "distractors": ["include", "an", "including"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.daily_tasks_everyday_things_to_be_done.p1",
+      "expression": "daily tasks",
+      "sense_key": "everyday_things_to_be_done",
+      "meaning_ru": "повседневные дела",
+      "example": "I share daily tasks with my partner.",
+      "example_ru": "Мы с партнёром делим между собой повседневные дела.",
+      "alternative_examples": [],
+      "distractors": ["shares", "day", "task"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.get_ready_prepare_oneself_for_activity_or_departure.p1",
+      "expression": "get ready",
+      "sense_key": "prepare_oneself_for_activity_or_departure",
+      "meaning_ru": "собраться, подготовиться",
+      "example": "I need ten minutes to get ready.",
+      "example_ru": "Мне нужно десять минут, чтобы собраться.",
+      "alternative_examples": ["To get ready, I need ten minutes."],
+      "distractors": ["getting", "readily", "needs"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.go_about_your_day_do_normal_everyday_activities.p1",
+      "expression": "go about your day",
+      "sense_key": "do_normal_everyday_activities",
+      "meaning_ru": "заниматься своими обычными повседневными делами",
+      "example": "She goes about her day without any help.",
+      "example_ru": "Она занимается своими обычными повседневными делами без посторонней помощи.",
+      "alternative_examples": ["Without any help, she goes about her day."],
+      "distractors": ["go", "on", "helps"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.get_on_with_your_day_continue_daily_activities_after_interruption.p1",
+      "expression": "get on with your day",
+      "sense_key": "continue_daily_activities_after_interruption",
+      "meaning_ru": "продолжить заниматься делами дня",
+      "example": "The call ended, and I got on with my day.",
+      "example_ru": "Звонок закончился, и я продолжил заниматься своими делами.",
+      "alternative_examples": [],
+      "distractors": ["get", "onto", "of"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.start_the_day_with_begin_day_with_activity_or_item.p1",
+      "expression": "start the day with",
+      "sense_key": "begin_day_with_activity_or_item",
+      "meaning_ru": "начинать день с чего-либо",
+      "example": "She starts the day with a shower.",
+      "example_ru": "Она начинает день с душа.",
+      "alternative_examples": [],
+      "distractors": ["start", "on", "an"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.end_the_day_with_finish_day_with_activity_or_item.p1",
+      "expression": "end the day with",
+      "sense_key": "finish_day_with_activity_or_item",
+      "meaning_ru": "завершать день чем-либо",
+      "example": "We ended the day with a film.",
+      "example_ru": "Мы завершили день просмотром фильма.",
+      "alternative_examples": [],
+      "distractors": ["ending", "of", "an"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.get_back_into_a_routine_resume_regular_pattern_after_break.p1",
+      "expression": "get back into a routine",
+      "sense_key": "resume_regular_pattern_after_break",
+      "meaning_ru": "вернуться к привычному распорядку после перерыва",
+      "example": "I got back into a routine after the holidays.",
+      "example_ru": "После каникул я вернулся к привычному распорядку.",
+      "alternative_examples": ["After the holidays, I got back into a routine."],
+      "distractors": ["get", "onto", "an"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.settle_into_a_routine_become_comfortable_with_regular_pattern.p1",
+      "expression": "settle into a routine",
+      "sense_key": "become_comfortable_with_regular_pattern",
+      "meaning_ru": "освоиться с распорядком, войти в устойчивый ритм",
+      "example": "We settled into a routine quite quickly.",
+      "example_ru": "Мы довольно быстро вошли в устойчивый ритм.",
+      "alternative_examples": [
+        "Quite quickly, we settled into a routine.",
+        "We quite quickly settled into a routine."
+      ],
+      "distractors": ["settle", "onto", "quick"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.disrupt_a_routine_interrupt_usual_pattern_of_activities.p1",
+      "expression": "disrupt a routine",
+      "sense_key": "interrupt_usual_pattern_of_activities",
+      "meaning_ru": "нарушить привычный распорядок",
+      "example": "Unexpected visitors can disrupt our daily routine.",
+      "example_ru": "Неожиданные гости могут нарушить наш повседневный распорядок.",
+      "alternative_examples": [],
+      "distractors": ["disrupts", "disruption", "day"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.a_change_of_routine_alteration_to_usual_pattern_of_activities.p1",
+      "expression": "a change of routine",
+      "sense_key": "alteration_to_usual_pattern_of_activities",
+      "meaning_ru": "изменение привычного распорядка",
+      "example": "A change of routine can be refreshing.",
+      "example_ru": "Смена привычного распорядка может приятно освежить повседневную жизнь.",
+      "alternative_examples": [],
+      "distractors": ["an", "off", "refresh"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.a_break_from_routine_temporary_departure_from_usual_pattern.p1",
+      "expression": "a break from routine",
+      "sense_key": "temporary_departure_from_usual_pattern",
+      "meaning_ru": "временное отступление от привычного распорядка",
+      "example": "This picnic is a welcome break from routine.",
+      "example_ru": "Этот пикник — приятное отступление от привычного распорядка.",
+      "alternative_examples": [],
+      "distractors": ["an", "off", "welcoming"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.skip_omit_usual_activity.p1",
+      "expression": "skip",
+      "sense_key": "omit_usual_activity",
+      "meaning_ru": "пропустить обычное или запланированное действие",
+      "example": "We skipped our usual walk this morning.",
+      "example_ru": "Сегодня утром мы пропустили нашу обычную прогулку.",
+      "alternative_examples": ["This morning, we skipped our usual walk."],
+      "distractors": ["skipping", "usually", "these"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.juggle_manage_several_activities_or_responsibilities.p1",
+      "expression": "juggle",
+      "sense_key": "manage_several_activities_or_responsibilities",
+      "meaning_ru": "совмещать несколько дел или обязанностей",
+      "example": "She juggles work and caring for her parents.",
+      "example_ru": "Она совмещает работу с уходом за родителями.",
+      "alternative_examples": ["She juggles caring for her parents and work."],
+      "distractors": ["juggle", "cared", "of"]
+    }
+  ]
+}

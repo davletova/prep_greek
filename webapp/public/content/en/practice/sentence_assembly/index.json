@@ -27,6 +27,50 @@
                   "children": [
                     {
                       "kind": "subtopic",
+                      "id": "daily_life.routines",
+                      "title": "Повседневный распорядок",
+                      "subtitle": "14 значений · 42 задания в трёх частях",
+                      "children": [
+                        {
+                          "kind": "part",
+                          "id": "daily_life.routines.p1",
+                          "title": "Часть 1 · Знакомство",
+                          "subtitle": "14 заданий",
+                          "subtopic_id": "daily_life.routines",
+                          "part": 1,
+                          "fileName": "daily_life.routines/parts/1.json",
+                          "status": "pilot",
+                          "exercise_count": 14,
+                          "expected_exercise_count": 14
+                        },
+                        {
+                          "kind": "part",
+                          "id": "daily_life.routines.p2",
+                          "title": "Часть 2 · Закрепление",
+                          "subtitle": "14 заданий",
+                          "subtopic_id": "daily_life.routines",
+                          "part": 2,
+                          "fileName": "daily_life.routines/parts/2.json",
+                          "status": "pilot",
+                          "exercise_count": 14,
+                          "expected_exercise_count": 14
+                        },
+                        {
+                          "kind": "part",
+                          "id": "daily_life.routines.p3",
+                          "title": "Часть 3 · Применение",
+                          "subtitle": "14 заданий",
+                          "subtopic_id": "daily_life.routines",
+                          "part": 3,
+                          "fileName": "daily_life.routines/parts/3.json",
+                          "status": "pilot",
+                          "exercise_count": 14,
+                          "expected_exercise_count": 14
+                        }
+                      ]
+                    },
+                    {
+                      "kind": "subtopic",
                       "id": "daily_life.habits",
                       "title": "Привычки",
                       "subtitle": "18 значений · 54 задания в трёх частях",

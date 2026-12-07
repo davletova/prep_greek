@@ -3,41 +3,69 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const source = resolve(root, "content-source/general-english/subtopics/daily_life.habits/parts");
-const destination = resolve(
-  root,
-  "public/content/en/practice/sentence_assembly/daily_life.habits/parts"
-);
-
-// Explicit preview only: the full inventory remains pilot pending independent review.
-for (const part of [1, 2, 3]) {
-  const content = JSON.parse(await readFile(resolve(source, `${part}.json`), "utf8"));
-  if (
-    content.subtopic_id !== "daily_life.habits" ||
-    content.part !== part ||
-    content.exercises.length !== 18
-  ) {
-    throw new Error(`Unexpected pilot package ${part}; review catalog metadata before syncing`);
-  }
-}
-await mkdir(destination, { recursive: true });
-for (const part of [1, 2, 3]) {
-  await copyFile(resolve(source, `${part}.json`), resolve(destination, `${part}.json`));
-}
-const catalogPath = resolve(root, "public/content/en/practice/sentence_assembly/index.json");
+const publicRoot = resolve(root, "public/content/en/practice/sentence_assembly");
+// Explicitly approved publication scope. Never auto-publish drafts or new subtopics.
+const inventories = new Map([
+  ["daily_life.habits", 18],
+  ["daily_life.routines", 14],
+]);
+const catalogPath = resolve(publicRoot, "index.json");
 const catalog = JSON.parse(await readFile(catalogPath, "utf8"));
-function updateCounts(entries) {
+const copies = [];
+const seenParts = new Set();
+const seenIds = new Set();
+const seenSubtopics = new Set();
+async function prepare(entries) {
   for (const entry of entries) {
-    if (entry.kind === "subtopic" && entry.id === "daily_life.habits") {
-      entry.subtitle = "18 значений · 54 задания в трёх частях";
+    if (entry.kind === "subtopic" && inventories.has(entry.id)) {
+      const count = inventories.get(entry.id);
+      entry.subtitle = `${count} значений · ${count * 3} задания в трёх частях`;
+      seenSubtopics.add(entry.id);
     }
-    if (entry.kind === "part" && entry.subtopic_id === "daily_life.habits") {
-      entry.exercise_count = 18;
-      entry.subtitle = "18 заданий";
+    if (entry.kind === "part") {
+      const count = inventories.get(entry.subtopic_id);
+      const fileName = `${entry.subtopic_id}/parts/${entry.part}.json`;
+      const identity = `${entry.subtopic_id}.p${entry.part}`;
+      if (
+        !count ||
+        ![1, 2, 3].includes(entry.part) ||
+        entry.fileName !== fileName ||
+        seenParts.has(identity)
+      ) {
+        throw new Error(`Unexpected catalog part: ${entry.id}`);
+      }
+      const source = resolve(root, "content-source/general-english/subtopics", fileName);
+      const content = JSON.parse(await readFile(source, "utf8"));
+      if (
+        content.subtopic_id !== entry.subtopic_id ||
+        content.part !== entry.part ||
+        content.exercises.length !== count
+      ) {
+        throw new Error(`Unexpected source package: ${entry.id}`);
+      }
+      for (const exercise of content.exercises) {
+        if (seenIds.has(exercise.id)) throw new Error(`Duplicate ID: ${exercise.id}`);
+        seenIds.add(exercise.id);
+      }
+      seenParts.add(identity);
+      entry.exercise_count = count;
+      entry.expected_exercise_count = count;
+      entry.subtitle = `${count} заданий`;
+      copies.push({ source, destination: resolve(publicRoot, fileName) });
     }
-    if (entry.children) updateCounts(entry.children);
+    if (entry.children) await prepare(entry.children);
   }
 }
-updateCounts(catalog.entries);
+await prepare(catalog.entries);
+if (seenSubtopics.size !== inventories.size || seenParts.size !== inventories.size * 3) {
+  throw new Error("Catalog must include all three parts of each approved subtopic");
+}
+// Check the entire publication scope before modifying public packages.
+for (const { source, destination } of copies) {
+  await mkdir(dirname(destination), { recursive: true });
+  await copyFile(source, destination);
+}
 await writeFile(catalogPath, `${JSON.stringify(catalog, null, 2)}\n`);
-console.log("Synced the 54-exercise Sentence Assembly pilot. Run content tests before deploying.");
+console.log(
+  `Synced ${seenIds.size} Sentence Assembly exercises. Run content tests before deploying.`
+);

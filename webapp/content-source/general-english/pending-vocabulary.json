@@ -5,24 +5,6 @@
   "note": "Согласованные направления переноса кандидатов. Это не утверждённые значения и не existing_references. Перед генерацией требуется отбор и аудит в основной подтеме. Ключи неутверждённых значений уточнены там, где прежний ключ необоснованно ограничивал значение привычками.",
   "proposals": [
     {
-      "owning_subtopic_id": "daily_life.routines",
-      "vocabulary": {
-        "expression": "routine",
-        "sense_key": "usual_sequence_of_activities",
-        "meaning_ru": "привычный порядок регулярно выполняемых действий; распорядок"
-      },
-      "note": "Непосредственное ядро подтемы распорядка."
-    },
-    {
-      "owning_subtopic_id": "daily_life.routines",
-      "vocabulary": {
-        "expression": "skip",
-        "sense_key": "omit_usual_activity",
-        "meaning_ru": "пропустить обычное или запланированное действие"
-      },
-      "note": "Не только занятие: можно пропустить часть процедуры."
-    },
-    {
       "owning_subtopic_id": "time.frequency",
       "vocabulary": {
         "expression": "every other day",

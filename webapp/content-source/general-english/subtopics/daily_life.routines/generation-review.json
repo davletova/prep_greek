@@ -1,0 +1,75 @@
+{
+  "subtopic_id": "daily_life.routines",
+  "status": "published_pilot_after_editorial_feedback_review",
+  "generated_sense_count": 14,
+  "generated_exercise_count": 42,
+  "parts": [
+    { "part": 1, "exercise_count": 14, "inventory_complete": true },
+    { "part": 2, "exercise_count": 14, "inventory_complete": true },
+    { "part": 3, "exercise_count": 14, "inventory_complete": true }
+  ],
+  "batches": [
+    { "file": "batches/batch-1.json", "sense_count": 7, "exercise_count": 21 },
+    { "file": "batches/batch-2.json", "sense_count": 7, "exercise_count": 21 }
+  ],
+  "mechanical_validation": {
+    "status": "passed",
+    "test_path": "webapp/src/schemas/sentence-assembly-routines-content.test.ts",
+    "checks": [
+      "Точная схема пакетов и упражнений.",
+      "По одному упражнению на каждое из 14 утверждённых значений в каждой части; одинаковый meaning_ru.",
+      "42 уникальных зарегистрированных ID, без коллизий с 54 существующими упражнениями habits.",
+      "Канонические предложения длиной 6–14 слов по общему токенизатору приложения; без сокращений.",
+      "2–6 различных однословных дистракторов, без повторения слов канонического ответа и без сокращений.",
+      "Альтернативы отличаются от канонического ответа и друг от друга после нормализации, доступны из мультимножества плиток.",
+      "Все канонические ответы и альтернативы принимаются реальным runtime-проверяющим с ID плиток.",
+      "Нет точных повторов канонических предложений; у каждого значения три разных примера.",
+      "Две партии в точности составляют три объединённых исходных пакета."
+    ]
+  },
+  "author_language_self_review": {
+    "status": "performed_not_independent",
+    "focus": [
+      "Различение go about your day и get on with your day через контекст продолжения дел.",
+      "Явный перерыв перед get back into a routine; освоение нового ритма в settle into a routine.",
+      "Нейтральное изменение распорядка, временное отступление и нарушение распорядка разделены по контексту.",
+      "Проверены основные переносы обстоятельств, симметричные перечисления с juggle и положение not в try not to skip.",
+      "После первичной проверки повторяющийся дистрактор of в end the day with, p3 заменён на off; партии и основной пакет синхронизированы."
+    ]
+  },
+  "editorial_feedback_review": {
+    "status": "user_supplied_feedback_applied_with_exceptions",
+    "accepted": [
+      "juggle, p1: care заменено на cared; p3: commitment заменено на committed.",
+      "go about your day, p2: удалён неоднозначный дистрактор has.",
+      "get on with your day, p3: dealing with заменено на fixing; обновлены альтернатива и дистрактор.",
+      "Уточнены переводы a change of routine, p1; routine, p3; end the day with, p3; settle into a routine, p3.",
+      "daily tasks, p2: канонический ответ с writes down, добавлены варианты с отделяемой частицей и начальным обстоятельством.",
+      "start the day with, p3: each day и by the river явно передают ежедневность и соответствуют обновлённому переводу; конечное since moving here сохранено в альтернативе.",
+      "skip, p3: conversation заменено на chat во всех ответах, русский перевод согласован.",
+      "Добавлены предложенные альтернативы для get ready, p1; settle into a routine, p1; routine, p2; disrupt a routine, p2 и p3; daily tasks, p3; get back into a routine, p3."
+    ],
+    "not_accepted": [
+      "both us не добавлено: неграмматичный порядок, а для both of us нет плитки of.",
+      "the children surprisingly adjusted well не добавлено: surprisingly перед adjusted допускает удивление самим фактом адаптации вместо степени surprisingly well."
+    ],
+    "unchanged": [
+      "daily tasks, p1: естественный перевод с изменением грамматического подлежащего сохранён.",
+      "Перестановки обязанностей с juggle, оба положения not с try to skip и тяжеловесные, но допустимые обстоятельственные альтернативы сохранены.",
+      "Сложность дистракторов не повышалась искусственно; число остаётся в допустимом диапазоне."
+    ],
+    "ids_preserved": true,
+    "parts_and_batches_synchronized": true
+  },
+  "publication": {
+    "status": "pilot_published_by_explicit_user_request",
+    "public_files_changed": true,
+    "catalog_changed": true,
+    "exercise_ids_registered": true
+  },
+  "warnings": [
+    "Независимый языковой аудит ещё требуется: естественность, точность русских подсказок, контекстные дистракторы, неоднозначности и дополнительные ответы.",
+    "Списки альтернатив не исчерпывающие; менее ожидаемые корректные ответы нужно рассматривать отдельно.",
+    "Контент подключён по отдельному запросу пользователя после разбора редакторских замечаний. Внутренний статус pilot сохранён; независимая языковая проверка всего набора ещё не завершена."
+  ]
+}

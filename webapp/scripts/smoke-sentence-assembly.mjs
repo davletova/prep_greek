@@ -34,6 +34,7 @@ for (const part of definitions) {
     )
   );
 }
+const exerciseCount = [...packages.values()].reduce((sum, pack) => sum + pack.exercises.length, 0);
 // Browser input driver, not a second answer checker. All pilot words use whitespace boundaries.
 const words = (text) =>
   text
@@ -342,16 +343,18 @@ try {
         }
       }
     }
-    assert.equal(visited.size, 54);
+    assert.equal(visited.size, exerciseCount);
     report.scenarios.push({
       name,
       exercises: visited.size,
-      attempts: 162,
+      attempts: exerciseCount * 3,
       alternativeAnswers: alternativeCount,
       repeatedWordAttempts: repeatedWordCount,
       statistics: { ...expected },
     });
-    console.log(`${name}: all 54 exercises, 162 attempts, totals ${JSON.stringify(expected)}`);
+    console.log(
+      `${name}: all ${exerciseCount} exercises, ${exerciseCount * 3} attempts, totals ${JSON.stringify(expected)}`
+    );
 
     // Verify native keyboard interaction without relying on pointer clicks.
     await openPart(page, definitions[0]);

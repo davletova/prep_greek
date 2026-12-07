@@ -1,0 +1,91 @@
+{
+  "subtopic_id": "daily_life.routines",
+  "status": "partial",
+  "inventory_status": "approved",
+  "approval_basis": "explicit_user_approval_of_14_expression_meaning_pairs_in_conversation",
+  "approved_sense_count": 14,
+  "aspects": [
+    {
+      "aspect": "daily sequence",
+      "approved_expressions": [
+        "routine",
+        "get ready",
+        "start the day with",
+        "end the day with",
+        "settle into a routine"
+      ],
+      "note": "Представлены структура дня, подготовка, начало и завершение дня, освоение нового ритма. Конкретные утренние и вечерние действия оставлены профильной подтеме."
+    },
+    {
+      "aspect": "recurring tasks",
+      "approved_expressions": ["daily tasks", "go about your day", "juggle"],
+      "existing_reference_expressions": ["stick to a routine", "keep up"],
+      "note": "Общие повседневные дела, их совмещение и поддержание регулярности. Названия домашних обязанностей и отдельных поручений оставлены профильным подтемам."
+    },
+    {
+      "aspect": "everyday disruptions",
+      "approved_expressions": [
+        "get on with your day",
+        "get back into a routine",
+        "disrupt a routine",
+        "a change of routine",
+        "a break from routine",
+        "skip"
+      ],
+      "note": "Различаются нарушение распорядка, изменение, временное отступление, пропуск действия и возвращение к делам после перерыва."
+    }
+  ],
+  "existing_references": [
+    {
+      "expression": "stick to a routine",
+      "sense_key": "maintain_regular_pattern",
+      "owning_subtopic_id": "daily_life.habits",
+      "requested_subtopic_id": "daily_life.routines"
+    },
+    {
+      "expression": "keep up",
+      "sense_key": "continue_regular_practice",
+      "owning_subtopic_id": "daily_life.habits",
+      "requested_subtopic_id": "daily_life.routines"
+    }
+  ],
+  "deduplication": {
+    "registry_path": "../../registry.json",
+    "scope": "repository_general_english_registry",
+    "exact_inventory_duplicates": [],
+    "near_duplicate_review": [
+      {
+        "expressions": ["routine", "stick to a routine"],
+        "decision": "distinct_learning_value",
+        "note": "Существительное обозначает порядок действий; зарегистрированное сочетание из habits — соблюдение распорядка."
+      },
+      {
+        "expressions": ["go about your day", "get on with your day"],
+        "decision": "distinct_usage_focus",
+        "note": "Первый оборот описывает обычное течение дел, второй — их продолжение. Во всех трёх примерах второго есть явное предшествующее событие или препятствие."
+      },
+      {
+        "expressions": ["settle into a routine", "get back into a routine"],
+        "decision": "distinct_learning_value",
+        "note": "Освоение ритма и возвращение к распорядку после перерыва. В примерах возвращения указаны каникулы, болезнь или поездка."
+      },
+      {
+        "expressions": ["a change of routine", "a break from routine", "disrupt a routine"],
+        "decision": "distinct_usage_focus",
+        "note": "Изменение распорядка не обязательно нежелательно; break — временное отступление, disrupt — помеха привычному порядку."
+      }
+    ]
+  },
+  "selection_decisions": [
+    "routine и skip приняты из pending-vocabulary.json с сохранением sense_key; после утверждения удалены из списка ожидающих кандидатов. Русское значение routine приведено к формулировке, одобренной пользователем.",
+    "Словарь не расширялся во время генерации. Конкретные бытовые действия могут встречаться в примерах, но не становятся дополнительными целевыми значениями.",
+    "juggle пересекается с time_management и функциональными темами, но одобрено здесь для совмещения повседневных обязанностей; новым подтемам следует ссылаться на это зарегистрированное значение."
+  ],
+  "gaps_and_limits": [
+    "Рассмотрены все три аспекта программы; исчерпывающее покрытие не заявляется.",
+    "14 значений меньше мягкого ориентира 15–30. Набор утверждён пользователем; редкие или избыточные единицы ради количества не добавлялись.",
+    "Внешние словарные, корпусные и CEFR-подтверждения не предоставлены. Оценка полезности редакторская.",
+    "Проверка дубликатов ограничена переданным реестром этого репозитория.",
+    "Независимый языковой аудит упражнений ещё не проведён; контент не опубликован."
+  ]
+}

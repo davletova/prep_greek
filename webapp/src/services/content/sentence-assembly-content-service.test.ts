@@ -38,14 +38,23 @@ describe("Sentence Assembly content loading", () => {
     const config = englishLanguagePack.practice.sentenceAssembly;
     const catalog = await loadSentenceAssemblyCatalog(config);
     const parts = allParts(catalog.entries);
-    expect(parts.map((part) => part.part)).toEqual([1, 2, 3]);
+    expect(parts).toHaveLength(6);
+    for (const [subtopic, count] of [
+      ["daily_life.habits", 18],
+      ["daily_life.routines", 14],
+    ] as const) {
+      const matching = parts.filter((part) => part.subtopic_id === subtopic);
+      expect(matching.map((part) => part.part)).toEqual([1, 2, 3]);
+      for (const part of matching) {
+        expect(part.exercise_count).toBe(count);
+        expect(part.expected_exercise_count).toBe(count);
+      }
+    }
     for (const part of parts) {
       expect(part.status).toBe("pilot");
-      expect(part.exercise_count).toBe(18);
-      expect(part.expected_exercise_count).toBe(18);
       const content = await loadSentenceAssemblyPart(config, part);
       const source = new URL(
-        `../../../content-source/general-english/subtopics/daily_life.habits/parts/${part.part}.json`,
+        `../../../content-source/general-english/subtopics/${part.subtopic_id}/parts/${part.part}.json`,
         import.meta.url
       );
       expect(content).toEqual(JSON.parse(await readFile(source, "utf8")));

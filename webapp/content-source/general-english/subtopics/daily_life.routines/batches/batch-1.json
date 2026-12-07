@@ -1,0 +1,269 @@
+{
+  "packages": [
+    {
+      "subtopic_id": "daily_life.routines",
+      "part": 1,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.routines.routine_usual_sequence_of_activities.p1",
+          "expression": "routine",
+          "sense_key": "usual_sequence_of_activities",
+          "meaning_ru": "привычный порядок действий; распорядок",
+          "example": "My morning routine includes a short walk.",
+          "example_ru": "В мой утренний распорядок входит короткая прогулка.",
+          "alternative_examples": [],
+          "distractors": ["include", "an", "including"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.daily_tasks_everyday_things_to_be_done.p1",
+          "expression": "daily tasks",
+          "sense_key": "everyday_things_to_be_done",
+          "meaning_ru": "повседневные дела",
+          "example": "I share daily tasks with my partner.",
+          "example_ru": "Мы с партнёром делим между собой повседневные дела.",
+          "alternative_examples": [],
+          "distractors": ["shares", "day", "task"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.get_ready_prepare_oneself_for_activity_or_departure.p1",
+          "expression": "get ready",
+          "sense_key": "prepare_oneself_for_activity_or_departure",
+          "meaning_ru": "собраться, подготовиться",
+          "example": "I need ten minutes to get ready.",
+          "example_ru": "Мне нужно десять минут, чтобы собраться.",
+          "alternative_examples": ["To get ready, I need ten minutes."],
+          "distractors": ["getting", "readily", "needs"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.go_about_your_day_do_normal_everyday_activities.p1",
+          "expression": "go about your day",
+          "sense_key": "do_normal_everyday_activities",
+          "meaning_ru": "заниматься своими обычными повседневными делами",
+          "example": "She goes about her day without any help.",
+          "example_ru": "Она занимается своими обычными повседневными делами без посторонней помощи.",
+          "alternative_examples": ["Without any help, she goes about her day."],
+          "distractors": ["go", "on", "helps"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.get_on_with_your_day_continue_daily_activities_after_interruption.p1",
+          "expression": "get on with your day",
+          "sense_key": "continue_daily_activities_after_interruption",
+          "meaning_ru": "продолжить заниматься делами дня",
+          "example": "The call ended, and I got on with my day.",
+          "example_ru": "Звонок закончился, и я продолжил заниматься своими делами.",
+          "alternative_examples": [],
+          "distractors": ["get", "onto", "of"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.start_the_day_with_begin_day_with_activity_or_item.p1",
+          "expression": "start the day with",
+          "sense_key": "begin_day_with_activity_or_item",
+          "meaning_ru": "начинать день с чего-либо",
+          "example": "She starts the day with a shower.",
+          "example_ru": "Она начинает день с душа.",
+          "alternative_examples": [],
+          "distractors": ["start", "on", "an"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.end_the_day_with_finish_day_with_activity_or_item.p1",
+          "expression": "end the day with",
+          "sense_key": "finish_day_with_activity_or_item",
+          "meaning_ru": "завершать день чем-либо",
+          "example": "We ended the day with a film.",
+          "example_ru": "Мы завершили день просмотром фильма.",
+          "alternative_examples": [],
+          "distractors": ["ending", "of", "an"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.routines",
+      "part": 2,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.routines.routine_usual_sequence_of_activities.p2",
+          "expression": "routine",
+          "sense_key": "usual_sequence_of_activities",
+          "meaning_ru": "привычный порядок действий; распорядок",
+          "example": "Our daily routine has changed since the baby arrived.",
+          "example_ru": "Наш повседневный распорядок изменился с появлением ребёнка.",
+          "alternative_examples": [
+            "Since the baby arrived, our daily routine has changed.",
+            "Our daily routine has, since the baby arrived, changed."
+          ],
+          "distractors": ["have", "change", "arrival"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.daily_tasks_everyday_things_to_be_done.p2",
+          "expression": "daily tasks",
+          "sense_key": "everyday_things_to_be_done",
+          "meaning_ru": "повседневные дела",
+          "example": "She writes down her daily tasks in a small notebook.",
+          "example_ru": "Она записывает свои повседневные дела в маленький блокнот.",
+          "alternative_examples": [
+            "In a small notebook, she writes down her daily tasks.",
+            "She writes her daily tasks down in a small notebook.",
+            "In a small notebook, she writes her daily tasks down."
+          ],
+          "distractors": ["write", "day", "task"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.get_ready_prepare_oneself_for_activity_or_departure.p2",
+          "expression": "get ready",
+          "sense_key": "prepare_oneself_for_activity_or_departure",
+          "meaning_ru": "собраться, подготовиться",
+          "example": "The children were getting ready for school when I called.",
+          "example_ru": "Когда я позвонил, дети собирались в школу.",
+          "alternative_examples": ["When I called, the children were getting ready for school."],
+          "distractors": ["was", "get", "readily", "at"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.go_about_your_day_do_normal_everyday_activities.p2",
+          "expression": "go about your day",
+          "sense_key": "do_normal_everyday_activities",
+          "meaning_ru": "заниматься своими обычными повседневными делами",
+          "example": "He went about his day as if nothing had happened.",
+          "example_ru": "Он занимался своими обычными повседневными делами, как будто ничего не случилось.",
+          "alternative_examples": ["As if nothing had happened, he went about his day."],
+          "distractors": ["go", "on", "happen"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.get_on_with_your_day_continue_daily_activities_after_interruption.p2",
+          "expression": "get on with your day",
+          "sense_key": "continue_daily_activities_after_interruption",
+          "meaning_ru": "продолжить заниматься делами дня",
+          "example": "Once the delivery arrived, she could get on with her day.",
+          "example_ru": "Когда заказ доставили, она смогла продолжить заниматься своими делами.",
+          "alternative_examples": ["She could get on with her day once the delivery arrived."],
+          "distractors": ["got", "onto", "of", "arrive"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.start_the_day_with_begin_day_with_activity_or_item.p2",
+          "expression": "start the day with",
+          "sense_key": "begin_day_with_activity_or_item",
+          "meaning_ru": "начинать день с чего-либо",
+          "example": "We started the day with breakfast on the balcony.",
+          "example_ru": "Мы начали день с завтрака на балконе.",
+          "alternative_examples": ["On the balcony, we started the day with breakfast."],
+          "distractors": ["starting", "of", "in"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.end_the_day_with_finish_day_with_activity_or_item.p2",
+          "expression": "end the day with",
+          "sense_key": "finish_day_with_activity_or_item",
+          "meaning_ru": "завершать день чем-либо",
+          "example": "She likes to end the day with some quiet reading.",
+          "example_ru": "Ей нравится завершать день спокойным чтением.",
+          "alternative_examples": [],
+          "distractors": ["ending", "of", "quietly", "like"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.routines",
+      "part": 3,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.routines.routine_usual_sequence_of_activities.p3",
+          "expression": "routine",
+          "sense_key": "usual_sequence_of_activities",
+          "meaning_ru": "привычный порядок действий; распорядок",
+          "example": "Having a predictable routine helps the children feel secure when we travel.",
+          "example_ru": "Предсказуемый распорядок помогает детям чувствовать себя спокойно и уверенно, когда мы путешествуем.",
+          "alternative_examples": [
+            "When we travel, having a predictable routine helps the children feel secure."
+          ],
+          "distractors": ["have", "help", "feels", "security"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.daily_tasks_everyday_things_to_be_done.p3",
+          "expression": "daily tasks",
+          "sense_key": "everyday_things_to_be_done",
+          "meaning_ru": "повседневные дела",
+          "example": "Sharing daily tasks fairly leaves us both with more time to relax.",
+          "example_ru": "Справедливое распределение повседневных дел оставляет нам обоим больше времени на отдых.",
+          "alternative_examples": [
+            "Fairly sharing daily tasks leaves us both with more time to relax."
+          ],
+          "distractors": ["share", "fair", "leave", "relaxing"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.get_ready_prepare_oneself_for_activity_or_departure.p3",
+          "expression": "get ready",
+          "sense_key": "prepare_oneself_for_activity_or_departure",
+          "meaning_ru": "собраться, подготовиться",
+          "example": "By the time the taxi arrived, everyone had managed to get ready.",
+          "example_ru": "К тому времени, когда приехало такси, все успели собраться.",
+          "alternative_examples": [
+            "Everyone had managed to get ready by the time the taxi arrived."
+          ],
+          "distractors": ["getting", "readily", "have", "manage"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.go_about_your_day_do_normal_everyday_activities.p3",
+          "expression": "go about your day",
+          "sense_key": "do_normal_everyday_activities",
+          "meaning_ru": "заниматься своими обычными повседневными делами",
+          "example": "Despite the noise outside, we went about our day without closing the windows.",
+          "example_ru": "Несмотря на шум снаружи, мы занимались обычными повседневными делами, не закрывая окон.",
+          "alternative_examples": [
+            "We went about our day without closing the windows despite the noise outside."
+          ],
+          "distractors": ["go", "on", "close", "closed"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.get_on_with_your_day_continue_daily_activities_after_interruption.p3",
+          "expression": "get on with your day",
+          "sense_key": "continue_daily_activities_after_interruption",
+          "meaning_ru": "продолжить заниматься делами дня",
+          "example": "After fixing the leak, we were able to get on with our day.",
+          "example_ru": "Устранив протечку, мы смогли продолжить заниматься своими делами.",
+          "alternative_examples": ["We were able to get on with our day after fixing the leak."],
+          "distractors": ["got", "onto", "of", "fix"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.start_the_day_with_begin_day_with_activity_or_item.p3",
+          "expression": "start the day with",
+          "sense_key": "begin_day_with_activity_or_item",
+          "meaning_ru": "начинать день с чего-либо",
+          "example": "Since moving here, I have started each day with a walk by the river.",
+          "example_ru": "С тех пор как я сюда переехал, я начинаю каждый день с прогулки у реки.",
+          "alternative_examples": [
+            "I have started each day with a walk by the river since moving here."
+          ],
+          "distractors": ["move", "has", "starting", "of"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.end_the_day_with_finish_day_with_activity_or_item.p3",
+          "expression": "end the day with",
+          "sense_key": "finish_day_with_activity_or_item",
+          "meaning_ru": "завершать день чем-либо",
+          "example": "After hours of cleaning, they ended the day with a meal together.",
+          "example_ru": "После нескольких часов уборки они завершили день тем, что вместе поели.",
+          "alternative_examples": [
+            "They ended the day with a meal together after hours of cleaning."
+          ],
+          "distractors": ["ending", "off", "clean", "an"]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Author-generated draft. Independent language audit is pending. Not published. Alternatives are not exhaustive."
+  ],
+  "checkpoint": {
+    "task": "generate_sentence_assembly",
+    "scope": "subtopic",
+    "next_subtopic_id": "daily_life.routines",
+    "remaining_senses_or_subtopics": [
+      "get back into a routine",
+      "settle into a routine",
+      "disrupt a routine",
+      "a change of routine",
+      "a break from routine",
+      "skip",
+      "juggle"
+    ],
+    "stage": "remaining_batch_2"
+  }
+}

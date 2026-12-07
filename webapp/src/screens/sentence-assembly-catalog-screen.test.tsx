@@ -63,6 +63,25 @@ describe("Sentence Assembly catalog screens", () => {
     expect(parts).not.toContain("Тестовый набор");
   });
 
+  it("shows routines alongside habits and its three 14-exercise parts", () => {
+    mocks.path = subtopicPath.slice(0, -1);
+    mocks.loadable
+      .mockReturnValueOnce(mockState(catalog))
+      .mockReturnValueOnce(mockState(null, "idle"));
+    const topics = render();
+    expect(topics).toContain("Повседневный распорядок");
+    expect(topics).toContain("Привычки");
+    mocks.path = [...subtopicPath.slice(0, -1), "daily_life.routines"];
+    mocks.loadable
+      .mockReturnValueOnce(mockState(catalog))
+      .mockReturnValueOnce(mockState(null, "idle"));
+    const parts = render();
+    expect(parts).toContain("Часть 1 · Знакомство");
+    expect(parts).toContain("Часть 2 · Закрепление");
+    expect(parts).toContain("Часть 3 · Применение");
+    expect(parts).toContain("14 заданий");
+  });
+
   it("shows a placeholder for an unfilled functional group", () => {
     mocks.path = ["general_english", "functional_core", "thinking_communication"];
     mocks.loadable

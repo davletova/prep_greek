@@ -1,0 +1,261 @@
+{
+  "packages": [
+    {
+      "subtopic_id": "daily_life.routines",
+      "part": 1,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.routines.get_back_into_a_routine_resume_regular_pattern_after_break.p1",
+          "expression": "get back into a routine",
+          "sense_key": "resume_regular_pattern_after_break",
+          "meaning_ru": "вернуться к привычному распорядку после перерыва",
+          "example": "I got back into a routine after the holidays.",
+          "example_ru": "После каникул я вернулся к привычному распорядку.",
+          "alternative_examples": ["After the holidays, I got back into a routine."],
+          "distractors": ["get", "onto", "an"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.settle_into_a_routine_become_comfortable_with_regular_pattern.p1",
+          "expression": "settle into a routine",
+          "sense_key": "become_comfortable_with_regular_pattern",
+          "meaning_ru": "освоиться с распорядком, войти в устойчивый ритм",
+          "example": "We settled into a routine quite quickly.",
+          "example_ru": "Мы довольно быстро вошли в устойчивый ритм.",
+          "alternative_examples": [
+            "Quite quickly, we settled into a routine.",
+            "We quite quickly settled into a routine."
+          ],
+          "distractors": ["settle", "onto", "quick"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.disrupt_a_routine_interrupt_usual_pattern_of_activities.p1",
+          "expression": "disrupt a routine",
+          "sense_key": "interrupt_usual_pattern_of_activities",
+          "meaning_ru": "нарушить привычный распорядок",
+          "example": "Unexpected visitors can disrupt our daily routine.",
+          "example_ru": "Неожиданные гости могут нарушить наш повседневный распорядок.",
+          "alternative_examples": [],
+          "distractors": ["disrupts", "disruption", "day"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.a_change_of_routine_alteration_to_usual_pattern_of_activities.p1",
+          "expression": "a change of routine",
+          "sense_key": "alteration_to_usual_pattern_of_activities",
+          "meaning_ru": "изменение привычного распорядка",
+          "example": "A change of routine can be refreshing.",
+          "example_ru": "Смена привычного распорядка может приятно освежить повседневную жизнь.",
+          "alternative_examples": [],
+          "distractors": ["an", "off", "refresh"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.a_break_from_routine_temporary_departure_from_usual_pattern.p1",
+          "expression": "a break from routine",
+          "sense_key": "temporary_departure_from_usual_pattern",
+          "meaning_ru": "временное отступление от привычного распорядка",
+          "example": "This picnic is a welcome break from routine.",
+          "example_ru": "Этот пикник — приятное отступление от привычного распорядка.",
+          "alternative_examples": [],
+          "distractors": ["an", "off", "welcoming"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.skip_omit_usual_activity.p1",
+          "expression": "skip",
+          "sense_key": "omit_usual_activity",
+          "meaning_ru": "пропустить обычное или запланированное действие",
+          "example": "We skipped our usual walk this morning.",
+          "example_ru": "Сегодня утром мы пропустили нашу обычную прогулку.",
+          "alternative_examples": ["This morning, we skipped our usual walk."],
+          "distractors": ["skipping", "usually", "these"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.juggle_manage_several_activities_or_responsibilities.p1",
+          "expression": "juggle",
+          "sense_key": "manage_several_activities_or_responsibilities",
+          "meaning_ru": "совмещать несколько дел или обязанностей",
+          "example": "She juggles work and caring for her parents.",
+          "example_ru": "Она совмещает работу с уходом за родителями.",
+          "alternative_examples": ["She juggles caring for her parents and work."],
+          "distractors": ["juggle", "cared", "of"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.routines",
+      "part": 2,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.routines.get_back_into_a_routine_resume_regular_pattern_after_break.p2",
+          "expression": "get back into a routine",
+          "sense_key": "resume_regular_pattern_after_break",
+          "meaning_ru": "вернуться к привычному распорядку после перерыва",
+          "example": "Getting back into a routine helped me after my illness.",
+          "example_ru": "После болезни мне помогло возвращение к привычному распорядку.",
+          "alternative_examples": ["After my illness, getting back into a routine helped me."],
+          "distractors": ["get", "onto", "help", "an"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.settle_into_a_routine_become_comfortable_with_regular_pattern.p2",
+          "expression": "settle into a routine",
+          "sense_key": "become_comfortable_with_regular_pattern",
+          "meaning_ru": "освоиться с распорядком, войти в устойчивый ритм",
+          "example": "Once the school term began, we settled into a routine.",
+          "example_ru": "Когда начались занятия в школе, мы вошли в устойчивый ритм.",
+          "alternative_examples": ["We settled into a routine once the school term began."],
+          "distractors": ["settle", "onto", "begin", "an"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.disrupt_a_routine_interrupt_usual_pattern_of_activities.p2",
+          "expression": "disrupt a routine",
+          "sense_key": "interrupt_usual_pattern_of_activities",
+          "meaning_ru": "нарушить привычный распорядок",
+          "example": "The roadworks have disrupted our morning routine this week.",
+          "example_ru": "На этой неделе дорожные работы нарушили наш утренний распорядок.",
+          "alternative_examples": [
+            "This week, the roadworks have disrupted our morning routine.",
+            "The roadworks this week have disrupted our morning routine."
+          ],
+          "distractors": ["has", "disrupt", "disruption", "these"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.a_change_of_routine_alteration_to_usual_pattern_of_activities.p2",
+          "expression": "a change of routine",
+          "sense_key": "alteration_to_usual_pattern_of_activities",
+          "meaning_ru": "изменение привычного распорядка",
+          "example": "The new job meant a change of routine for everyone.",
+          "example_ru": "Новая работа означала изменение привычного распорядка для всех.",
+          "alternative_examples": ["For everyone, the new job meant a change of routine."],
+          "distractors": ["meaning", "off", "an"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.a_break_from_routine_temporary_departure_from_usual_pattern.p2",
+          "expression": "a break from routine",
+          "sense_key": "temporary_departure_from_usual_pattern",
+          "meaning_ru": "временное отступление от привычного распорядка",
+          "example": "We took a break from routine and spent Monday outdoors.",
+          "example_ru": "Мы отступили от привычного распорядка и провели понедельник на свежем воздухе.",
+          "alternative_examples": [],
+          "distractors": ["taking", "off", "spending", "an"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.skip_omit_usual_activity.p2",
+          "expression": "skip",
+          "sense_key": "omit_usual_activity",
+          "meaning_ru": "пропустить обычное или запланированное действие",
+          "example": "She skipped the final step because she was running late.",
+          "example_ru": "Она пропустила последний шаг, потому что опаздывала.",
+          "alternative_examples": ["Because she was running late, she skipped the final step."],
+          "distractors": ["skipping", "finally", "were", "run"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.juggle_manage_several_activities_or_responsibilities.p2",
+          "expression": "juggle",
+          "sense_key": "manage_several_activities_or_responsibilities",
+          "meaning_ru": "совмещать несколько дел или обязанностей",
+          "example": "He is juggling evening classes with a full-time job.",
+          "example_ru": "Он совмещает вечерние занятия с работой на полную ставку.",
+          "alternative_examples": ["He is juggling a full-time job with evening classes."],
+          "distractors": ["juggle", "of", "an", "are"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.routines",
+      "part": 3,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.routines.get_back_into_a_routine_resume_regular_pattern_after_break.p3",
+          "expression": "get back into a routine",
+          "sense_key": "resume_regular_pattern_after_break",
+          "meaning_ru": "вернуться к привычному распорядку после перерыва",
+          "example": "It took us a week to get back into a routine after travelling.",
+          "example_ru": "После поездки нам понадобилась неделя, чтобы вернуться к привычному распорядку.",
+          "alternative_examples": [
+            "After travelling, it took us a week to get back into a routine.",
+            "It took us a week after travelling to get back into a routine."
+          ],
+          "distractors": ["getting", "onto", "takes", "an"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.settle_into_a_routine_become_comfortable_with_regular_pattern.p3",
+          "expression": "settle into a routine",
+          "sense_key": "become_comfortable_with_regular_pattern",
+          "meaning_ru": "освоиться с распорядком, войти в устойчивый ритм",
+          "example": "It was easier to settle into a routine once our working hours stopped changing.",
+          "example_ru": "Войти в устойчивый ритм стало легче, когда наш рабочий график перестал меняться.",
+          "alternative_examples": [
+            "Once our working hours stopped changing, it was easier to settle into a routine."
+          ],
+          "distractors": ["settling", "onto", "easily", "change"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.disrupt_a_routine_interrupt_usual_pattern_of_activities.p3",
+          "expression": "disrupt a routine",
+          "sense_key": "interrupt_usual_pattern_of_activities",
+          "meaning_ru": "нарушить привычный распорядок",
+          "example": "We booked an evening appointment so that it would not disrupt our usual routine.",
+          "example_ru": "Мы записались на вечер, чтобы это не нарушило наш привычный распорядок.",
+          "alternative_examples": [
+            "So that it would not disrupt our usual routine, we booked an evening appointment."
+          ],
+          "distractors": ["disrupts", "disruption", "booking", "usually"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.a_change_of_routine_alteration_to_usual_pattern_of_activities.p3",
+          "expression": "a change of routine",
+          "sense_key": "alteration_to_usual_pattern_of_activities",
+          "meaning_ru": "изменение привычного распорядка",
+          "example": "Although the move brought a change of routine, the children adjusted surprisingly well.",
+          "example_ru": "Хотя переезд изменил привычный распорядок, дети на удивление хорошо приспособились.",
+          "alternative_examples": [
+            "The children adjusted surprisingly well, although the move brought a change of routine."
+          ],
+          "distractors": ["bring", "off", "an", "good"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.a_break_from_routine_temporary_departure_from_usual_pattern.p3",
+          "expression": "a break from routine",
+          "sense_key": "temporary_departure_from_usual_pattern",
+          "meaning_ru": "временное отступление от привычного распорядка",
+          "example": "The weekend away gave us a break from routine without costing too much.",
+          "example_ru": "Поездка на выходные позволила нам отвлечься от привычного распорядка без больших затрат.",
+          "alternative_examples": [
+            "Without costing too much, the weekend away gave us a break from routine."
+          ],
+          "distractors": ["give", "off", "cost", "many"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.skip_omit_usual_activity.p3",
+          "expression": "skip",
+          "sense_key": "omit_usual_activity",
+          "meaning_ru": "пропустить обычное или запланированное действие",
+          "example": "Even when we are busy, we try not to skip our evening chat.",
+          "example_ru": "Даже когда мы заняты, мы стараемся не пропускать нашу вечернюю беседу.",
+          "alternative_examples": [
+            "We try not to skip our evening chat even when we are busy.",
+            "Even when we are busy, we try to not skip our evening chat.",
+            "We try to not skip our evening chat even when we are busy."
+          ],
+          "distractors": ["skipping", "tries", "is", "busily"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.routines.juggle_manage_several_activities_or_responsibilities.p3",
+          "expression": "juggle",
+          "sense_key": "manage_several_activities_or_responsibilities",
+          "meaning_ru": "совмещать несколько дел или обязанностей",
+          "example": "Since becoming a parent, I have had to juggle work and family commitments.",
+          "example_ru": "С тех пор как я стал родителем, мне приходится совмещать работу и семейные обязательства.",
+          "alternative_examples": [
+            "I have had to juggle work and family commitments since becoming a parent.",
+            "Since becoming a parent, I have had to juggle family commitments and work.",
+            "I have had to juggle family commitments and work since becoming a parent."
+          ],
+          "distractors": ["become", "has", "juggling", "committed"]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Author-generated draft. Independent language audit is pending. Not published. Alternatives are not exhaustive."
+  ],
+  "checkpoint": null
+}

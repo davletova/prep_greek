@@ -1,0 +1,156 @@
+{
+  "subtopic_id": "daily_life.routines",
+  "part": 2,
+  "exercises": [
+    {
+      "id": "sentence_assembly.daily_life.routines.routine_usual_sequence_of_activities.p2",
+      "expression": "routine",
+      "sense_key": "usual_sequence_of_activities",
+      "meaning_ru": "привычный порядок действий; распорядок",
+      "example": "Our daily routine has changed since the baby arrived.",
+      "example_ru": "Наш повседневный распорядок изменился с появлением ребёнка.",
+      "alternative_examples": [
+        "Since the baby arrived, our daily routine has changed.",
+        "Our daily routine has, since the baby arrived, changed."
+      ],
+      "distractors": ["have", "change", "arrival"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.daily_tasks_everyday_things_to_be_done.p2",
+      "expression": "daily tasks",
+      "sense_key": "everyday_things_to_be_done",
+      "meaning_ru": "повседневные дела",
+      "example": "She writes down her daily tasks in a small notebook.",
+      "example_ru": "Она записывает свои повседневные дела в маленький блокнот.",
+      "alternative_examples": [
+        "In a small notebook, she writes down her daily tasks.",
+        "She writes her daily tasks down in a small notebook.",
+        "In a small notebook, she writes her daily tasks down."
+      ],
+      "distractors": ["write", "day", "task"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.get_ready_prepare_oneself_for_activity_or_departure.p2",
+      "expression": "get ready",
+      "sense_key": "prepare_oneself_for_activity_or_departure",
+      "meaning_ru": "собраться, подготовиться",
+      "example": "The children were getting ready for school when I called.",
+      "example_ru": "Когда я позвонил, дети собирались в школу.",
+      "alternative_examples": ["When I called, the children were getting ready for school."],
+      "distractors": ["was", "get", "readily", "at"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.go_about_your_day_do_normal_everyday_activities.p2",
+      "expression": "go about your day",
+      "sense_key": "do_normal_everyday_activities",
+      "meaning_ru": "заниматься своими обычными повседневными делами",
+      "example": "He went about his day as if nothing had happened.",
+      "example_ru": "Он занимался своими обычными повседневными делами, как будто ничего не случилось.",
+      "alternative_examples": ["As if nothing had happened, he went about his day."],
+      "distractors": ["go", "on", "happen"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.get_on_with_your_day_continue_daily_activities_after_interruption.p2",
+      "expression": "get on with your day",
+      "sense_key": "continue_daily_activities_after_interruption",
+      "meaning_ru": "продолжить заниматься делами дня",
+      "example": "Once the delivery arrived, she could get on with her day.",
+      "example_ru": "Когда заказ доставили, она смогла продолжить заниматься своими делами.",
+      "alternative_examples": ["She could get on with her day once the delivery arrived."],
+      "distractors": ["got", "onto", "of", "arrive"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.start_the_day_with_begin_day_with_activity_or_item.p2",
+      "expression": "start the day with",
+      "sense_key": "begin_day_with_activity_or_item",
+      "meaning_ru": "начинать день с чего-либо",
+      "example": "We started the day with breakfast on the balcony.",
+      "example_ru": "Мы начали день с завтрака на балконе.",
+      "alternative_examples": ["On the balcony, we started the day with breakfast."],
+      "distractors": ["starting", "of", "in"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.end_the_day_with_finish_day_with_activity_or_item.p2",
+      "expression": "end the day with",
+      "sense_key": "finish_day_with_activity_or_item",
+      "meaning_ru": "завершать день чем-либо",
+      "example": "She likes to end the day with some quiet reading.",
+      "example_ru": "Ей нравится завершать день спокойным чтением.",
+      "alternative_examples": [],
+      "distractors": ["ending", "of", "quietly", "like"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.get_back_into_a_routine_resume_regular_pattern_after_break.p2",
+      "expression": "get back into a routine",
+      "sense_key": "resume_regular_pattern_after_break",
+      "meaning_ru": "вернуться к привычному распорядку после перерыва",
+      "example": "Getting back into a routine helped me after my illness.",
+      "example_ru": "После болезни мне помогло возвращение к привычному распорядку.",
+      "alternative_examples": ["After my illness, getting back into a routine helped me."],
+      "distractors": ["get", "onto", "help", "an"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.settle_into_a_routine_become_comfortable_with_regular_pattern.p2",
+      "expression": "settle into a routine",
+      "sense_key": "become_comfortable_with_regular_pattern",
+      "meaning_ru": "освоиться с распорядком, войти в устойчивый ритм",
+      "example": "Once the school term began, we settled into a routine.",
+      "example_ru": "Когда начались занятия в школе, мы вошли в устойчивый ритм.",
+      "alternative_examples": ["We settled into a routine once the school term began."],
+      "distractors": ["settle", "onto", "begin", "an"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.disrupt_a_routine_interrupt_usual_pattern_of_activities.p2",
+      "expression": "disrupt a routine",
+      "sense_key": "interrupt_usual_pattern_of_activities",
+      "meaning_ru": "нарушить привычный распорядок",
+      "example": "The roadworks have disrupted our morning routine this week.",
+      "example_ru": "На этой неделе дорожные работы нарушили наш утренний распорядок.",
+      "alternative_examples": [
+        "This week, the roadworks have disrupted our morning routine.",
+        "The roadworks this week have disrupted our morning routine."
+      ],
+      "distractors": ["has", "disrupt", "disruption", "these"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.a_change_of_routine_alteration_to_usual_pattern_of_activities.p2",
+      "expression": "a change of routine",
+      "sense_key": "alteration_to_usual_pattern_of_activities",
+      "meaning_ru": "изменение привычного распорядка",
+      "example": "The new job meant a change of routine for everyone.",
+      "example_ru": "Новая работа означала изменение привычного распорядка для всех.",
+      "alternative_examples": ["For everyone, the new job meant a change of routine."],
+      "distractors": ["meaning", "off", "an"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.a_break_from_routine_temporary_departure_from_usual_pattern.p2",
+      "expression": "a break from routine",
+      "sense_key": "temporary_departure_from_usual_pattern",
+      "meaning_ru": "временное отступление от привычного распорядка",
+      "example": "We took a break from routine and spent Monday outdoors.",
+      "example_ru": "Мы отступили от привычного распорядка и провели понедельник на свежем воздухе.",
+      "alternative_examples": [],
+      "distractors": ["taking", "off", "spending", "an"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.skip_omit_usual_activity.p2",
+      "expression": "skip",
+      "sense_key": "omit_usual_activity",
+      "meaning_ru": "пропустить обычное или запланированное действие",
+      "example": "She skipped the final step because she was running late.",
+      "example_ru": "Она пропустила последний шаг, потому что опаздывала.",
+      "alternative_examples": ["Because she was running late, she skipped the final step."],
+      "distractors": ["skipping", "finally", "were", "run"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.routines.juggle_manage_several_activities_or_responsibilities.p2",
+      "expression": "juggle",
+      "sense_key": "manage_several_activities_or_responsibilities",
+      "meaning_ru": "совмещать несколько дел или обязанностей",
+      "example": "He is juggling evening classes with a full-time job.",
+      "example_ru": "Он совмещает вечерние занятия с работой на полную ставку.",
+      "alternative_examples": ["He is juggling a full-time job with evening classes."],
+      "distractors": ["juggle", "of", "an", "are"]
+    }
+  ]
+}
