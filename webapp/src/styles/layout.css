@@ -58,6 +58,19 @@
   color: var(--color-text-secondary);
 }
 
+.detail-header__titles {
+  flex: 1;
+  min-width: 0;
+}
+
+.detail-header__subtitle {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+}
+
 .app__title--centered {
   text-align: center;
 }

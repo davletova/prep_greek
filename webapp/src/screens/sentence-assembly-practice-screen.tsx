@@ -40,6 +40,7 @@ export default function SentenceAssemblyPracticeScreen({ part, state, onClose, o
   return (
     <PracticeScreenShell
       title="Собери перевод"
+      subtitle={part.title}
       mainClassName="sentence-assembly-flow"
       onClose={onClose}
     >
@@ -62,16 +63,8 @@ export default function SentenceAssemblyPracticeScreen({ part, state, onClose, o
         />
       ) : (
         <>
-          <div className="sentence-assembly-flow__heading">
-            <p className="sentence-assembly-flow__part">{part.title}</p>
-            <p
-              className="sentence-assembly-flow__progress"
-              aria-label={`Задание ${practice.currentIndex + 1} из ${practice.exerciseCount}`}
-            >
-              {practice.currentIndex + 1} / {practice.exerciseCount}
-            </p>
-          </div>
           <SentenceAssemblyExerciseCard
+            progress={{ current: practice.currentIndex + 1, total: practice.exerciseCount }}
             question={practice.question}
             language={pack.id}
             selectedTiles={practice.selectedTiles}

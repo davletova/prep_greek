@@ -6,6 +6,7 @@ import type {
 } from "../types/sentence-assembly.ts";
 
 interface Props {
+  progress?: { current: number; total: number };
   question: SentenceAssemblyRuntimeQuestion;
   language: LanguageId;
   selectedTiles: readonly SentenceAssemblyTile[];
@@ -18,6 +19,7 @@ interface Props {
 }
 
 export default function SentenceAssemblyExerciseCard({
+  progress,
   question,
   language,
   selectedTiles,
@@ -35,6 +37,14 @@ export default function SentenceAssemblyExerciseCard({
       className="practice-card sentence-assembly-card"
       aria-label="Задание на сборку перевода"
     >
+      {progress ? (
+        <p
+          className="sentence-assembly-card__progress"
+          aria-label={`Задание ${progress.current} из ${progress.total}`}
+        >
+          {progress.current} / {progress.total}
+        </p>
+      ) : null}
       <div className="sentence-assembly-card__prompt">
         <p className="practice-card__question" lang="ru">
           {question.prompt}
