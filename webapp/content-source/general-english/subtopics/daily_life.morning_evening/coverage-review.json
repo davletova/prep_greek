@@ -1,0 +1,118 @@
+{
+  "subtopic_id": "daily_life.morning_evening",
+  "status": "partial",
+  "inventory_status": "approved",
+  "approval_basis": "explicit_user_approval_of_16_expression_meaning_pairs_in_conversation",
+  "approved_sense_count": 16,
+  "aspects": [
+    {
+      "aspect": "waking",
+      "approved_expressions": [
+        "wake up",
+        "get up",
+        "sleep in",
+        "oversleep",
+        "hit snooze",
+        "set an alarm"
+      ],
+      "note": "Различаются пробуждение, подъём с постели, возможность поспать подольше, нежелательное опоздание с пробуждением, отсрочка сигнала и настройка будильника."
+    },
+    {
+      "aspect": "getting ready",
+      "approved_expressions": [
+        "make the bed",
+        "get dressed",
+        "get changed",
+        "brush your teeth",
+        "wash your face",
+        "take a shower",
+        "lay out your clothes"
+      ],
+      "existing_reference_expressions": ["get ready", "start the day with"],
+      "note": "Представлены базовые действия, одевание и смена одежды, подготовка одежды заранее. Специальный уход за внешностью и прочие домашние обязанности не добавлялись."
+    },
+    {
+      "aspect": "winding down",
+      "approved_expressions": ["wind down", "put your phone away", "set an alarm", "go to bed"],
+      "existing_reference_expressions": ["end the day with"],
+      "note": "Расслабление, прекращение использования телефона, подготовка к следующему утру и отход ко сну. Засыпание, бессонница и качество сна не выделены в новые значения."
+    }
+  ],
+  "existing_references": [
+    {
+      "expression": "get ready",
+      "sense_key": "prepare_oneself_for_activity_or_departure",
+      "owning_subtopic_id": "daily_life.routines",
+      "requested_subtopic_id": "daily_life.morning_evening"
+    },
+    {
+      "expression": "start the day with",
+      "sense_key": "begin_day_with_activity_or_item",
+      "owning_subtopic_id": "daily_life.routines",
+      "requested_subtopic_id": "daily_life.morning_evening"
+    },
+    {
+      "expression": "end the day with",
+      "sense_key": "finish_day_with_activity_or_item",
+      "owning_subtopic_id": "daily_life.routines",
+      "requested_subtopic_id": "daily_life.morning_evening"
+    }
+  ],
+  "deduplication": {
+    "registry_path": "../../registry.json",
+    "scope": "repository_general_english_registry",
+    "exact_inventory_duplicates": [],
+    "near_duplicate_review": [
+      {
+        "expressions": ["wake up", "get up"],
+        "decision": "distinct_learning_value",
+        "note": "Перестать спать и встать с постели — разные действия."
+      },
+      {
+        "expressions": ["sleep in", "oversleep"],
+        "decision": "distinct_learning_value",
+        "note": "Дольше поспать без обязательного опоздания против пробуждения позже нужного времени. В примерах sleep in нет пропущенных обязательств."
+      },
+      {
+        "expressions": ["get dressed", "get changed", "get ready"],
+        "decision": "distinct_learning_value_with_existing_reference",
+        "note": "Одеться, сменить одежду и подготовиться в более широком смысле. Get ready принадлежит routines, новые целевые упражнения на него не генерируются."
+      },
+      {
+        "expressions": ["hit snooze", "set an alarm"],
+        "decision": "distinct_learning_value",
+        "note": "Отсрочка уже звучащего сигнала и настройка будильника — разные действия."
+      }
+    ],
+    "potential_cross_subtopic_overlaps": [
+      {
+        "expression": "wind down",
+        "subtopic_id": "daily_life.rest_relaxation",
+        "note": "Смысл расслабления после активности утверждён здесь; в будущей подтеме использовать ссылку на реестр."
+      },
+      {
+        "expression": "go to bed",
+        "subtopic_id": "health.sleep",
+        "note": "Отход ко сну принадлежит текущей подтеме; засыпание и качество сна остаются отдельной областью."
+      },
+      {
+        "expression": "make the bed",
+        "subtopic_id": "daily_life.household_chores",
+        "note": "Значение заправить постель утверждено здесь, повторные упражнения на тот же смысл не нужны."
+      },
+      {
+        "expression": "get changed",
+        "subtopic_id": "appearance.clothing",
+        "note": "Смена одежды зарегистрирована здесь; одежда и её описание остаются профильной тематикой."
+      }
+    ]
+  },
+  "gaps_and_limits": [
+    "Рассмотрены все три аспекта программы; исчерпывающее покрытие не заявляется.",
+    "16 значений укладываются в мягкий ориентир 10–20 и утверждены пользователем. Новые значения во время генерации не добавлялись.",
+    "Некоторые действия базовые, но полезны как активные конструкции с частицами, притяжательными определителями и устойчивыми сочетаниями.",
+    "Внешние словарные, корпусные и CEFR-подтверждения не предоставлены. Полезность оценена редакторски, не как проверенный частотный рейтинг.",
+    "Дедупликация ограничена реестром этого репозитория; внешние наборы не проверены.",
+    "После разбора редакторских замечаний контент подключён по отдельному запросу пользователя в статусе pilot. Независимый языковой аудит всего набора ещё требуется."
+  ]
+}

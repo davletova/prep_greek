@@ -1,0 +1,196 @@
+{
+  "subtopic_id": "daily_life.morning_evening",
+  "part": 3,
+  "exercises": [
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.wake_up_stop_sleeping.p3",
+      "expression": "wake up",
+      "sense_key": "stop_sleeping",
+      "meaning_ru": "проснуться",
+      "example": "When I woke up, the rest of the house was still asleep.",
+      "example_ru": "Когда я проснулся, все остальные в доме ещё спали.",
+      "alternative_examples": ["The rest of the house was still asleep when I woke up."],
+      "distractors": ["wake", "waking", "being", "sleep"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.get_up_leave_bed_after_sleeping.p3",
+      "expression": "get up",
+      "sense_key": "leave_bed_after_sleeping",
+      "meaning_ru": "встать с постели",
+      "example": "Despite going to bed late, she got up before the children did.",
+      "example_ru": "Несмотря на то, что она поздно легла спать, она встала раньше детей.",
+      "alternative_examples": ["She got up before the children did despite going to bed late."],
+      "distractors": ["gets", "getting", "than", "go"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.sleep_in_sleep_later_than_usual_in_morning.p3",
+      "expression": "sleep in",
+      "sense_key": "sleep_later_than_usual_in_morning",
+      "meaning_ru": "поспать дольше обычного утром",
+      "example": "With no early meetings tomorrow, I can finally sleep in without feeling guilty.",
+      "example_ru": "Завтра нет ранних встреч, так что я наконец могу поспать подольше без чувства вины.",
+      "alternative_examples": [
+        "With no early meetings tomorrow, I finally can sleep in without feeling guilty.",
+        "I can finally sleep in without feeling guilty, with no early meetings tomorrow."
+      ],
+      "distractors": ["sleeping", "feel", "guilt", "sleeps"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.oversleep_wake_later_than_intended.p3",
+      "expression": "oversleep",
+      "sense_key": "wake_later_than_intended",
+      "meaning_ru": "проспать, проснуться позже, чем нужно",
+      "example": "If I had overslept, I would have been late for my first shift.",
+      "example_ru": "Если бы я проспал, я опоздал бы на свою первую смену.",
+      "alternative_examples": ["I would have been late for my first shift if I had overslept."],
+      "distractors": ["oversleep", "has", "be", "lately"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.hit_snooze_delay_alarm_using_snooze_function.p3",
+      "expression": "hit snooze",
+      "sense_key": "delay_alarm_using_snooze_function",
+      "meaning_ru": "отложить сигнал будильника",
+      "example": "After hitting snooze three times, he had only ten minutes to get ready.",
+      "example_ru": "После того как он трижды отложил сигнал будильника, на сборы осталось лишь десять минут.",
+      "alternative_examples": [
+        "He had only ten minutes to get ready after hitting snooze three times.",
+        "After hitting snooze three times, he only had ten minutes to get ready.",
+        "He only had ten minutes to get ready after hitting snooze three times."
+      ],
+      "distractors": ["hits", "snoozing", "getting", "minute"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.make_the_bed_arrange_bedding_after_sleeping.p3",
+      "expression": "make the bed",
+      "sense_key": "arrange_bedding_after_sleeping",
+      "meaning_ru": "заправить постель",
+      "example": "By the time I left for work, I had already made my bed.",
+      "example_ru": "К тому времени, когда я ушёл на работу, я уже заправил постель.",
+      "alternative_examples": [
+        "I had already made my bed by the time I left for work.",
+        "By the time I left for work, I had made my bed already.",
+        "I had made my bed already by the time I left for work."
+      ],
+      "distractors": ["done", "making", "has", "make"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.get_dressed_put_on_clothes.p3",
+      "expression": "get dressed",
+      "sense_key": "put_on_clothes",
+      "meaning_ru": "одеться",
+      "example": "The children had already got dressed by the time I came downstairs.",
+      "example_ru": "К тому времени, когда я спустился, дети уже оделись.",
+      "alternative_examples": [
+        "By the time I came downstairs, the children had already got dressed.",
+        "The children had got dressed already by the time I came downstairs.",
+        "By the time I came downstairs, the children had got dressed already."
+      ],
+      "distractors": ["getting", "dressing", "has", "get"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.get_changed_change_into_different_clothes.p3",
+      "expression": "get changed",
+      "sense_key": "change_into_different_clothes",
+      "meaning_ru": "переодеться",
+      "example": "After getting caught in the rain, we went home to get changed.",
+      "example_ru": "Попав под дождь, мы пошли домой переодеться.",
+      "alternative_examples": ["We went home to get changed after getting caught in the rain."],
+      "distractors": ["changing", "gone", "for"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.brush_your_teeth_clean_teeth_with_toothbrush.p3",
+      "expression": "brush your teeth",
+      "sense_key": "clean_teeth_with_toothbrush",
+      "meaning_ru": "почистить зубы",
+      "example": "Even when she is tired, she brushes her teeth before going to bed.",
+      "example_ru": "Даже когда она устала, она чистит зубы перед сном.",
+      "alternative_examples": [
+        "She brushes her teeth before going to bed even when she is tired.",
+        "Before going to bed, she brushes her teeth even when she is tired.",
+        "Even when she is tired, before going to bed, she brushes her teeth."
+      ],
+      "distractors": ["brush", "tooth", "go", "tiring"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.wash_your_face_clean_face_with_water.p3",
+      "expression": "wash your face",
+      "sense_key": "clean_face_with_water",
+      "meaning_ru": "умыться",
+      "example": "After washing his face, he noticed toothpaste on the collar of his shirt.",
+      "example_ru": "Умывшись, он заметил зубную пасту на воротнике рубашки.",
+      "alternative_examples": [
+        "He noticed toothpaste on the collar of his shirt after washing his face."
+      ],
+      "distractors": ["wash", "washes", "notice", "noticing"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.take_a_shower_wash_body_under_shower.p3",
+      "expression": "take a shower",
+      "sense_key": "wash_body_under_shower",
+      "meaning_ru": "принять душ",
+      "example": "I was about to take a shower when the hot water ran out.",
+      "example_ru": "Я уже собирался принять душ, когда закончилась горячая вода.",
+      "alternative_examples": ["When the hot water ran out, I was about to take a shower."],
+      "distractors": ["taking", "took", "an", "running"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.lay_out_your_clothes_arrange_clothes_ready_to_put_on.p3",
+      "expression": "lay out your clothes",
+      "sense_key": "arrange_clothes_ready_to_put_on",
+      "meaning_ru": "заранее разложить одежду, приготовив её для надевания",
+      "example": "Having laid out his clothes, he could get dressed without waking his partner.",
+      "example_ru": "Заранее разложив одежду, он мог одеться, не разбудив партнёра.",
+      "alternative_examples": [
+        "Having laid his clothes out, he could get dressed without waking his partner."
+      ],
+      "distractors": ["lain", "laying", "dress", "wake"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.wind_down_gradually_relax_after_activity.p3",
+      "expression": "wind down",
+      "sense_key": "gradually_relax_after_activity",
+      "meaning_ru": "постепенно расслабиться после активности",
+      "example": "After a demanding shift, it took him an hour to wind down.",
+      "example_ru": "После тяжёлой смены ему понадобился час, чтобы успокоиться и расслабиться.",
+      "alternative_examples": ["It took him an hour to wind down after a demanding shift."],
+      "distractors": ["winding", "wound", "off", "take"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.put_your_phone_away_set_phone_aside_and_stop_using_it.p3",
+      "expression": "put your phone away",
+      "sense_key": "set_phone_aside_and_stop_using_it",
+      "meaning_ru": "убрать телефон, перестав им пользоваться",
+      "example": "Once I had put my phone away, I found it easier to relax.",
+      "example_ru": "Убрав телефон, я обнаружил, что мне стало легче расслабиться.",
+      "alternative_examples": [
+        "Once I had put away my phone, I found it easier to relax.",
+        "I found it easier to relax once I had put my phone away.",
+        "I found it easier to relax once I had put away my phone."
+      ],
+      "distractors": ["putting", "has", "easily", "relaxing"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.set_an_alarm_program_alarm_to_ring_at_chosen_time.p3",
+      "expression": "set an alarm",
+      "sense_key": "program_alarm_to_ring_at_chosen_time",
+      "meaning_ru": "поставить будильник",
+      "example": "Before going to sleep, I checked that I had set an alarm.",
+      "example_ru": "Перед сном я проверил, поставлен ли у меня будильник.",
+      "alternative_examples": [],
+      "distractors": ["setting", "a", "has", "sets"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.go_to_bed_get_into_bed_intending_to_sleep.p3",
+      "expression": "go to bed",
+      "sense_key": "get_into_bed_intending_to_sleep",
+      "meaning_ru": "лечь спать",
+      "example": "By the time I went to bed, everyone else was already asleep.",
+      "example_ru": "К тому времени, когда я лёг спать, все остальные уже спали.",
+      "alternative_examples": [
+        "Everyone else was already asleep by the time I went to bed.",
+        "By the time I went to bed, everyone else already was asleep."
+      ],
+      "distractors": ["going", "go", "were", "sleep"]
+    }
+  ]
+}

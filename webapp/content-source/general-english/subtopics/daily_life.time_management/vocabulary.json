@@ -1,0 +1,95 @@
+{
+  "subtopic_id": "daily_life.time_management",
+  "vocabulary": [
+    {
+      "expression": "schedule",
+      "sense_key": "arrange_activity_for_specific_time",
+      "meaning_ru": "запланировать на определённое время"
+    },
+    {
+      "expression": "reschedule",
+      "sense_key": "move_planned_activity_to_different_time",
+      "meaning_ru": "перенести на другое время"
+    },
+    {
+      "expression": "time slot",
+      "sense_key": "period_allocated_for_activity_or_appointment",
+      "meaning_ru": "временной интервал, выделенный для дела или встречи"
+    },
+    {
+      "expression": "make time for",
+      "sense_key": "find_opportunity_for_activity_despite_other_demands",
+      "meaning_ru": "найти время для чего-либо"
+    },
+    {
+      "expression": "set aside time",
+      "sense_key": "reserve_time_for_specific_purpose",
+      "meaning_ru": "специально выделить время"
+    },
+    {
+      "expression": "fit in",
+      "sense_key": "find_room_for_activity_in_busy_schedule",
+      "meaning_ru": "найти место для дела в плотном расписании"
+    },
+    {
+      "expression": "allow time for",
+      "sense_key": "plan_enough_time_for_activity_or_event",
+      "meaning_ru": "предусмотреть достаточно времени для чего-либо"
+    },
+    {
+      "expression": "be pressed for time",
+      "sense_key": "have_little_time_available",
+      "meaning_ru": "быть ограниченным во времени"
+    },
+    {
+      "expression": "run out of time",
+      "sense_key": "have_no_time_left_to_finish_activity",
+      "meaning_ru": "остаться без времени на завершение дела"
+    },
+    {
+      "expression": "lose track of time",
+      "sense_key": "stop_noticing_passage_of_time",
+      "meaning_ru": "потерять счёт времени"
+    },
+    {
+      "expression": "run late",
+      "sense_key": "be_behind_intended_or_scheduled_time",
+      "meaning_ru": "отставать от намеченного времени, опаздывать"
+    },
+    {
+      "expression": "on time",
+      "sense_key": "at_arranged_or_expected_time",
+      "meaning_ru": "вовремя, в назначенное время"
+    },
+    {
+      "expression": "ahead of schedule",
+      "sense_key": "earlier_than_planned_progress_or_completion",
+      "meaning_ru": "с опережением графика"
+    },
+    {
+      "expression": "behind schedule",
+      "sense_key": "later_than_planned_progress_or_completion",
+      "meaning_ru": "с отставанием от графика"
+    },
+    {
+      "expression": "deadline",
+      "sense_key": "latest_time_for_completion_or_submission",
+      "meaning_ru": "крайний срок"
+    },
+    {
+      "expression": "meet a deadline",
+      "sense_key": "complete_required_work_by_agreed_time",
+      "meaning_ru": "уложиться в установленный срок"
+    },
+    {
+      "expression": "leave something until the last minute",
+      "sense_key": "delay_task_until_nearly_too_late",
+      "meaning_ru": "откладывать что-либо до последнего момента"
+    },
+    {
+      "expression": "overlap",
+      "sense_key": "happen_during_part_of_same_time_period",
+      "meaning_ru": "совпадать по времени, частично накладываться друг на друга"
+    }
+  ]
+}

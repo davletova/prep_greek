@@ -1,0 +1,77 @@
+{
+  "subtopic_id": "daily_life.time_management",
+  "status": "published_pilot_after_editorial_feedback_review",
+  "generated_sense_count": 18,
+  "generated_exercise_count": 54,
+  "parts": [
+    { "part": 1, "exercise_count": 18, "inventory_complete": true },
+    { "part": 2, "exercise_count": 18, "inventory_complete": true },
+    { "part": 3, "exercise_count": 18, "inventory_complete": true }
+  ],
+  "batches": [
+    { "file": "batches/batch-1.json", "sense_count": 6, "exercise_count": 18 },
+    { "file": "batches/batch-2.json", "sense_count": 6, "exercise_count": 18 },
+    { "file": "batches/batch-3.json", "sense_count": 6, "exercise_count": 18 }
+  ],
+  "mechanical_validation": {
+    "status": "passed",
+    "test_path": "webapp/src/schemas/sentence-assembly-time-management-content.test.ts",
+    "checks": [
+      "Точная схема пакетов и упражнений.",
+      "По одному упражнению на каждое из 18 утверждённых значений в каждой части; идентичные expression, sense_key и meaning_ru.",
+      "54 уникальных зарегистрированных ID, без коллизий с 144 существующими упражнениями habits, routines и morning_evening.",
+      "Канонические предложения длиной 6–14 слов по общему токенизатору приложения; без сокращений.",
+      "2–6 различных однословных дистракторов; без сокращений и повторения слов канонического ответа.",
+      "Альтернативы уникальны после нормализации, отличаются от канонического ответа и доступны из мультимножества плиток.",
+      "Все канонические ответы и альтернативы принимаются реальным runtime-проверяющим с ID плиток.",
+      "Нет точных повторов канонических предложений внутри набора и с исходными пакетами трёх предыдущих подтем.",
+      "Три партии в точности составляют три объединённых исходных пакета."
+    ]
+  },
+  "author_language_self_review": {
+    "status": "performed_not_independent",
+    "focus": [
+      "Различены распределение времени, нехватка времени, опоздание и отставание работ от графика.",
+      "Schedule и reschedule показаны в целевом глагольном значении, overlap — только во временном.",
+      "Сохранены альтернативные позиции частиц set aside и fit in и естественные переносы обстоятельств.",
+      "In time не предлагается как ошибочная замена on time. Timely исключено из дистракторов, чтобы не спорить о его наречном употреблении; в on time, p3 также исключено at во избежание сборок с at the time.",
+      "В set aside time, p3 оставлен начальный временной оборот: конечное before the guests arrived могло бы неоднозначно относиться к обсуждению или резервированию времени.",
+      "Количество дистракторов не доводилось до предпочтительной квоты ценой синонимов или случайных слов.",
+      "Структуры и контексты различаются: бытовые дела, приёмы, обучение, поездки, ремонт, общение и документы. Это авторская самопроверка разнообразия, не независимый семантический аудит."
+    ]
+  },
+  "editorial_feedback_review": {
+    "status": "user_supplied_feedback_applied",
+    "changes": [
+      "Уточнены русские переводы run out of time, p1; time slot, p2; deadline, p2; behind schedule, p2 и p3; fit in, p3; be pressed for time, p3.",
+      "reschedule, p2: причина перед просьбой с so, нейтральное appointment переведено как встреча; прежняя альтернатива с because удалена после изменения плиток.",
+      "meet a deadline, p3: broken down вместо broken в каноническом ответе и альтернативе.",
+      "time slot, p1: an сохранено, вариант Is there an available time slot tomorrow? принят; также принят вариант без there.",
+      "Добавлены предложенные корректные альтернативы для set aside time, p1; behind schedule, p1; deadline, p1; meet a deadline, p2; run late, p3.",
+      "Удалены слабые дистракторы at у reschedule, p1 и p3, и of у set aside time, p3; осталось допустимое количество."
+    ],
+    "preserved": [
+      "set aside time, p3: перевод говорит о резервировании времени, не утверждает, что обсуждение состоялось.",
+      "Маркированные, но допустимые позиции daily и now, а также конечный оборот before booking the course у overlap, p3.",
+      "Schedule, p2: два дистрактора без искусственного расширения; until для deadline и loose для lose track of time сохранены."
+    ],
+    "excluded_alternatives": [
+      "Is there a time slot tomorrow available? не добавлено как неестественный порядок.",
+      "Is there a time slot available for tomorrow? не добавлено: плитки for нет."
+    ],
+    "ids_preserved": true,
+    "parts_and_batches_synchronized": true,
+    "independent_full_bank_review_complete": false
+  },
+  "publication": {
+    "status": "pilot_published_by_explicit_user_request",
+    "public_files_changed": true,
+    "catalog_changed": true,
+    "exercise_ids_registered": true
+  },
+  "warnings": [
+    "Независимый языковой аудит ещё требуется: естественность английского и русского, точность подсказок, неоднозначности и правдоподобие дистракторов.",
+    "Альтернативы не исчерпывающие; другие корректные сборки нужно рассматривать отдельно.",
+    "Контент подключён по отдельному запросу пользователя после разбора редакторских замечаний. Внутренний статус pilot сохранён; независимая языковая проверка всего набора ещё не завершена."
+  ]
+}

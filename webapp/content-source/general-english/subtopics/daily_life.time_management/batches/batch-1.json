@@ -1,0 +1,256 @@
+{
+  "packages": [
+    {
+      "subtopic_id": "daily_life.time_management",
+      "part": 1,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.time_management.schedule_arrange_activity_for_specific_time.p1",
+          "expression": "schedule",
+          "sense_key": "arrange_activity_for_specific_time",
+          "meaning_ru": "запланировать на определённое время",
+          "example": "We scheduled the meeting for Tuesday morning.",
+          "example_ru": "Мы запланировали встречу на утро вторника.",
+          "alternative_examples": [],
+          "distractors": ["schedules", "scheduling", "at"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.reschedule_move_planned_activity_to_different_time.p1",
+          "expression": "reschedule",
+          "sense_key": "move_planned_activity_to_different_time",
+          "meaning_ru": "перенести на другое время",
+          "example": "I rescheduled my appointment for next Monday.",
+          "example_ru": "Я перенёс свой приём на следующий понедельник.",
+          "alternative_examples": [],
+          "distractors": ["rescheduling", "reschedules"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.time_slot_period_allocated_for_activity_or_appointment.p1",
+          "expression": "time slot",
+          "sense_key": "period_allocated_for_activity_or_appointment",
+          "meaning_ru": "временной интервал, выделенный для дела или встречи",
+          "example": "Is there a time slot available tomorrow?",
+          "example_ru": "Есть ли свободное время для записи на завтра?",
+          "alternative_examples": [
+            "Is there an available time slot tomorrow?",
+            "Is a time slot available tomorrow?"
+          ],
+          "distractors": ["slots", "an"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.make_time_for_find_opportunity_for_activity_despite_other_demands.p1",
+          "expression": "make time for",
+          "sense_key": "find_opportunity_for_activity_despite_other_demands",
+          "meaning_ru": "найти время для чего-либо",
+          "example": "I make time for reading every evening.",
+          "example_ru": "Я нахожу время для чтения каждый вечер.",
+          "alternative_examples": ["Every evening, I make time for reading."],
+          "distractors": ["makes", "making", "to"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.set_aside_time_reserve_time_for_specific_purpose.p1",
+          "expression": "set aside time",
+          "sense_key": "reserve_time_for_specific_purpose",
+          "meaning_ru": "специально выделить время",
+          "example": "She sets aside time for exercise daily.",
+          "example_ru": "Она ежедневно специально выделяет время для физических упражнений.",
+          "alternative_examples": [
+            "Daily, she sets aside time for exercise.",
+            "She sets time aside for exercise daily.",
+            "Daily, she sets time aside for exercise.",
+            "She sets aside time daily for exercise.",
+            "She sets time aside daily for exercise."
+          ],
+          "distractors": ["set", "setting"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.fit_in_find_room_for_activity_in_busy_schedule.p1",
+          "expression": "fit in",
+          "sense_key": "find_room_for_activity_in_busy_schedule",
+          "meaning_ru": "найти место для дела в плотном расписании",
+          "example": "I can fit in a walk before lunch.",
+          "example_ru": "Я могу найти в расписании время для прогулки до обеда.",
+          "alternative_examples": [
+            "I can fit a walk in before lunch.",
+            "Before lunch, I can fit in a walk.",
+            "Before lunch, I can fit a walk in."
+          ],
+          "distractors": ["fitting", "fits", "on"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.time_management",
+      "part": 2,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.time_management.schedule_arrange_activity_for_specific_time.p2",
+          "expression": "schedule",
+          "sense_key": "arrange_activity_for_specific_time",
+          "meaning_ru": "запланировать на определённое время",
+          "example": "The dentist scheduled my next appointment for early June.",
+          "example_ru": "Стоматолог назначил мой следующий приём на начало июня.",
+          "alternative_examples": [],
+          "distractors": ["schedules", "scheduling"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.reschedule_move_planned_activity_to_different_time.p2",
+          "expression": "reschedule",
+          "sense_key": "move_planned_activity_to_different_time",
+          "meaning_ru": "перенести на другое время",
+          "example": "I have another appointment, so could we reschedule the call?",
+          "example_ru": "У меня другая встреча, поэтому не могли бы мы перенести звонок?",
+          "alternative_examples": [],
+          "distractors": ["rescheduled", "rescheduling", "has"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.time_slot_period_allocated_for_activity_or_appointment.p2",
+          "expression": "time slot",
+          "sense_key": "period_allocated_for_activity_or_appointment",
+          "meaning_ru": "временной интервал, выделенный для дела или встречи",
+          "example": "She booked the only time slot that suited us both.",
+          "example_ru": "Она забронировала единственное время для записи, которое подходило нам обоим.",
+          "alternative_examples": [],
+          "distractors": ["slots", "suiting", "book"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.make_time_for_find_opportunity_for_activity_despite_other_demands.p2",
+          "expression": "make time for",
+          "sense_key": "find_opportunity_for_activity_despite_other_demands",
+          "meaning_ru": "найти время для чего-либо",
+          "example": "She made time for her friends despite her busy schedule.",
+          "example_ru": "Несмотря на плотное расписание, она нашла время для друзей.",
+          "alternative_examples": ["Despite her busy schedule, she made time for her friends."],
+          "distractors": ["making", "of", "busily"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.set_aside_time_reserve_time_for_specific_purpose.p2",
+          "expression": "set aside time",
+          "sense_key": "reserve_time_for_specific_purpose",
+          "meaning_ru": "специально выделить время",
+          "example": "I set aside an hour to review my notes.",
+          "example_ru": "Я специально выделил час, чтобы просмотреть свои записи.",
+          "alternative_examples": [
+            "I set an hour aside to review my notes.",
+            "To review my notes, I set aside an hour.",
+            "To review my notes, I set an hour aside."
+          ],
+          "distractors": ["setting", "hours", "reviewing"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.fit_in_find_room_for_activity_in_busy_schedule.p2",
+          "expression": "fit in",
+          "sense_key": "find_room_for_activity_in_busy_schedule",
+          "meaning_ru": "найти место для дела в плотном расписании",
+          "example": "Could you fit me in before your lunch break?",
+          "example_ru": "Могли бы вы найти для меня время до вашего обеденного перерыва?",
+          "alternative_examples": ["Before your lunch break, could you fit me in?"],
+          "distractors": ["fitted", "fitting", "on"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.time_management",
+      "part": 3,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.time_management.schedule_arrange_activity_for_specific_time.p3",
+          "expression": "schedule",
+          "sense_key": "arrange_activity_for_specific_time",
+          "meaning_ru": "запланировать на определённое время",
+          "example": "We have scheduled the repairs for Saturday so nobody needs to miss work.",
+          "example_ru": "Мы запланировали ремонт на субботу, чтобы никому не пришлось пропускать работу.",
+          "alternative_examples": [],
+          "distractors": ["scheduling", "has", "need", "missing"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.reschedule_move_planned_activity_to_different_time.p3",
+          "expression": "reschedule",
+          "sense_key": "move_planned_activity_to_different_time",
+          "meaning_ru": "перенести на другое время",
+          "example": "After the train was cancelled, we had to reschedule the interview for Monday.",
+          "example_ru": "После отмены поезда нам пришлось перенести собеседование на понедельник.",
+          "alternative_examples": [
+            "We had to reschedule the interview for Monday after the train was cancelled."
+          ],
+          "distractors": ["rescheduling", "rescheduled", "has"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.time_slot_period_allocated_for_activity_or_appointment.p3",
+          "expression": "time slot",
+          "sense_key": "period_allocated_for_activity_or_appointment",
+          "meaning_ru": "временной интервал, выделенный для дела или встречи",
+          "example": "By moving my appointment, I freed up a time slot for the interview.",
+          "example_ru": "Перенеся свой приём, я освободил время в расписании для собеседования.",
+          "alternative_examples": [
+            "I freed up a time slot for the interview by moving my appointment.",
+            "By moving my appointment, I freed a time slot up for the interview.",
+            "I freed a time slot up for the interview by moving my appointment."
+          ],
+          "distractors": ["slots", "of", "freeing", "an"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.make_time_for_find_opportunity_for_activity_despite_other_demands.p3",
+          "expression": "make time for",
+          "sense_key": "find_opportunity_for_activity_despite_other_demands",
+          "meaning_ru": "найти время для чего-либо",
+          "example": "Even during our busiest weeks, we try to make time for each other.",
+          "example_ru": "Даже в самые загруженные недели мы стараемся находить время друг для друга.",
+          "alternative_examples": [
+            "We try to make time for each other even during our busiest weeks."
+          ],
+          "distractors": ["making", "of", "tries", "busily"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.set_aside_time_reserve_time_for_specific_purpose.p3",
+          "expression": "set aside time",
+          "sense_key": "reserve_time_for_specific_purpose",
+          "meaning_ru": "специально выделить время",
+          "example": "Before the guests arrived, we had set aside time to discuss the arrangements.",
+          "example_ru": "До приезда гостей мы специально выделили время, чтобы обсудить приготовления.",
+          "alternative_examples": [
+            "Before the guests arrived, we had set time aside to discuss the arrangements."
+          ],
+          "distractors": ["setting", "has", "discussing"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.fit_in_find_room_for_activity_in_busy_schedule.p3",
+          "expression": "fit in",
+          "sense_key": "find_room_for_activity_in_busy_schedule",
+          "meaning_ru": "найти место для дела в плотном расписании",
+          "example": "Although her schedule was full, she managed to fit in a short call.",
+          "example_ru": "Хотя у неё было плотное расписание, она сумела найти время для короткого звонка.",
+          "alternative_examples": [
+            "She managed to fit in a short call although her schedule was full.",
+            "Although her schedule was full, she managed to fit a short call in.",
+            "She managed to fit a short call in although her schedule was full."
+          ],
+          "distractors": ["fitting", "fits", "manage", "shortly"]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Author-generated draft. Independent language audit is pending. Not published. Alternatives are not exhaustive."
+  ],
+  "checkpoint": {
+    "task": "generate_sentence_assembly",
+    "scope": "subtopic",
+    "next_subtopic_id": "daily_life.time_management",
+    "remaining_senses_or_subtopics": [
+      "allow time for",
+      "be pressed for time",
+      "run out of time",
+      "lose track of time",
+      "run late",
+      "on time",
+      "ahead of schedule",
+      "behind schedule",
+      "deadline",
+      "meet a deadline",
+      "leave something until the last minute",
+      "overlap"
+    ],
+    "stage": "remaining_batch_2"
+  }
+}

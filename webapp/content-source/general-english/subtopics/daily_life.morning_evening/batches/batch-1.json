@@ -1,0 +1,314 @@
+{
+  "packages": [
+    {
+      "subtopic_id": "daily_life.morning_evening",
+      "part": 1,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.wake_up_stop_sleeping.p1",
+          "expression": "wake up",
+          "sense_key": "stop_sleeping",
+          "meaning_ru": "проснуться",
+          "example": "I wake up before the alarm rings.",
+          "example_ru": "Я просыпаюсь до того, как звонит будильник.",
+          "alternative_examples": ["Before the alarm rings, I wake up."],
+          "distractors": ["wakes", "waking", "ring"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.get_up_leave_bed_after_sleeping.p1",
+          "expression": "get up",
+          "sense_key": "leave_bed_after_sleeping",
+          "meaning_ru": "встать с постели",
+          "example": "He gets up at six every morning.",
+          "example_ru": "Он встаёт с постели в шесть каждое утро.",
+          "alternative_examples": [
+            "Every morning, he gets up at six.",
+            "At six every morning, he gets up.",
+            "He gets up every morning at six.",
+            "At six, he gets up every morning."
+          ],
+          "distractors": ["get", "getting", "on"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.sleep_in_sleep_later_than_usual_in_morning.p1",
+          "expression": "sleep in",
+          "sense_key": "sleep_later_than_usual_in_morning",
+          "meaning_ru": "поспать дольше обычного утром",
+          "example": "We can sleep in on Sunday morning.",
+          "example_ru": "В воскресенье утром мы можем поспать подольше.",
+          "alternative_examples": ["On Sunday morning, we can sleep in."],
+          "distractors": ["sleeps", "at"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.oversleep_wake_later_than_intended.p1",
+          "expression": "oversleep",
+          "sense_key": "wake_later_than_intended",
+          "meaning_ru": "проспать, проснуться позже, чем нужно",
+          "example": "I overslept and missed the morning bus.",
+          "example_ru": "Я проспал и опоздал на утренний автобус.",
+          "alternative_examples": [],
+          "distractors": ["oversleep", "miss"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.hit_snooze_delay_alarm_using_snooze_function.p1",
+          "expression": "hit snooze",
+          "sense_key": "delay_alarm_using_snooze_function",
+          "meaning_ru": "отложить сигнал будильника",
+          "example": "I hit snooze twice before getting up.",
+          "example_ru": "Я дважды отложил сигнал будильника, прежде чем встать.",
+          "alternative_examples": [
+            "Before getting up, I hit snooze twice.",
+            "Before getting up, I twice hit snooze.",
+            "I twice hit snooze before getting up."
+          ],
+          "distractors": ["hits", "get", "snoozing"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.make_the_bed_arrange_bedding_after_sleeping.p1",
+          "expression": "make the bed",
+          "sense_key": "arrange_bedding_after_sleeping",
+          "meaning_ru": "заправить постель",
+          "example": "Please make your bed before you leave.",
+          "example_ru": "Пожалуйста, заправь постель перед уходом.",
+          "alternative_examples": [
+            "Before you leave, please make your bed.",
+            "Make your bed before you leave, please."
+          ],
+          "distractors": ["do", "making", "leaves"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.get_dressed_put_on_clothes.p1",
+          "expression": "get dressed",
+          "sense_key": "put_on_clothes",
+          "meaning_ru": "одеться",
+          "example": "She gets dressed before she has breakfast.",
+          "example_ru": "Она одевается перед тем, как позавтракать.",
+          "alternative_examples": ["Before she has breakfast, she gets dressed."],
+          "distractors": ["get", "dressing"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.get_changed_change_into_different_clothes.p1",
+          "expression": "get changed",
+          "sense_key": "change_into_different_clothes",
+          "meaning_ru": "переодеться",
+          "example": "I got changed after my morning run.",
+          "example_ru": "Я переоделся после утренней пробежки.",
+          "alternative_examples": ["After my morning run, I got changed."],
+          "distractors": ["get", "changing", "on"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.morning_evening",
+      "part": 2,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.wake_up_stop_sleeping.p2",
+          "expression": "wake up",
+          "sense_key": "stop_sleeping",
+          "meaning_ru": "проснуться",
+          "example": "She woke up to the sound of heavy rain.",
+          "example_ru": "Она проснулась под шум сильного дождя.",
+          "alternative_examples": ["To the sound of heavy rain, she woke up."],
+          "distractors": ["waking", "off", "sounded"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.get_up_leave_bed_after_sleeping.p2",
+          "expression": "get up",
+          "sense_key": "leave_bed_after_sleeping",
+          "meaning_ru": "встать с постели",
+          "example": "We got up early to catch the first train.",
+          "example_ru": "Мы встали пораньше, чтобы успеть на первый поезд.",
+          "alternative_examples": ["To catch the first train, we got up early."],
+          "distractors": ["get", "getting", "catching"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.sleep_in_sleep_later_than_usual_in_morning.p2",
+          "expression": "sleep in",
+          "sense_key": "sleep_later_than_usual_in_morning",
+          "meaning_ru": "поспать дольше обычного утром",
+          "example": "I slept in because I had no plans that morning.",
+          "example_ru": "Я поспал подольше, потому что на то утро у меня не было планов.",
+          "alternative_examples": [
+            "Because I had no plans that morning, I slept in.",
+            "That morning, I slept in because I had no plans.",
+            "I slept in that morning because I had no plans."
+          ],
+          "distractors": ["sleeping", "has", "planning"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.oversleep_wake_later_than_intended.p2",
+          "expression": "oversleep",
+          "sense_key": "wake_later_than_intended",
+          "meaning_ru": "проспать, проснуться позже, чем нужно",
+          "example": "She nearly overslept because her phone battery had died.",
+          "example_ru": "Она чуть не проспала, потому что у её телефона разрядился аккумулятор.",
+          "alternative_examples": ["Because her phone battery had died, she nearly overslept."],
+          "distractors": ["oversleep", "oversleeping", "have"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.hit_snooze_delay_alarm_using_snooze_function.p2",
+          "expression": "hit snooze",
+          "sense_key": "delay_alarm_using_snooze_function",
+          "meaning_ru": "отложить сигнал будильника",
+          "example": "She keeps hitting snooze instead of getting out of bed.",
+          "example_ru": "Она продолжает откладывать сигнал будильника вместо того, чтобы встать с постели.",
+          "alternative_examples": ["Instead of getting out of bed, she keeps hitting snooze."],
+          "distractors": ["hit", "get", "off"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.make_the_bed_arrange_bedding_after_sleeping.p2",
+          "expression": "make the bed",
+          "sense_key": "arrange_bedding_after_sleeping",
+          "meaning_ru": "заправить постель",
+          "example": "The children made their beds before coming downstairs for breakfast.",
+          "example_ru": "Дети заправили свои постели, прежде чем спуститься к завтраку.",
+          "alternative_examples": [
+            "Before coming downstairs for breakfast, the children made their beds."
+          ],
+          "distractors": ["did", "make", "come"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.get_dressed_put_on_clothes.p2",
+          "expression": "get dressed",
+          "sense_key": "put_on_clothes",
+          "meaning_ru": "одеться",
+          "example": "I was getting dressed when someone knocked on the door.",
+          "example_ru": "Я одевался, когда кто-то постучал в дверь.",
+          "alternative_examples": ["When someone knocked on the door, I was getting dressed."],
+          "distractors": ["dress", "get", "were"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.get_changed_change_into_different_clothes.p2",
+          "expression": "get changed",
+          "sense_key": "change_into_different_clothes",
+          "meaning_ru": "переодеться",
+          "example": "She needs to get changed before we leave for dinner.",
+          "example_ru": "Ей нужно переодеться, прежде чем мы отправимся на ужин.",
+          "alternative_examples": ["Before we leave for dinner, she needs to get changed."],
+          "distractors": ["changes", "changing", "leaves"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.morning_evening",
+      "part": 3,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.wake_up_stop_sleeping.p3",
+          "expression": "wake up",
+          "sense_key": "stop_sleeping",
+          "meaning_ru": "проснуться",
+          "example": "When I woke up, the rest of the house was still asleep.",
+          "example_ru": "Когда я проснулся, все остальные в доме ещё спали.",
+          "alternative_examples": ["The rest of the house was still asleep when I woke up."],
+          "distractors": ["wake", "waking", "being", "sleep"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.get_up_leave_bed_after_sleeping.p3",
+          "expression": "get up",
+          "sense_key": "leave_bed_after_sleeping",
+          "meaning_ru": "встать с постели",
+          "example": "Despite going to bed late, she got up before the children did.",
+          "example_ru": "Несмотря на то, что она поздно легла спать, она встала раньше детей.",
+          "alternative_examples": ["She got up before the children did despite going to bed late."],
+          "distractors": ["gets", "getting", "than", "go"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.sleep_in_sleep_later_than_usual_in_morning.p3",
+          "expression": "sleep in",
+          "sense_key": "sleep_later_than_usual_in_morning",
+          "meaning_ru": "поспать дольше обычного утром",
+          "example": "With no early meetings tomorrow, I can finally sleep in without feeling guilty.",
+          "example_ru": "Завтра нет ранних встреч, так что я наконец могу поспать подольше без чувства вины.",
+          "alternative_examples": [
+            "With no early meetings tomorrow, I finally can sleep in without feeling guilty.",
+            "I can finally sleep in without feeling guilty, with no early meetings tomorrow."
+          ],
+          "distractors": ["sleeping", "feel", "guilt", "sleeps"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.oversleep_wake_later_than_intended.p3",
+          "expression": "oversleep",
+          "sense_key": "wake_later_than_intended",
+          "meaning_ru": "проспать, проснуться позже, чем нужно",
+          "example": "If I had overslept, I would have been late for my first shift.",
+          "example_ru": "Если бы я проспал, я опоздал бы на свою первую смену.",
+          "alternative_examples": ["I would have been late for my first shift if I had overslept."],
+          "distractors": ["oversleep", "has", "be", "lately"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.hit_snooze_delay_alarm_using_snooze_function.p3",
+          "expression": "hit snooze",
+          "sense_key": "delay_alarm_using_snooze_function",
+          "meaning_ru": "отложить сигнал будильника",
+          "example": "After hitting snooze three times, he had only ten minutes to get ready.",
+          "example_ru": "После того как он трижды отложил сигнал будильника, на сборы осталось лишь десять минут.",
+          "alternative_examples": [
+            "He had only ten minutes to get ready after hitting snooze three times.",
+            "After hitting snooze three times, he only had ten minutes to get ready.",
+            "He only had ten minutes to get ready after hitting snooze three times."
+          ],
+          "distractors": ["hits", "snoozing", "getting", "minute"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.make_the_bed_arrange_bedding_after_sleeping.p3",
+          "expression": "make the bed",
+          "sense_key": "arrange_bedding_after_sleeping",
+          "meaning_ru": "заправить постель",
+          "example": "By the time I left for work, I had already made my bed.",
+          "example_ru": "К тому времени, когда я ушёл на работу, я уже заправил постель.",
+          "alternative_examples": [
+            "I had already made my bed by the time I left for work.",
+            "By the time I left for work, I had made my bed already.",
+            "I had made my bed already by the time I left for work."
+          ],
+          "distractors": ["done", "making", "has", "make"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.get_dressed_put_on_clothes.p3",
+          "expression": "get dressed",
+          "sense_key": "put_on_clothes",
+          "meaning_ru": "одеться",
+          "example": "The children had already got dressed by the time I came downstairs.",
+          "example_ru": "К тому времени, когда я спустился, дети уже оделись.",
+          "alternative_examples": [
+            "By the time I came downstairs, the children had already got dressed.",
+            "The children had got dressed already by the time I came downstairs.",
+            "By the time I came downstairs, the children had got dressed already."
+          ],
+          "distractors": ["getting", "dressing", "has", "get"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.morning_evening.get_changed_change_into_different_clothes.p3",
+          "expression": "get changed",
+          "sense_key": "change_into_different_clothes",
+          "meaning_ru": "переодеться",
+          "example": "After getting caught in the rain, we went home to get changed.",
+          "example_ru": "Попав под дождь, мы пошли домой переодеться.",
+          "alternative_examples": ["We went home to get changed after getting caught in the rain."],
+          "distractors": ["changing", "gone", "for"]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Author-generated draft. Independent language audit is pending. Not published. Alternatives are not exhaustive."
+  ],
+  "checkpoint": {
+    "task": "generate_sentence_assembly",
+    "scope": "subtopic",
+    "next_subtopic_id": "daily_life.morning_evening",
+    "remaining_senses_or_subtopics": [
+      "brush your teeth",
+      "wash your face",
+      "take a shower",
+      "lay out your clothes",
+      "wind down",
+      "put your phone away",
+      "set an alarm",
+      "go to bed"
+    ],
+    "stage": "remaining_batch_2"
+  }
+}

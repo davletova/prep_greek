@@ -1,0 +1,100 @@
+{
+  "subtopic_id": "daily_life.time_management",
+  "status": "partial",
+  "inventory_status": "approved",
+  "approval_basis": "explicit_user_approval_of_18_expression_meaning_pairs_in_conversation",
+  "approved_sense_count": 18,
+  "aspects": [
+    {
+      "aspect": "scheduling",
+      "approved_expressions": [
+        "schedule",
+        "reschedule",
+        "time slot",
+        "deadline",
+        "meet a deadline",
+        "leave something until the last minute"
+      ],
+      "note": "Представлены назначение и перенос времени, свободные интервалы, предельный срок, его соблюдение и откладывание дела до последнего момента."
+    },
+    {
+      "aspect": "punctuality",
+      "approved_expressions": [
+        "run late",
+        "on time",
+        "ahead of schedule",
+        "behind schedule",
+        "meet a deadline"
+      ],
+      "note": "Различаются приход в назначенное время, текущее опоздание и опережение или отставание от плана. On time не смешивается с in time: последняя конструкция не предлагается как ошибочный дистрактор."
+    },
+    {
+      "aspect": "time allocation",
+      "approved_expressions": [
+        "make time for",
+        "set aside time",
+        "fit in",
+        "allow time for",
+        "be pressed for time",
+        "run out of time",
+        "lose track of time"
+      ],
+      "note": "Нахождение возможности, специальное резервирование времени, встраивание в плотный график, учёт продолжительности и нехватка времени."
+    },
+    {
+      "aspect": "competing demands",
+      "approved_expressions": ["fit in", "overlap", "reschedule", "make time for"],
+      "existing_reference_expressions": ["juggle"],
+      "note": "Наложение событий, переносы, поиск времени для общения и совмещение обязанностей. Juggle зарегистрировано в routines и не генерируется повторно."
+    }
+  ],
+  "existing_references": [
+    {
+      "expression": "juggle",
+      "sense_key": "manage_several_activities_or_responsibilities",
+      "owning_subtopic_id": "daily_life.routines",
+      "requested_subtopic_id": "daily_life.time_management"
+    }
+  ],
+  "deduplication": {
+    "registry_path": "../../registry.json",
+    "scope": "repository_general_english_registry",
+    "exact_inventory_duplicates": [],
+    "near_duplicate_review": [
+      {
+        "expressions": ["make time for", "set aside time", "allow time for", "fit in"],
+        "decision": "distinct_usage_focus",
+        "note": "Найти возможность, специально зарезервировать время, предусмотреть достаточную продолжительность и встроить дело в плотный график. Близость смыслов требует конкретных контекстов, а не взаимоисключающих переводов синонимов."
+      },
+      {
+        "expressions": ["run late", "behind schedule"],
+        "decision": "distinct_useful_expressions",
+        "note": "Run late описывает опоздание человека или задержку транспорта; behind schedule — отставание работ или доставки от плана. Полезные синонимичные конструкции не сливаются автоматически."
+      },
+      {
+        "expressions": ["deadline", "meet a deadline"],
+        "decision": "distinct_learning_value",
+        "note": "Существительное обозначает предельный срок, сочетание тренирует естественное выражение соблюдения срока; в примерах существительного используются назначение, продление и изменение срока."
+      },
+      {
+        "expressions": ["be pressed for time", "run out of time"],
+        "decision": "distinct_learning_value",
+        "note": "Мало доступного времени и полностью исчерпанное время — разные ситуации."
+      }
+    ]
+  },
+  "selection_decisions": [
+    "Словарь из 18 значений зафиксирован после явного утверждения пользователя; новые значения при генерации не добавлялись.",
+    "Juggle учтено только ссылкой на routines. Из pending-vocabulary.json в эту подтему ничего не переносилось.",
+    "Фокус, отвлечения и эффективность оставлены для daily_life.productivity. Откладывание до последнего момента утверждено здесь как способ обращения со сроками, без нового общего значения procrastination.",
+    "Overlap ограничено временным пересечением событий, не пространственным наложением и не совпадением содержания.",
+    "Schedule и reschedule используются как глаголы, а не как дополнительные словарные значения существительного schedule."
+  ],
+  "gaps_and_limits": [
+    "Рассмотрены все четыре аспекта программы; исчерпывающее покрытие не заявляется.",
+    "18 значений соответствуют мягкому ориентиру 15–30. Набор не дополнялся ради количества.",
+    "Внешние словарные, корпусные и CEFR-подтверждения не предоставлены. Полезность оценена редакторски, не как проверенный частотный рейтинг.",
+    "Дедупликация ограничена реестром этого репозитория; внешние наборы не проверены.",
+    "После разбора редакторских замечаний контент подключён по отдельному запросу пользователя в статусе pilot. Независимый языковой аудит всего набора ещё требуется."
+  ]
+}

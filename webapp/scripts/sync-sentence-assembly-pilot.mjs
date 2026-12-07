@@ -8,6 +8,8 @@ const publicRoot = resolve(root, "public/content/en/practice/sentence_assembly")
 const inventories = new Map([
   ["daily_life.habits", 18],
   ["daily_life.routines", 14],
+  ["daily_life.morning_evening", 16],
+  ["daily_life.time_management", 18],
 ]);
 const catalogPath = resolve(publicRoot, "index.json");
 const catalog = JSON.parse(await readFile(catalogPath, "utf8"));
@@ -19,7 +21,11 @@ async function prepare(entries) {
   for (const entry of entries) {
     if (entry.kind === "subtopic" && inventories.has(entry.id)) {
       const count = inventories.get(entry.id);
-      entry.subtitle = `${count} значений · ${count * 3} задания в трёх частях`;
+      const total = count * 3;
+      const noun = { one: "задание", few: "задания", many: "заданий", other: "задания" }[
+        new Intl.PluralRules("ru").select(total)
+      ];
+      entry.subtitle = `${count} значений · ${total} ${noun} в трёх частях`;
       seenSubtopics.add(entry.id);
     }
     if (entry.kind === "part") {

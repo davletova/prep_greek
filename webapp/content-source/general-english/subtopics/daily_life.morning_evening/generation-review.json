@@ -1,0 +1,75 @@
+{
+  "subtopic_id": "daily_life.morning_evening",
+  "status": "published_pilot_after_editorial_feedback_review",
+  "generated_sense_count": 16,
+  "generated_exercise_count": 48,
+  "parts": [
+    { "part": 1, "exercise_count": 16, "inventory_complete": true },
+    { "part": 2, "exercise_count": 16, "inventory_complete": true },
+    { "part": 3, "exercise_count": 16, "inventory_complete": true }
+  ],
+  "batches": [
+    { "file": "batches/batch-1.json", "sense_count": 8, "exercise_count": 24 },
+    { "file": "batches/batch-2.json", "sense_count": 8, "exercise_count": 24 }
+  ],
+  "mechanical_validation": {
+    "status": "passed",
+    "test_path": "webapp/src/schemas/sentence-assembly-morning-evening-content.test.ts",
+    "checks": [
+      "Точная схема пакетов и упражнений.",
+      "По одному упражнению на каждое из 16 утверждённых значений в каждой части; идентичные expression, sense_key и meaning_ru.",
+      "48 уникальных зарегистрированных ID, без коллизий с 96 существующими упражнениями habits и routines.",
+      "Канонические предложения длиной 6–14 слов по общему токенизатору приложения; без сокращений.",
+      "2–6 различных однословных дистракторов; без сокращений и повторения слов канонического ответа.",
+      "Альтернативы уникальны после нормализации, отличаются от канонического ответа и доступны из мультимножества плиток.",
+      "Все канонические ответы и альтернативы принимаются реальным runtime-проверяющим с ID плиток.",
+      "Нет точных повторов канонических предложений внутри набора и с исходными пакетами habits и routines.",
+      "Две партии в точности составляют три объединённых исходных пакета."
+    ]
+  },
+  "author_language_self_review": {
+    "status": "performed_not_independent",
+    "focus": [
+      "Различены пробуждение и подъём, одевание и переодевание, sleep in и oversleep.",
+      "Проверены формы wake/woke, get/got, lay/laid/lain, wind/wound, make/made и неизменяемые в прошедшем времени hit/put/set.",
+      "В Present Perfect/Past Perfect вспомогательные глаголы не добавлялись как дистракторы там, где они дают равноценную временную перспективу.",
+      "Сохранены альтернативные позиции обстоятельств и частиц lay out и put away, а также отделяемый put on в примере умывания.",
+      "UK got dressed использовано последовательно внутри соответствующего предложения; региональные синонимы и варианты не предлагаются как ошибки.",
+      "Проверено соответствие подготовки ко сну реальному засыпанию: go to bed не переводится как заснуть.",
+      "Русские переводы не уточняют завтрак, ужин или физическую безопасность там, где этого нет в английском."
+    ]
+  },
+  "editorial_feedback_review": {
+    "status": "user_supplied_feedback_applied",
+    "changes": [
+      "set an alarm, p1: установка перед сном вместо неоднозначного every morning; альтернатива пересобрана.",
+      "make the bed, p3: заправленная собственная постель перед уходом на работу вместо подготовки гостевой кровати; сохранены ID и sense_key, альтернативы пересобраны.",
+      "wake up, p2: под шум дождя вместо причинного от шума; p3: were заменено на being во избежание спора о смысловом согласовании.",
+      "oversleep, p3: опоздание на первую смену вместо пропуска целого рабочего дня; обновлены перевод, альтернатива и дистракторы.",
+      "lay out your clothes, p3: мог одеться вместо подтверждённого результата смог одеться.",
+      "set an alarm, p3: естественный русский перевод; удалена альтернатива с неоднозначным присоединением before going to sleep.",
+      "wind down, p3: успокоиться и расслабиться подчёркивает переход к покою после тяжёлой смены.",
+      "Добавлены все предложенные допустимые альтернативы для get up, make the bed, wind down, put your phone away и go to bed в p1, sleep in и lay out your clothes в p2, brush your teeth и go to bed в p3.",
+      "set an alarm, p2: удалён слабый дистрактор on, оставлены два."
+    ],
+    "preserved": [
+      "Британское had already got dressed, We took a shower, the rest of the house и hit snooze.",
+      "Грамматически допустимые маркированные позиции twice, already, only и начальных обстоятельств.",
+      "Отделяемые частицы lay out и put away, а также дистрактор cloth для различения cloth/clothes."
+    ],
+    "ids_preserved": true,
+    "parts_and_batches_synchronized": true,
+    "independent_full_bank_review_complete": false
+  },
+  "publication": {
+    "status": "pilot_published_by_explicit_user_request",
+    "public_files_changed": true,
+    "catalog_changed": true,
+    "exercise_ids_registered": true
+  },
+  "warnings": [
+    "Независимый языковой аудит ещё требуется: естественность английского и русского, точность подсказок, неоднозначности и правдоподобие дистракторов.",
+    "Альтернативы не исчерпывающие; другие корректные сборки нужно рассматривать отдельно.",
+    "Контент подключён по отдельному запросу пользователя после разбора редакторских замечаний. Внутренний статус pilot сохранён; независимая языковая проверка всего набора ещё не завершена."
+  ]
+}

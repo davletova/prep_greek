@@ -1,0 +1,233 @@
+{
+  "packages": [
+    {
+      "subtopic_id": "daily_life.time_management",
+      "part": 1,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.time_management.allow_time_for_plan_enough_time_for_activity_or_event.p1",
+          "expression": "allow time for",
+          "sense_key": "plan_enough_time_for_activity_or_event",
+          "meaning_ru": "предусмотреть достаточно времени для чего-либо",
+          "example": "Please allow extra time for the journey.",
+          "example_ru": "Пожалуйста, предусмотрите дополнительное время на дорогу.",
+          "alternative_examples": ["Allow extra time for the journey, please."],
+          "distractors": ["allowing", "times"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.be_pressed_for_time_have_little_time_available.p1",
+          "expression": "be pressed for time",
+          "sense_key": "have_little_time_available",
+          "meaning_ru": "быть ограниченным во времени",
+          "example": "I am pressed for time this morning.",
+          "example_ru": "Сегодня утром у меня мало времени.",
+          "alternative_examples": ["This morning, I am pressed for time."],
+          "distractors": ["press", "pressing", "of"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.run_out_of_time_have_no_time_left_to_finish_activity.p1",
+          "expression": "run out of time",
+          "sense_key": "have_no_time_left_to_finish_activity",
+          "meaning_ru": "остаться без времени на завершение дела",
+          "example": "I ran out of time during the test.",
+          "example_ru": "На выполнение теста мне не хватило времени.",
+          "alternative_examples": ["During the test, I ran out of time."],
+          "distractors": ["run", "running", "off"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.lose_track_of_time_stop_noticing_passage_of_time.p1",
+          "expression": "lose track of time",
+          "sense_key": "stop_noticing_passage_of_time",
+          "meaning_ru": "потерять счёт времени",
+          "example": "I lost track of time while reading.",
+          "example_ru": "Я потерял счёт времени за чтением.",
+          "alternative_examples": ["While reading, I lost track of time."],
+          "distractors": ["loose", "losing", "off"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.run_late_be_behind_intended_or_scheduled_time.p1",
+          "expression": "run late",
+          "sense_key": "be_behind_intended_or_scheduled_time",
+          "meaning_ru": "отставать от намеченного времени, опаздывать",
+          "example": "I am running late for my appointment.",
+          "example_ru": "Я опаздываю на приём.",
+          "alternative_examples": [],
+          "distractors": ["run", "runs", "at"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.on_time_at_arranged_or_expected_time.p1",
+          "expression": "on time",
+          "sense_key": "at_arranged_or_expected_time",
+          "meaning_ru": "вовремя, в назначенное время",
+          "example": "The train arrived on time this morning.",
+          "example_ru": "Сегодня утром поезд прибыл вовремя, по расписанию.",
+          "alternative_examples": ["This morning, the train arrived on time."],
+          "distractors": ["arrive", "at", "times"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.time_management",
+      "part": 2,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.time_management.allow_time_for_plan_enough_time_for_activity_or_event.p2",
+          "expression": "allow time for",
+          "sense_key": "plan_enough_time_for_activity_or_event",
+          "meaning_ru": "предусмотреть достаточно времени для чего-либо",
+          "example": "We allowed time for lunch between the two appointments.",
+          "example_ru": "Мы предусмотрели время на обед между двумя приёмами.",
+          "alternative_examples": ["Between the two appointments, we allowed time for lunch."],
+          "distractors": ["allowing", "of"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.be_pressed_for_time_have_little_time_available.p2",
+          "expression": "be pressed for time",
+          "sense_key": "have_little_time_available",
+          "meaning_ru": "быть ограниченным во времени",
+          "example": "We were pressed for time and ate at the station.",
+          "example_ru": "У нас было мало времени, и мы поели на вокзале.",
+          "alternative_examples": [],
+          "distractors": ["was", "pressing", "of"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.run_out_of_time_have_no_time_left_to_finish_activity.p2",
+          "expression": "run out of time",
+          "sense_key": "have_no_time_left_to_finish_activity",
+          "meaning_ru": "остаться без времени на завершение дела",
+          "example": "She ran out of time and left two questions unanswered.",
+          "example_ru": "У неё закончилось время, и она оставила два вопроса без ответа.",
+          "alternative_examples": [],
+          "distractors": ["run", "off", "answering"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.lose_track_of_time_stop_noticing_passage_of_time.p2",
+          "expression": "lose track of time",
+          "sense_key": "stop_noticing_passage_of_time",
+          "meaning_ru": "потерять счёт времени",
+          "example": "We were chatting and completely lost track of time.",
+          "example_ru": "Мы болтали и совершенно потеряли счёт времени.",
+          "alternative_examples": ["We were chatting and lost track of time completely."],
+          "distractors": ["lose", "loose", "off"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.run_late_be_behind_intended_or_scheduled_time.p2",
+          "expression": "run late",
+          "sense_key": "be_behind_intended_or_scheduled_time",
+          "meaning_ru": "отставать от намеченного времени, опаздывать",
+          "example": "The bus was running late, so we took a taxi.",
+          "example_ru": "Автобус задерживался, поэтому мы взяли такси.",
+          "alternative_examples": [],
+          "distractors": ["run", "runs", "were"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.on_time_at_arranged_or_expected_time.p2",
+          "expression": "on time",
+          "sense_key": "at_arranged_or_expected_time",
+          "meaning_ru": "вовремя, в назначенное время",
+          "example": "Please be on time for your appointment at ten.",
+          "example_ru": "Пожалуйста, придите вовремя на приём, назначенный на десять.",
+          "alternative_examples": ["Be on time for your appointment at ten, please."],
+          "distractors": ["being", "times"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.time_management",
+      "part": 3,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.time_management.allow_time_for_plan_enough_time_for_activity_or_event.p3",
+          "expression": "allow time for",
+          "sense_key": "plan_enough_time_for_activity_or_event",
+          "meaning_ru": "предусмотреть достаточно времени для чего-либо",
+          "example": "When planning the trip, allow time for delays at the border.",
+          "example_ru": "Планируя поездку, предусмотрите запас времени на задержки на границе.",
+          "alternative_examples": ["Allow time for delays at the border when planning the trip."],
+          "distractors": ["allowing", "times", "of", "plan"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.be_pressed_for_time_have_little_time_available.p3",
+          "expression": "be pressed for time",
+          "sense_key": "have_little_time_available",
+          "meaning_ru": "быть ограниченным во времени",
+          "example": "Knowing that she was pressed for time, I kept my explanation brief.",
+          "example_ru": "Зная, что у неё мало времени, я ограничился кратким объяснением.",
+          "alternative_examples": [
+            "I kept my explanation brief, knowing that she was pressed for time."
+          ],
+          "distractors": ["pressing", "press", "of", "briefly"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.run_out_of_time_have_no_time_left_to_finish_activity.p3",
+          "expression": "run out of time",
+          "sense_key": "have_no_time_left_to_finish_activity",
+          "meaning_ru": "остаться без времени на завершение дела",
+          "example": "If we had not run out of time, we could have visited the museum.",
+          "example_ru": "Если бы у нас не закончилось время, мы могли бы посетить музей.",
+          "alternative_examples": [
+            "We could have visited the museum if we had not run out of time."
+          ],
+          "distractors": ["ran", "off", "visiting", "has"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.lose_track_of_time_stop_noticing_passage_of_time.p3",
+          "expression": "lose track of time",
+          "sense_key": "stop_noticing_passage_of_time",
+          "meaning_ru": "потерять счёт времени",
+          "example": "After losing track of time, she was surprised to see how late it was.",
+          "example_ru": "Потеряв счёт времени, она удивилась, увидев, насколько уже поздно.",
+          "alternative_examples": [
+            "She was surprised to see how late it was after losing track of time."
+          ],
+          "distractors": ["lose", "loose", "off", "surprising"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.run_late_be_behind_intended_or_scheduled_time.p3",
+          "expression": "run late",
+          "sense_key": "be_behind_intended_or_scheduled_time",
+          "meaning_ru": "отставать от намеченного времени, опаздывать",
+          "example": "If we had left earlier, we would not be running late now.",
+          "example_ru": "Если бы мы вышли раньше, мы бы сейчас не опаздывали.",
+          "alternative_examples": [
+            "We would not be running late now if we had left earlier.",
+            "If we had left earlier, we would not now be running late.",
+            "If we had left earlier, we would now not be running late.",
+            "Now, if we had left earlier, we would not be running late.",
+            "We would not now be running late if we had left earlier."
+          ],
+          "distractors": ["run", "runs", "been", "leaving"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.on_time_at_arranged_or_expected_time.p3",
+          "expression": "on time",
+          "sense_key": "at_arranged_or_expected_time",
+          "meaning_ru": "вовремя, в назначенное время",
+          "example": "Despite the heavy traffic, everyone arrived on time for the start of the ceremony.",
+          "example_ru": "Несмотря на сильные пробки, все прибыли вовремя к началу церемонии.",
+          "alternative_examples": [
+            "Everyone arrived on time for the start of the ceremony despite the heavy traffic."
+          ],
+          "distractors": ["arriving", "arrive", "times", "heavily"]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Author-generated draft. Independent language audit is pending. Not published. Alternatives are not exhaustive."
+  ],
+  "checkpoint": {
+    "task": "generate_sentence_assembly",
+    "scope": "subtopic",
+    "next_subtopic_id": "daily_life.time_management",
+    "remaining_senses_or_subtopics": [
+      "ahead of schedule",
+      "behind schedule",
+      "deadline",
+      "meet a deadline",
+      "leave something until the last minute",
+      "overlap"
+    ],
+    "stage": "remaining_batch_3"
+  }
+}

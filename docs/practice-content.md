@@ -52,9 +52,11 @@ IDs/files/part numbers, invalid hierarchy and incomplete parts labelled ready
 are rejected. Catalog and public/source parity checks run in `npm run test`;
 the legacy standalone JSON validator continues to cover the existing modes.
 
-English currently exposes `daily_life.habits` (18 senses, 54 exercises) and
-`daily_life.routines` (14 senses, 42 exercises). Each subtopic has three complete
-parts, for 96 available exercises in total. Both catalog and leaves are
+English currently exposes `daily_life.habits` (18 senses, 54 exercises),
+`daily_life.routines` (14 senses, 42 exercises), `daily_life.morning_evening`
+(16 senses, 48 exercises), and `daily_life.time_management` (18 senses, 54 exercises).
+Each subtopic has three complete parts, for 198
+available exercises in total. Both catalog and leaves are
 marked `pilot` in metadata; this is explicitly requested preview availability,
 not a finished or independently language-reviewed publication. The UI shows
 ordinary descriptions and available exercise counts, without pilot/test badges
@@ -69,8 +71,9 @@ npm run test --prefix webapp
 ```
 
 This synchronization script is deliberately limited to the explicitly connected
-habits and routines inventories (96 exercises) and updates catalog counts together
-with public packages. It validates all six source packages before copying files;
+habits, routines, morning/evening, and time management inventories (198 exercises)
+and updates catalog counts together with public packages. It validates all twelve
+source packages before copying files;
 other subtopics and draft batches are not automatically published. The additional
 39 habits exercises were merged using `node webapp/scripts/merge-habits-drafts.mjs`;
 this command is idempotent and rejects conflicting revisions. Expanding the

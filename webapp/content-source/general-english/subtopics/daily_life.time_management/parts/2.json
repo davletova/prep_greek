@@ -1,0 +1,192 @@
+{
+  "subtopic_id": "daily_life.time_management",
+  "part": 2,
+  "exercises": [
+    {
+      "id": "sentence_assembly.daily_life.time_management.schedule_arrange_activity_for_specific_time.p2",
+      "expression": "schedule",
+      "sense_key": "arrange_activity_for_specific_time",
+      "meaning_ru": "запланировать на определённое время",
+      "example": "The dentist scheduled my next appointment for early June.",
+      "example_ru": "Стоматолог назначил мой следующий приём на начало июня.",
+      "alternative_examples": [],
+      "distractors": ["schedules", "scheduling"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.reschedule_move_planned_activity_to_different_time.p2",
+      "expression": "reschedule",
+      "sense_key": "move_planned_activity_to_different_time",
+      "meaning_ru": "перенести на другое время",
+      "example": "I have another appointment, so could we reschedule the call?",
+      "example_ru": "У меня другая встреча, поэтому не могли бы мы перенести звонок?",
+      "alternative_examples": [],
+      "distractors": ["rescheduled", "rescheduling", "has"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.time_slot_period_allocated_for_activity_or_appointment.p2",
+      "expression": "time slot",
+      "sense_key": "period_allocated_for_activity_or_appointment",
+      "meaning_ru": "временной интервал, выделенный для дела или встречи",
+      "example": "She booked the only time slot that suited us both.",
+      "example_ru": "Она забронировала единственное время для записи, которое подходило нам обоим.",
+      "alternative_examples": [],
+      "distractors": ["slots", "suiting", "book"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.make_time_for_find_opportunity_for_activity_despite_other_demands.p2",
+      "expression": "make time for",
+      "sense_key": "find_opportunity_for_activity_despite_other_demands",
+      "meaning_ru": "найти время для чего-либо",
+      "example": "She made time for her friends despite her busy schedule.",
+      "example_ru": "Несмотря на плотное расписание, она нашла время для друзей.",
+      "alternative_examples": ["Despite her busy schedule, she made time for her friends."],
+      "distractors": ["making", "of", "busily"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.set_aside_time_reserve_time_for_specific_purpose.p2",
+      "expression": "set aside time",
+      "sense_key": "reserve_time_for_specific_purpose",
+      "meaning_ru": "специально выделить время",
+      "example": "I set aside an hour to review my notes.",
+      "example_ru": "Я специально выделил час, чтобы просмотреть свои записи.",
+      "alternative_examples": [
+        "I set an hour aside to review my notes.",
+        "To review my notes, I set aside an hour.",
+        "To review my notes, I set an hour aside."
+      ],
+      "distractors": ["setting", "hours", "reviewing"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.fit_in_find_room_for_activity_in_busy_schedule.p2",
+      "expression": "fit in",
+      "sense_key": "find_room_for_activity_in_busy_schedule",
+      "meaning_ru": "найти место для дела в плотном расписании",
+      "example": "Could you fit me in before your lunch break?",
+      "example_ru": "Могли бы вы найти для меня время до вашего обеденного перерыва?",
+      "alternative_examples": ["Before your lunch break, could you fit me in?"],
+      "distractors": ["fitted", "fitting", "on"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.allow_time_for_plan_enough_time_for_activity_or_event.p2",
+      "expression": "allow time for",
+      "sense_key": "plan_enough_time_for_activity_or_event",
+      "meaning_ru": "предусмотреть достаточно времени для чего-либо",
+      "example": "We allowed time for lunch between the two appointments.",
+      "example_ru": "Мы предусмотрели время на обед между двумя приёмами.",
+      "alternative_examples": ["Between the two appointments, we allowed time for lunch."],
+      "distractors": ["allowing", "of"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.be_pressed_for_time_have_little_time_available.p2",
+      "expression": "be pressed for time",
+      "sense_key": "have_little_time_available",
+      "meaning_ru": "быть ограниченным во времени",
+      "example": "We were pressed for time and ate at the station.",
+      "example_ru": "У нас было мало времени, и мы поели на вокзале.",
+      "alternative_examples": [],
+      "distractors": ["was", "pressing", "of"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.run_out_of_time_have_no_time_left_to_finish_activity.p2",
+      "expression": "run out of time",
+      "sense_key": "have_no_time_left_to_finish_activity",
+      "meaning_ru": "остаться без времени на завершение дела",
+      "example": "She ran out of time and left two questions unanswered.",
+      "example_ru": "У неё закончилось время, и она оставила два вопроса без ответа.",
+      "alternative_examples": [],
+      "distractors": ["run", "off", "answering"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.lose_track_of_time_stop_noticing_passage_of_time.p2",
+      "expression": "lose track of time",
+      "sense_key": "stop_noticing_passage_of_time",
+      "meaning_ru": "потерять счёт времени",
+      "example": "We were chatting and completely lost track of time.",
+      "example_ru": "Мы болтали и совершенно потеряли счёт времени.",
+      "alternative_examples": ["We were chatting and lost track of time completely."],
+      "distractors": ["lose", "loose", "off"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.run_late_be_behind_intended_or_scheduled_time.p2",
+      "expression": "run late",
+      "sense_key": "be_behind_intended_or_scheduled_time",
+      "meaning_ru": "отставать от намеченного времени, опаздывать",
+      "example": "The bus was running late, so we took a taxi.",
+      "example_ru": "Автобус задерживался, поэтому мы взяли такси.",
+      "alternative_examples": [],
+      "distractors": ["run", "runs", "were"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.on_time_at_arranged_or_expected_time.p2",
+      "expression": "on time",
+      "sense_key": "at_arranged_or_expected_time",
+      "meaning_ru": "вовремя, в назначенное время",
+      "example": "Please be on time for your appointment at ten.",
+      "example_ru": "Пожалуйста, придите вовремя на приём, назначенный на десять.",
+      "alternative_examples": ["Be on time for your appointment at ten, please."],
+      "distractors": ["being", "times"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.ahead_of_schedule_earlier_than_planned_progress_or_completion.p2",
+      "expression": "ahead of schedule",
+      "sense_key": "earlier_than_planned_progress_or_completion",
+      "meaning_ru": "с опережением графика",
+      "example": "We are ahead of schedule, so we can take a break.",
+      "example_ru": "Мы идём с опережением графика, так что можем сделать перерыв.",
+      "alternative_examples": [],
+      "distractors": ["off", "schedules", "taking"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.behind_schedule_later_than_planned_progress_or_completion.p2",
+      "expression": "behind schedule",
+      "sense_key": "later_than_planned_progress_or_completion",
+      "meaning_ru": "с отставанием от графика",
+      "example": "We fell behind schedule when two members of staff became ill.",
+      "example_ru": "Мы начали отставать от графика, когда заболели два сотрудника.",
+      "alternative_examples": ["When two members of staff became ill, we fell behind schedule."],
+      "distractors": ["falling", "schedules", "become"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.deadline_latest_time_for_completion_or_submission.p2",
+      "expression": "deadline",
+      "sense_key": "latest_time_for_completion_or_submission",
+      "meaning_ru": "крайний срок",
+      "example": "They extended the deadline because several people needed more time.",
+      "example_ru": "Они перенесли крайний срок на более позднюю дату, потому что нескольким людям требовалось больше времени.",
+      "alternative_examples": [
+        "Because several people needed more time, they extended the deadline."
+      ],
+      "distractors": ["extending", "deadlines", "needing"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.meet_a_deadline_complete_required_work_by_agreed_time.p2",
+      "expression": "meet a deadline",
+      "sense_key": "complete_required_work_by_agreed_time",
+      "meaning_ru": "уложиться в установленный срок",
+      "example": "She met the deadline despite having to rewrite her essay.",
+      "example_ru": "Она уложилась в срок, хотя ей пришлось переписать эссе.",
+      "alternative_examples": ["Despite having to rewrite her essay, she met the deadline."],
+      "distractors": ["meet", "meeting", "rewriting"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.leave_something_until_the_last_minute_delay_task_until_nearly_too_late.p2",
+      "expression": "leave something until the last minute",
+      "sense_key": "delay_task_until_nearly_too_late",
+      "meaning_ru": "откладывать что-либо до последнего момента",
+      "example": "He left buying tickets until the last minute and paid more.",
+      "example_ru": "Он отложил покупку билетов до последнего момента и заплатил больше.",
+      "alternative_examples": [],
+      "distractors": ["leave", "buy", "latest"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.overlap_happen_during_part_of_same_time_period.p2",
+      "expression": "overlap",
+      "sense_key": "happen_during_part_of_same_time_period",
+      "meaning_ru": "совпадать по времени, частично накладываться друг на друга",
+      "example": "The appointments overlapped, so she asked to move one of them.",
+      "example_ru": "Приёмы совпадали по времени, поэтому она попросила перенести один из них.",
+      "alternative_examples": [],
+      "distractors": ["overlap", "overlapping", "moving"]
+    }
+  ]
+}

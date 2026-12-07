@@ -1,0 +1,182 @@
+{
+  "subtopic_id": "daily_life.morning_evening",
+  "part": 2,
+  "exercises": [
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.wake_up_stop_sleeping.p2",
+      "expression": "wake up",
+      "sense_key": "stop_sleeping",
+      "meaning_ru": "проснуться",
+      "example": "She woke up to the sound of heavy rain.",
+      "example_ru": "Она проснулась под шум сильного дождя.",
+      "alternative_examples": ["To the sound of heavy rain, she woke up."],
+      "distractors": ["waking", "off", "sounded"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.get_up_leave_bed_after_sleeping.p2",
+      "expression": "get up",
+      "sense_key": "leave_bed_after_sleeping",
+      "meaning_ru": "встать с постели",
+      "example": "We got up early to catch the first train.",
+      "example_ru": "Мы встали пораньше, чтобы успеть на первый поезд.",
+      "alternative_examples": ["To catch the first train, we got up early."],
+      "distractors": ["get", "getting", "catching"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.sleep_in_sleep_later_than_usual_in_morning.p2",
+      "expression": "sleep in",
+      "sense_key": "sleep_later_than_usual_in_morning",
+      "meaning_ru": "поспать дольше обычного утром",
+      "example": "I slept in because I had no plans that morning.",
+      "example_ru": "Я поспал подольше, потому что на то утро у меня не было планов.",
+      "alternative_examples": [
+        "Because I had no plans that morning, I slept in.",
+        "That morning, I slept in because I had no plans.",
+        "I slept in that morning because I had no plans."
+      ],
+      "distractors": ["sleeping", "has", "planning"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.oversleep_wake_later_than_intended.p2",
+      "expression": "oversleep",
+      "sense_key": "wake_later_than_intended",
+      "meaning_ru": "проспать, проснуться позже, чем нужно",
+      "example": "She nearly overslept because her phone battery had died.",
+      "example_ru": "Она чуть не проспала, потому что у её телефона разрядился аккумулятор.",
+      "alternative_examples": ["Because her phone battery had died, she nearly overslept."],
+      "distractors": ["oversleep", "oversleeping", "have"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.hit_snooze_delay_alarm_using_snooze_function.p2",
+      "expression": "hit snooze",
+      "sense_key": "delay_alarm_using_snooze_function",
+      "meaning_ru": "отложить сигнал будильника",
+      "example": "She keeps hitting snooze instead of getting out of bed.",
+      "example_ru": "Она продолжает откладывать сигнал будильника вместо того, чтобы встать с постели.",
+      "alternative_examples": ["Instead of getting out of bed, she keeps hitting snooze."],
+      "distractors": ["hit", "get", "off"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.make_the_bed_arrange_bedding_after_sleeping.p2",
+      "expression": "make the bed",
+      "sense_key": "arrange_bedding_after_sleeping",
+      "meaning_ru": "заправить постель",
+      "example": "The children made their beds before coming downstairs for breakfast.",
+      "example_ru": "Дети заправили свои постели, прежде чем спуститься к завтраку.",
+      "alternative_examples": [
+        "Before coming downstairs for breakfast, the children made their beds."
+      ],
+      "distractors": ["did", "make", "come"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.get_dressed_put_on_clothes.p2",
+      "expression": "get dressed",
+      "sense_key": "put_on_clothes",
+      "meaning_ru": "одеться",
+      "example": "I was getting dressed when someone knocked on the door.",
+      "example_ru": "Я одевался, когда кто-то постучал в дверь.",
+      "alternative_examples": ["When someone knocked on the door, I was getting dressed."],
+      "distractors": ["dress", "get", "were"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.get_changed_change_into_different_clothes.p2",
+      "expression": "get changed",
+      "sense_key": "change_into_different_clothes",
+      "meaning_ru": "переодеться",
+      "example": "She needs to get changed before we leave for dinner.",
+      "example_ru": "Ей нужно переодеться, прежде чем мы отправимся на ужин.",
+      "alternative_examples": ["Before we leave for dinner, she needs to get changed."],
+      "distractors": ["changes", "changing", "leaves"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.brush_your_teeth_clean_teeth_with_toothbrush.p2",
+      "expression": "brush your teeth",
+      "sense_key": "clean_teeth_with_toothbrush",
+      "meaning_ru": "почистить зубы",
+      "example": "I had just brushed my teeth when the phone rang.",
+      "example_ru": "Я только что почистил зубы, когда зазвонил телефон.",
+      "alternative_examples": ["When the phone rang, I had just brushed my teeth."],
+      "distractors": ["brush", "brushing", "has"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.wash_your_face_clean_face_with_water.p2",
+      "expression": "wash your face",
+      "sense_key": "clean_face_with_water",
+      "meaning_ru": "умыться",
+      "example": "She washed her face before putting on her makeup.",
+      "example_ru": "Она умылась перед тем, как нанести макияж.",
+      "alternative_examples": [
+        "Before putting on her makeup, she washed her face.",
+        "She washed her face before putting her makeup on.",
+        "Before putting her makeup on, she washed her face."
+      ],
+      "distractors": ["wash", "washing", "put"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.take_a_shower_wash_body_under_shower.p2",
+      "expression": "take a shower",
+      "sense_key": "wash_body_under_shower",
+      "meaning_ru": "принять душ",
+      "example": "We took a shower after swimming in the sea.",
+      "example_ru": "Мы приняли душ после купания в море.",
+      "alternative_examples": ["After swimming in the sea, we took a shower."],
+      "distractors": ["taking", "take", "an"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.lay_out_your_clothes_arrange_clothes_ready_to_put_on.p2",
+      "expression": "lay out your clothes",
+      "sense_key": "arrange_clothes_ready_to_put_on",
+      "meaning_ru": "заранее разложить одежду, приготовив её для надевания",
+      "example": "She lays out her clothes for work the night before.",
+      "example_ru": "Она с вечера раскладывает одежду, которую наденет на работу.",
+      "alternative_examples": [
+        "She lays her clothes out for work the night before.",
+        "The night before, she lays out her clothes for work.",
+        "The night before, she lays her clothes out for work.",
+        "She lays out her clothes the night before for work.",
+        "She lays her clothes out the night before for work."
+      ],
+      "distractors": ["lies", "laying", "cloth"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.wind_down_gradually_relax_after_activity.p2",
+      "expression": "wind down",
+      "sense_key": "gradually_relax_after_activity",
+      "meaning_ru": "постепенно расслабиться после активности",
+      "example": "Reading helps her wind down before she goes to bed.",
+      "example_ru": "Чтение помогает ей расслабиться перед тем, как лечь спать.",
+      "alternative_examples": ["Before she goes to bed, reading helps her wind down."],
+      "distractors": ["winds", "winding", "go"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.put_your_phone_away_set_phone_aside_and_stop_using_it.p2",
+      "expression": "put your phone away",
+      "sense_key": "set_phone_aside_and_stop_using_it",
+      "meaning_ru": "убрать телефон, перестав им пользоваться",
+      "example": "She put her phone away so she could concentrate on reading.",
+      "example_ru": "Она убрала телефон, чтобы сосредоточиться на чтении.",
+      "alternative_examples": ["She put away her phone so she could concentrate on reading."],
+      "distractors": ["putting", "puts", "in"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.set_an_alarm_program_alarm_to_ring_at_chosen_time.p2",
+      "expression": "set an alarm",
+      "sense_key": "program_alarm_to_ring_at_chosen_time",
+      "meaning_ru": "поставить будильник",
+      "example": "She set an alarm because she had an early flight.",
+      "example_ru": "Она поставила будильник, потому что у неё был ранний рейс.",
+      "alternative_examples": ["Because she had an early flight, she set an alarm."],
+      "distractors": ["setting", "a"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.morning_evening.go_to_bed_get_into_bed_intending_to_sleep.p2",
+      "expression": "go to bed",
+      "sense_key": "get_into_bed_intending_to_sleep",
+      "meaning_ru": "лечь спать",
+      "example": "He went to bed early because he felt unwell.",
+      "example_ru": "Он рано лёг спать, потому что плохо себя чувствовал.",
+      "alternative_examples": ["Because he felt unwell, he went to bed early."],
+      "distractors": ["go", "going", "feeling"]
+    }
+  ]
+}

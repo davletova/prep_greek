@@ -1,0 +1,225 @@
+{
+  "packages": [
+    {
+      "subtopic_id": "daily_life.time_management",
+      "part": 1,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.time_management.ahead_of_schedule_earlier_than_planned_progress_or_completion.p1",
+          "expression": "ahead of schedule",
+          "sense_key": "earlier_than_planned_progress_or_completion",
+          "meaning_ru": "с опережением графика",
+          "example": "The builders finished two days ahead of schedule.",
+          "example_ru": "Строители закончили на два дня раньше срока.",
+          "alternative_examples": [],
+          "distractors": ["off", "schedules", "finishing"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.behind_schedule_later_than_planned_progress_or_completion.p1",
+          "expression": "behind schedule",
+          "sense_key": "later_than_planned_progress_or_completion",
+          "meaning_ru": "с отставанием от графика",
+          "example": "The repairs are already three days behind schedule.",
+          "example_ru": "Ремонт уже на три дня отстаёт от графика.",
+          "alternative_examples": [
+            "The repairs are three days behind schedule already.",
+            "The repairs already are three days behind schedule."
+          ],
+          "distractors": ["is", "schedules", "after"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.deadline_latest_time_for_completion_or_submission.p1",
+          "expression": "deadline",
+          "sense_key": "latest_time_for_completion_or_submission",
+          "meaning_ru": "крайний срок",
+          "example": "The deadline for applications is next Friday.",
+          "example_ru": "Крайний срок подачи заявок — следующая пятница.",
+          "alternative_examples": ["Next Friday is the deadline for applications."],
+          "distractors": ["of", "are", "deadlines"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.meet_a_deadline_complete_required_work_by_agreed_time.p1",
+          "expression": "meet a deadline",
+          "sense_key": "complete_required_work_by_agreed_time",
+          "meaning_ru": "уложиться в установленный срок",
+          "example": "We must meet the deadline for applications.",
+          "example_ru": "Мы должны уложиться в срок подачи заявок.",
+          "alternative_examples": [],
+          "distractors": ["met", "meeting", "of"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.leave_something_until_the_last_minute_delay_task_until_nearly_too_late.p1",
+          "expression": "leave something until the last minute",
+          "sense_key": "delay_task_until_nearly_too_late",
+          "meaning_ru": "откладывать что-либо до последнего момента",
+          "example": "Do not leave packing until the last minute.",
+          "example_ru": "Не откладывай сборы до последнего момента.",
+          "alternative_examples": [],
+          "distractors": ["leaving", "pack"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.overlap_happen_during_part_of_same_time_period.p1",
+          "expression": "overlap",
+          "sense_key": "happen_during_part_of_same_time_period",
+          "meaning_ru": "совпадать по времени, частично накладываться друг на друга",
+          "example": "My two evening classes overlap by twenty minutes.",
+          "example_ru": "Два моих вечерних занятия на двадцать минут накладываются друг на друга.",
+          "alternative_examples": [],
+          "distractors": ["overlaps", "overlapping", "minute"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.time_management",
+      "part": 2,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.time_management.ahead_of_schedule_earlier_than_planned_progress_or_completion.p2",
+          "expression": "ahead of schedule",
+          "sense_key": "earlier_than_planned_progress_or_completion",
+          "meaning_ru": "с опережением графика",
+          "example": "We are ahead of schedule, so we can take a break.",
+          "example_ru": "Мы идём с опережением графика, так что можем сделать перерыв.",
+          "alternative_examples": [],
+          "distractors": ["off", "schedules", "taking"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.behind_schedule_later_than_planned_progress_or_completion.p2",
+          "expression": "behind schedule",
+          "sense_key": "later_than_planned_progress_or_completion",
+          "meaning_ru": "с отставанием от графика",
+          "example": "We fell behind schedule when two members of staff became ill.",
+          "example_ru": "Мы начали отставать от графика, когда заболели два сотрудника.",
+          "alternative_examples": [
+            "When two members of staff became ill, we fell behind schedule."
+          ],
+          "distractors": ["falling", "schedules", "become"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.deadline_latest_time_for_completion_or_submission.p2",
+          "expression": "deadline",
+          "sense_key": "latest_time_for_completion_or_submission",
+          "meaning_ru": "крайний срок",
+          "example": "They extended the deadline because several people needed more time.",
+          "example_ru": "Они перенесли крайний срок на более позднюю дату, потому что нескольким людям требовалось больше времени.",
+          "alternative_examples": [
+            "Because several people needed more time, they extended the deadline."
+          ],
+          "distractors": ["extending", "deadlines", "needing"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.meet_a_deadline_complete_required_work_by_agreed_time.p2",
+          "expression": "meet a deadline",
+          "sense_key": "complete_required_work_by_agreed_time",
+          "meaning_ru": "уложиться в установленный срок",
+          "example": "She met the deadline despite having to rewrite her essay.",
+          "example_ru": "Она уложилась в срок, хотя ей пришлось переписать эссе.",
+          "alternative_examples": ["Despite having to rewrite her essay, she met the deadline."],
+          "distractors": ["meet", "meeting", "rewriting"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.leave_something_until_the_last_minute_delay_task_until_nearly_too_late.p2",
+          "expression": "leave something until the last minute",
+          "sense_key": "delay_task_until_nearly_too_late",
+          "meaning_ru": "откладывать что-либо до последнего момента",
+          "example": "He left buying tickets until the last minute and paid more.",
+          "example_ru": "Он отложил покупку билетов до последнего момента и заплатил больше.",
+          "alternative_examples": [],
+          "distractors": ["leave", "buy", "latest"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.overlap_happen_during_part_of_same_time_period.p2",
+          "expression": "overlap",
+          "sense_key": "happen_during_part_of_same_time_period",
+          "meaning_ru": "совпадать по времени, частично накладываться друг на друга",
+          "example": "The appointments overlapped, so she asked to move one of them.",
+          "example_ru": "Приёмы совпадали по времени, поэтому она попросила перенести один из них.",
+          "alternative_examples": [],
+          "distractors": ["overlap", "overlapping", "moving"]
+        }
+      ]
+    },
+    {
+      "subtopic_id": "daily_life.time_management",
+      "part": 3,
+      "exercises": [
+        {
+          "id": "sentence_assembly.daily_life.time_management.ahead_of_schedule_earlier_than_planned_progress_or_completion.p3",
+          "expression": "ahead of schedule",
+          "sense_key": "earlier_than_planned_progress_or_completion",
+          "meaning_ru": "с опережением графика",
+          "example": "By sharing the work fairly, we managed to finish the preparations ahead of schedule.",
+          "example_ru": "Справедливо распределив работу, мы сумели завершить приготовления с опережением графика.",
+          "alternative_examples": [
+            "We managed to finish the preparations ahead of schedule by sharing the work fairly.",
+            "By fairly sharing the work, we managed to finish the preparations ahead of schedule.",
+            "We managed to finish the preparations ahead of schedule by fairly sharing the work."
+          ],
+          "distractors": ["off", "finishing", "manage", "fair"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.behind_schedule_later_than_planned_progress_or_completion.p3",
+          "expression": "behind schedule",
+          "sense_key": "later_than_planned_progress_or_completion",
+          "meaning_ru": "с отставанием от графика",
+          "example": "Although the delivery was behind schedule, everything was ready before the guests arrived.",
+          "example_ru": "Хотя доставка задерживалась, ещё до приезда гостей всё было готово.",
+          "alternative_examples": [
+            "Everything was ready before the guests arrived although the delivery was behind schedule."
+          ],
+          "distractors": ["schedules", "were", "readily", "arrive"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.deadline_latest_time_for_completion_or_submission.p3",
+          "expression": "deadline",
+          "sense_key": "latest_time_for_completion_or_submission",
+          "meaning_ru": "крайний срок",
+          "example": "Unless the deadline changes, we will need to send the documents by Thursday.",
+          "example_ru": "Если крайний срок не изменится, нам нужно будет отправить документы не позднее четверга.",
+          "alternative_examples": [
+            "We will need to send the documents by Thursday unless the deadline changes."
+          ],
+          "distractors": ["change", "deadlines", "sending", "until"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.meet_a_deadline_complete_required_work_by_agreed_time.p3",
+          "expression": "meet a deadline",
+          "sense_key": "complete_required_work_by_agreed_time",
+          "meaning_ru": "уложиться в установленный срок",
+          "example": "We would have met the deadline if the printer had not broken down.",
+          "example_ru": "Мы бы уложились в срок, если бы принтер не сломался.",
+          "alternative_examples": [
+            "If the printer had not broken down, we would have met the deadline."
+          ],
+          "distractors": ["meet", "meeting", "has", "breaking"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.leave_something_until_the_last_minute_delay_task_until_nearly_too_late.p3",
+          "expression": "leave something until the last minute",
+          "sense_key": "delay_task_until_nearly_too_late",
+          "meaning_ru": "откладывать что-либо до последнего момента",
+          "example": "Leaving the paperwork until the last minute made our move much more stressful.",
+          "example_ru": "Мы отложили оформление документов до последнего момента, из-за чего переезд стал гораздо более напряжённым.",
+          "alternative_examples": [],
+          "distractors": ["leave", "latest", "stress", "making"]
+        },
+        {
+          "id": "sentence_assembly.daily_life.time_management.overlap_happen_during_part_of_same_time_period.p3",
+          "expression": "overlap",
+          "sense_key": "happen_during_part_of_same_time_period",
+          "meaning_ru": "совпадать по времени, частично накладываться друг на друга",
+          "example": "Before booking the course, check whether the lessons overlap with your working hours.",
+          "example_ru": "Прежде чем записываться на курс, проверь, не совпадают ли занятия по времени с твоим рабочим графиком.",
+          "alternative_examples": [
+            "Check whether the lessons overlap with your working hours before booking the course."
+          ],
+          "distractors": ["overlaps", "overlapping", "book", "of"]
+        }
+      ]
+    }
+  ],
+  "warnings": [
+    "Author-generated draft. Independent language audit is pending. Not published. Alternatives are not exhaustive."
+  ],
+  "checkpoint": null
+}

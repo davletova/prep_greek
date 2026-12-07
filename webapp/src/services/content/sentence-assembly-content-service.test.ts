@@ -39,7 +39,7 @@ describe("Sentence Assembly content loading", () => {
     const config = englishLanguagePack.practice.sentenceAssembly;
     const catalog = await loadSentenceAssemblyCatalog(config);
     const parts = allParts(catalog.entries);
-    expect(parts).toHaveLength(6);
+    expect(parts).toHaveLength(12);
     const assertPopulated = (entries: SentenceAssemblyCatalogEntry[]) => {
       for (const entry of entries) {
         if (entry.kind === "part") expect(entry.exercise_count).toBeGreaterThan(0);
@@ -59,6 +59,8 @@ describe("Sentence Assembly content loading", () => {
     for (const [subtopic, count] of [
       ["daily_life.habits", 18],
       ["daily_life.routines", 14],
+      ["daily_life.morning_evening", 16],
+      ["daily_life.time_management", 18],
     ] as const) {
       const matching = parts.filter((part) => part.subtopic_id === subtopic);
       expect(matching.map((part) => part.part)).toEqual([1, 2, 3]);

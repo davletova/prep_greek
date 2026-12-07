@@ -82,6 +82,40 @@ describe("Sentence Assembly catalog screens", () => {
     expect(parts).toContain("14 заданий");
   });
 
+  it("shows morning and evening activities and its three 16-exercise parts", () => {
+    mocks.path = subtopicPath.slice(0, -1);
+    mocks.loadable
+      .mockReturnValueOnce(mockState(catalog))
+      .mockReturnValueOnce(mockState(null, "idle"));
+    expect(render()).toContain("Утренние и вечерние занятия");
+    mocks.path = [...subtopicPath.slice(0, -1), "daily_life.morning_evening"];
+    mocks.loadable
+      .mockReturnValueOnce(mockState(catalog))
+      .mockReturnValueOnce(mockState(null, "idle"));
+    const parts = render();
+    expect(parts).toContain("Часть 1 · Знакомство");
+    expect(parts).toContain("Часть 2 · Закрепление");
+    expect(parts).toContain("Часть 3 · Применение");
+    expect(parts).toContain("16 заданий");
+  });
+
+  it("shows time management and its three 18-exercise parts", () => {
+    mocks.path = subtopicPath.slice(0, -1);
+    mocks.loadable
+      .mockReturnValueOnce(mockState(catalog))
+      .mockReturnValueOnce(mockState(null, "idle"));
+    expect(render()).toContain("Управление временем");
+    mocks.path = [...subtopicPath.slice(0, -1), "daily_life.time_management"];
+    mocks.loadable
+      .mockReturnValueOnce(mockState(catalog))
+      .mockReturnValueOnce(mockState(null, "idle"));
+    const parts = render();
+    expect(parts).toContain("Часть 1 · Знакомство");
+    expect(parts).toContain("Часть 2 · Закрепление");
+    expect(parts).toContain("Часть 3 · Применение");
+    expect(parts).toContain("18 заданий");
+  });
+
   it("shows a placeholder for an unfilled functional group", () => {
     mocks.path = ["general_english", "functional_core", "thinking_communication"];
     mocks.loadable

@@ -1,0 +1,77 @@
+{
+  "subtopic_id": "daily_life.morning_evening",
+  "vocabulary": [
+    { "expression": "wake up", "sense_key": "stop_sleeping", "meaning_ru": "проснуться" },
+    {
+      "expression": "get up",
+      "sense_key": "leave_bed_after_sleeping",
+      "meaning_ru": "встать с постели"
+    },
+    {
+      "expression": "sleep in",
+      "sense_key": "sleep_later_than_usual_in_morning",
+      "meaning_ru": "поспать дольше обычного утром"
+    },
+    {
+      "expression": "oversleep",
+      "sense_key": "wake_later_than_intended",
+      "meaning_ru": "проспать, проснуться позже, чем нужно"
+    },
+    {
+      "expression": "hit snooze",
+      "sense_key": "delay_alarm_using_snooze_function",
+      "meaning_ru": "отложить сигнал будильника"
+    },
+    {
+      "expression": "make the bed",
+      "sense_key": "arrange_bedding_after_sleeping",
+      "meaning_ru": "заправить постель"
+    },
+    { "expression": "get dressed", "sense_key": "put_on_clothes", "meaning_ru": "одеться" },
+    {
+      "expression": "get changed",
+      "sense_key": "change_into_different_clothes",
+      "meaning_ru": "переодеться"
+    },
+    {
+      "expression": "brush your teeth",
+      "sense_key": "clean_teeth_with_toothbrush",
+      "meaning_ru": "почистить зубы"
+    },
+    {
+      "expression": "wash your face",
+      "sense_key": "clean_face_with_water",
+      "meaning_ru": "умыться"
+    },
+    {
+      "expression": "take a shower",
+      "sense_key": "wash_body_under_shower",
+      "meaning_ru": "принять душ"
+    },
+    {
+      "expression": "lay out your clothes",
+      "sense_key": "arrange_clothes_ready_to_put_on",
+      "meaning_ru": "заранее разложить одежду, приготовив её для надевания"
+    },
+    {
+      "expression": "wind down",
+      "sense_key": "gradually_relax_after_activity",
+      "meaning_ru": "постепенно расслабиться после активности"
+    },
+    {
+      "expression": "put your phone away",
+      "sense_key": "set_phone_aside_and_stop_using_it",
+      "meaning_ru": "убрать телефон, перестав им пользоваться"
+    },
+    {
+      "expression": "set an alarm",
+      "sense_key": "program_alarm_to_ring_at_chosen_time",
+      "meaning_ru": "поставить будильник"
+    },
+    {
+      "expression": "go to bed",
+      "sense_key": "get_into_bed_intending_to_sleep",
+      "meaning_ru": "лечь спать"
+    }
+  ]
+}

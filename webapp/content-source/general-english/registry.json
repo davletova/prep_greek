@@ -2,6 +2,210 @@
   "curriculum_id": "general_english",
   "approved_senses": [
     {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "schedule",
+      "sense_key": "arrange_activity_for_specific_time",
+      "meaning_ru": "запланировать на определённое время"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "reschedule",
+      "sense_key": "move_planned_activity_to_different_time",
+      "meaning_ru": "перенести на другое время"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "time slot",
+      "sense_key": "period_allocated_for_activity_or_appointment",
+      "meaning_ru": "временной интервал, выделенный для дела или встречи"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "make time for",
+      "sense_key": "find_opportunity_for_activity_despite_other_demands",
+      "meaning_ru": "найти время для чего-либо"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "set aside time",
+      "sense_key": "reserve_time_for_specific_purpose",
+      "meaning_ru": "специально выделить время"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "fit in",
+      "sense_key": "find_room_for_activity_in_busy_schedule",
+      "meaning_ru": "найти место для дела в плотном расписании"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "allow time for",
+      "sense_key": "plan_enough_time_for_activity_or_event",
+      "meaning_ru": "предусмотреть достаточно времени для чего-либо"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "be pressed for time",
+      "sense_key": "have_little_time_available",
+      "meaning_ru": "быть ограниченным во времени"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "run out of time",
+      "sense_key": "have_no_time_left_to_finish_activity",
+      "meaning_ru": "остаться без времени на завершение дела"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "lose track of time",
+      "sense_key": "stop_noticing_passage_of_time",
+      "meaning_ru": "потерять счёт времени"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "run late",
+      "sense_key": "be_behind_intended_or_scheduled_time",
+      "meaning_ru": "отставать от намеченного времени, опаздывать"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "on time",
+      "sense_key": "at_arranged_or_expected_time",
+      "meaning_ru": "вовремя, в назначенное время"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "ahead of schedule",
+      "sense_key": "earlier_than_planned_progress_or_completion",
+      "meaning_ru": "с опережением графика"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "behind schedule",
+      "sense_key": "later_than_planned_progress_or_completion",
+      "meaning_ru": "с отставанием от графика"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "deadline",
+      "sense_key": "latest_time_for_completion_or_submission",
+      "meaning_ru": "крайний срок"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "meet a deadline",
+      "sense_key": "complete_required_work_by_agreed_time",
+      "meaning_ru": "уложиться в установленный срок"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "leave something until the last minute",
+      "sense_key": "delay_task_until_nearly_too_late",
+      "meaning_ru": "откладывать что-либо до последнего момента"
+    },
+    {
+      "owning_subtopic_id": "daily_life.time_management",
+      "expression": "overlap",
+      "sense_key": "happen_during_part_of_same_time_period",
+      "meaning_ru": "совпадать по времени, частично накладываться друг на друга"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "wake up",
+      "sense_key": "stop_sleeping",
+      "meaning_ru": "проснуться"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "get up",
+      "sense_key": "leave_bed_after_sleeping",
+      "meaning_ru": "встать с постели"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "sleep in",
+      "sense_key": "sleep_later_than_usual_in_morning",
+      "meaning_ru": "поспать дольше обычного утром"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "oversleep",
+      "sense_key": "wake_later_than_intended",
+      "meaning_ru": "проспать, проснуться позже, чем нужно"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "hit snooze",
+      "sense_key": "delay_alarm_using_snooze_function",
+      "meaning_ru": "отложить сигнал будильника"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "make the bed",
+      "sense_key": "arrange_bedding_after_sleeping",
+      "meaning_ru": "заправить постель"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "get dressed",
+      "sense_key": "put_on_clothes",
+      "meaning_ru": "одеться"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "get changed",
+      "sense_key": "change_into_different_clothes",
+      "meaning_ru": "переодеться"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "brush your teeth",
+      "sense_key": "clean_teeth_with_toothbrush",
+      "meaning_ru": "почистить зубы"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "wash your face",
+      "sense_key": "clean_face_with_water",
+      "meaning_ru": "умыться"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "take a shower",
+      "sense_key": "wash_body_under_shower",
+      "meaning_ru": "принять душ"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "lay out your clothes",
+      "sense_key": "arrange_clothes_ready_to_put_on",
+      "meaning_ru": "заранее разложить одежду, приготовив её для надевания"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "wind down",
+      "sense_key": "gradually_relax_after_activity",
+      "meaning_ru": "постепенно расслабиться после активности"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "put your phone away",
+      "sense_key": "set_phone_aside_and_stop_using_it",
+      "meaning_ru": "убрать телефон, перестав им пользоваться"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "set an alarm",
+      "sense_key": "program_alarm_to_ring_at_chosen_time",
+      "meaning_ru": "поставить будильник"
+    },
+    {
+      "owning_subtopic_id": "daily_life.morning_evening",
+      "expression": "go to bed",
+      "sense_key": "get_into_bed_intending_to_sleep",
+      "meaning_ru": "лечь спать"
+    },
+    {
       "owning_subtopic_id": "daily_life.routines",
       "expression": "routine",
       "sense_key": "usual_sequence_of_activities",
@@ -195,6 +399,108 @@
     }
   ],
   "exercise_ids": [
+    "sentence_assembly.daily_life.time_management.schedule_arrange_activity_for_specific_time.p1",
+    "sentence_assembly.daily_life.time_management.reschedule_move_planned_activity_to_different_time.p1",
+    "sentence_assembly.daily_life.time_management.time_slot_period_allocated_for_activity_or_appointment.p1",
+    "sentence_assembly.daily_life.time_management.make_time_for_find_opportunity_for_activity_despite_other_demands.p1",
+    "sentence_assembly.daily_life.time_management.set_aside_time_reserve_time_for_specific_purpose.p1",
+    "sentence_assembly.daily_life.time_management.fit_in_find_room_for_activity_in_busy_schedule.p1",
+    "sentence_assembly.daily_life.time_management.allow_time_for_plan_enough_time_for_activity_or_event.p1",
+    "sentence_assembly.daily_life.time_management.be_pressed_for_time_have_little_time_available.p1",
+    "sentence_assembly.daily_life.time_management.run_out_of_time_have_no_time_left_to_finish_activity.p1",
+    "sentence_assembly.daily_life.time_management.lose_track_of_time_stop_noticing_passage_of_time.p1",
+    "sentence_assembly.daily_life.time_management.run_late_be_behind_intended_or_scheduled_time.p1",
+    "sentence_assembly.daily_life.time_management.on_time_at_arranged_or_expected_time.p1",
+    "sentence_assembly.daily_life.time_management.ahead_of_schedule_earlier_than_planned_progress_or_completion.p1",
+    "sentence_assembly.daily_life.time_management.behind_schedule_later_than_planned_progress_or_completion.p1",
+    "sentence_assembly.daily_life.time_management.deadline_latest_time_for_completion_or_submission.p1",
+    "sentence_assembly.daily_life.time_management.meet_a_deadline_complete_required_work_by_agreed_time.p1",
+    "sentence_assembly.daily_life.time_management.leave_something_until_the_last_minute_delay_task_until_nearly_too_late.p1",
+    "sentence_assembly.daily_life.time_management.overlap_happen_during_part_of_same_time_period.p1",
+    "sentence_assembly.daily_life.time_management.schedule_arrange_activity_for_specific_time.p2",
+    "sentence_assembly.daily_life.time_management.reschedule_move_planned_activity_to_different_time.p2",
+    "sentence_assembly.daily_life.time_management.time_slot_period_allocated_for_activity_or_appointment.p2",
+    "sentence_assembly.daily_life.time_management.make_time_for_find_opportunity_for_activity_despite_other_demands.p2",
+    "sentence_assembly.daily_life.time_management.set_aside_time_reserve_time_for_specific_purpose.p2",
+    "sentence_assembly.daily_life.time_management.fit_in_find_room_for_activity_in_busy_schedule.p2",
+    "sentence_assembly.daily_life.time_management.allow_time_for_plan_enough_time_for_activity_or_event.p2",
+    "sentence_assembly.daily_life.time_management.be_pressed_for_time_have_little_time_available.p2",
+    "sentence_assembly.daily_life.time_management.run_out_of_time_have_no_time_left_to_finish_activity.p2",
+    "sentence_assembly.daily_life.time_management.lose_track_of_time_stop_noticing_passage_of_time.p2",
+    "sentence_assembly.daily_life.time_management.run_late_be_behind_intended_or_scheduled_time.p2",
+    "sentence_assembly.daily_life.time_management.on_time_at_arranged_or_expected_time.p2",
+    "sentence_assembly.daily_life.time_management.ahead_of_schedule_earlier_than_planned_progress_or_completion.p2",
+    "sentence_assembly.daily_life.time_management.behind_schedule_later_than_planned_progress_or_completion.p2",
+    "sentence_assembly.daily_life.time_management.deadline_latest_time_for_completion_or_submission.p2",
+    "sentence_assembly.daily_life.time_management.meet_a_deadline_complete_required_work_by_agreed_time.p2",
+    "sentence_assembly.daily_life.time_management.leave_something_until_the_last_minute_delay_task_until_nearly_too_late.p2",
+    "sentence_assembly.daily_life.time_management.overlap_happen_during_part_of_same_time_period.p2",
+    "sentence_assembly.daily_life.time_management.schedule_arrange_activity_for_specific_time.p3",
+    "sentence_assembly.daily_life.time_management.reschedule_move_planned_activity_to_different_time.p3",
+    "sentence_assembly.daily_life.time_management.time_slot_period_allocated_for_activity_or_appointment.p3",
+    "sentence_assembly.daily_life.time_management.make_time_for_find_opportunity_for_activity_despite_other_demands.p3",
+    "sentence_assembly.daily_life.time_management.set_aside_time_reserve_time_for_specific_purpose.p3",
+    "sentence_assembly.daily_life.time_management.fit_in_find_room_for_activity_in_busy_schedule.p3",
+    "sentence_assembly.daily_life.time_management.allow_time_for_plan_enough_time_for_activity_or_event.p3",
+    "sentence_assembly.daily_life.time_management.be_pressed_for_time_have_little_time_available.p3",
+    "sentence_assembly.daily_life.time_management.run_out_of_time_have_no_time_left_to_finish_activity.p3",
+    "sentence_assembly.daily_life.time_management.lose_track_of_time_stop_noticing_passage_of_time.p3",
+    "sentence_assembly.daily_life.time_management.run_late_be_behind_intended_or_scheduled_time.p3",
+    "sentence_assembly.daily_life.time_management.on_time_at_arranged_or_expected_time.p3",
+    "sentence_assembly.daily_life.time_management.ahead_of_schedule_earlier_than_planned_progress_or_completion.p3",
+    "sentence_assembly.daily_life.time_management.behind_schedule_later_than_planned_progress_or_completion.p3",
+    "sentence_assembly.daily_life.time_management.deadline_latest_time_for_completion_or_submission.p3",
+    "sentence_assembly.daily_life.time_management.meet_a_deadline_complete_required_work_by_agreed_time.p3",
+    "sentence_assembly.daily_life.time_management.leave_something_until_the_last_minute_delay_task_until_nearly_too_late.p3",
+    "sentence_assembly.daily_life.time_management.overlap_happen_during_part_of_same_time_period.p3",
+    "sentence_assembly.daily_life.morning_evening.wake_up_stop_sleeping.p1",
+    "sentence_assembly.daily_life.morning_evening.get_up_leave_bed_after_sleeping.p1",
+    "sentence_assembly.daily_life.morning_evening.sleep_in_sleep_later_than_usual_in_morning.p1",
+    "sentence_assembly.daily_life.morning_evening.oversleep_wake_later_than_intended.p1",
+    "sentence_assembly.daily_life.morning_evening.hit_snooze_delay_alarm_using_snooze_function.p1",
+    "sentence_assembly.daily_life.morning_evening.make_the_bed_arrange_bedding_after_sleeping.p1",
+    "sentence_assembly.daily_life.morning_evening.get_dressed_put_on_clothes.p1",
+    "sentence_assembly.daily_life.morning_evening.get_changed_change_into_different_clothes.p1",
+    "sentence_assembly.daily_life.morning_evening.brush_your_teeth_clean_teeth_with_toothbrush.p1",
+    "sentence_assembly.daily_life.morning_evening.wash_your_face_clean_face_with_water.p1",
+    "sentence_assembly.daily_life.morning_evening.take_a_shower_wash_body_under_shower.p1",
+    "sentence_assembly.daily_life.morning_evening.lay_out_your_clothes_arrange_clothes_ready_to_put_on.p1",
+    "sentence_assembly.daily_life.morning_evening.wind_down_gradually_relax_after_activity.p1",
+    "sentence_assembly.daily_life.morning_evening.put_your_phone_away_set_phone_aside_and_stop_using_it.p1",
+    "sentence_assembly.daily_life.morning_evening.set_an_alarm_program_alarm_to_ring_at_chosen_time.p1",
+    "sentence_assembly.daily_life.morning_evening.go_to_bed_get_into_bed_intending_to_sleep.p1",
+    "sentence_assembly.daily_life.morning_evening.wake_up_stop_sleeping.p2",
+    "sentence_assembly.daily_life.morning_evening.get_up_leave_bed_after_sleeping.p2",
+    "sentence_assembly.daily_life.morning_evening.sleep_in_sleep_later_than_usual_in_morning.p2",
+    "sentence_assembly.daily_life.morning_evening.oversleep_wake_later_than_intended.p2",
+    "sentence_assembly.daily_life.morning_evening.hit_snooze_delay_alarm_using_snooze_function.p2",
+    "sentence_assembly.daily_life.morning_evening.make_the_bed_arrange_bedding_after_sleeping.p2",
+    "sentence_assembly.daily_life.morning_evening.get_dressed_put_on_clothes.p2",
+    "sentence_assembly.daily_life.morning_evening.get_changed_change_into_different_clothes.p2",
+    "sentence_assembly.daily_life.morning_evening.brush_your_teeth_clean_teeth_with_toothbrush.p2",
+    "sentence_assembly.daily_life.morning_evening.wash_your_face_clean_face_with_water.p2",
+    "sentence_assembly.daily_life.morning_evening.take_a_shower_wash_body_under_shower.p2",
+    "sentence_assembly.daily_life.morning_evening.lay_out_your_clothes_arrange_clothes_ready_to_put_on.p2",
+    "sentence_assembly.daily_life.morning_evening.wind_down_gradually_relax_after_activity.p2",
+    "sentence_assembly.daily_life.morning_evening.put_your_phone_away_set_phone_aside_and_stop_using_it.p2",
+    "sentence_assembly.daily_life.morning_evening.set_an_alarm_program_alarm_to_ring_at_chosen_time.p2",
+    "sentence_assembly.daily_life.morning_evening.go_to_bed_get_into_bed_intending_to_sleep.p2",
+    "sentence_assembly.daily_life.morning_evening.wake_up_stop_sleeping.p3",
+    "sentence_assembly.daily_life.morning_evening.get_up_leave_bed_after_sleeping.p3",
+    "sentence_assembly.daily_life.morning_evening.sleep_in_sleep_later_than_usual_in_morning.p3",
+    "sentence_assembly.daily_life.morning_evening.oversleep_wake_later_than_intended.p3",
+    "sentence_assembly.daily_life.morning_evening.hit_snooze_delay_alarm_using_snooze_function.p3",
+    "sentence_assembly.daily_life.morning_evening.make_the_bed_arrange_bedding_after_sleeping.p3",
+    "sentence_assembly.daily_life.morning_evening.get_dressed_put_on_clothes.p3",
+    "sentence_assembly.daily_life.morning_evening.get_changed_change_into_different_clothes.p3",
+    "sentence_assembly.daily_life.morning_evening.brush_your_teeth_clean_teeth_with_toothbrush.p3",
+    "sentence_assembly.daily_life.morning_evening.wash_your_face_clean_face_with_water.p3",
+    "sentence_assembly.daily_life.morning_evening.take_a_shower_wash_body_under_shower.p3",
+    "sentence_assembly.daily_life.morning_evening.lay_out_your_clothes_arrange_clothes_ready_to_put_on.p3",
+    "sentence_assembly.daily_life.morning_evening.wind_down_gradually_relax_after_activity.p3",
+    "sentence_assembly.daily_life.morning_evening.put_your_phone_away_set_phone_aside_and_stop_using_it.p3",
+    "sentence_assembly.daily_life.morning_evening.set_an_alarm_program_alarm_to_ring_at_chosen_time.p3",
+    "sentence_assembly.daily_life.morning_evening.go_to_bed_get_into_bed_intending_to_sleep.p3",
     "sentence_assembly.daily_life.routines.routine_usual_sequence_of_activities.p1",
     "sentence_assembly.daily_life.routines.daily_tasks_everyday_things_to_be_done.p1",
     "sentence_assembly.daily_life.routines.get_ready_prepare_oneself_for_activity_or_departure.p1",

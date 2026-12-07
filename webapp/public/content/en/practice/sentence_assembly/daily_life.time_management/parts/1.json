@@ -1,0 +1,202 @@
+{
+  "subtopic_id": "daily_life.time_management",
+  "part": 1,
+  "exercises": [
+    {
+      "id": "sentence_assembly.daily_life.time_management.schedule_arrange_activity_for_specific_time.p1",
+      "expression": "schedule",
+      "sense_key": "arrange_activity_for_specific_time",
+      "meaning_ru": "запланировать на определённое время",
+      "example": "We scheduled the meeting for Tuesday morning.",
+      "example_ru": "Мы запланировали встречу на утро вторника.",
+      "alternative_examples": [],
+      "distractors": ["schedules", "scheduling", "at"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.reschedule_move_planned_activity_to_different_time.p1",
+      "expression": "reschedule",
+      "sense_key": "move_planned_activity_to_different_time",
+      "meaning_ru": "перенести на другое время",
+      "example": "I rescheduled my appointment for next Monday.",
+      "example_ru": "Я перенёс свой приём на следующий понедельник.",
+      "alternative_examples": [],
+      "distractors": ["rescheduling", "reschedules"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.time_slot_period_allocated_for_activity_or_appointment.p1",
+      "expression": "time slot",
+      "sense_key": "period_allocated_for_activity_or_appointment",
+      "meaning_ru": "временной интервал, выделенный для дела или встречи",
+      "example": "Is there a time slot available tomorrow?",
+      "example_ru": "Есть ли свободное время для записи на завтра?",
+      "alternative_examples": [
+        "Is there an available time slot tomorrow?",
+        "Is a time slot available tomorrow?"
+      ],
+      "distractors": ["slots", "an"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.make_time_for_find_opportunity_for_activity_despite_other_demands.p1",
+      "expression": "make time for",
+      "sense_key": "find_opportunity_for_activity_despite_other_demands",
+      "meaning_ru": "найти время для чего-либо",
+      "example": "I make time for reading every evening.",
+      "example_ru": "Я нахожу время для чтения каждый вечер.",
+      "alternative_examples": ["Every evening, I make time for reading."],
+      "distractors": ["makes", "making", "to"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.set_aside_time_reserve_time_for_specific_purpose.p1",
+      "expression": "set aside time",
+      "sense_key": "reserve_time_for_specific_purpose",
+      "meaning_ru": "специально выделить время",
+      "example": "She sets aside time for exercise daily.",
+      "example_ru": "Она ежедневно специально выделяет время для физических упражнений.",
+      "alternative_examples": [
+        "Daily, she sets aside time for exercise.",
+        "She sets time aside for exercise daily.",
+        "Daily, she sets time aside for exercise.",
+        "She sets aside time daily for exercise.",
+        "She sets time aside daily for exercise."
+      ],
+      "distractors": ["set", "setting"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.fit_in_find_room_for_activity_in_busy_schedule.p1",
+      "expression": "fit in",
+      "sense_key": "find_room_for_activity_in_busy_schedule",
+      "meaning_ru": "найти место для дела в плотном расписании",
+      "example": "I can fit in a walk before lunch.",
+      "example_ru": "Я могу найти в расписании время для прогулки до обеда.",
+      "alternative_examples": [
+        "I can fit a walk in before lunch.",
+        "Before lunch, I can fit in a walk.",
+        "Before lunch, I can fit a walk in."
+      ],
+      "distractors": ["fitting", "fits", "on"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.allow_time_for_plan_enough_time_for_activity_or_event.p1",
+      "expression": "allow time for",
+      "sense_key": "plan_enough_time_for_activity_or_event",
+      "meaning_ru": "предусмотреть достаточно времени для чего-либо",
+      "example": "Please allow extra time for the journey.",
+      "example_ru": "Пожалуйста, предусмотрите дополнительное время на дорогу.",
+      "alternative_examples": ["Allow extra time for the journey, please."],
+      "distractors": ["allowing", "times"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.be_pressed_for_time_have_little_time_available.p1",
+      "expression": "be pressed for time",
+      "sense_key": "have_little_time_available",
+      "meaning_ru": "быть ограниченным во времени",
+      "example": "I am pressed for time this morning.",
+      "example_ru": "Сегодня утром у меня мало времени.",
+      "alternative_examples": ["This morning, I am pressed for time."],
+      "distractors": ["press", "pressing", "of"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.run_out_of_time_have_no_time_left_to_finish_activity.p1",
+      "expression": "run out of time",
+      "sense_key": "have_no_time_left_to_finish_activity",
+      "meaning_ru": "остаться без времени на завершение дела",
+      "example": "I ran out of time during the test.",
+      "example_ru": "На выполнение теста мне не хватило времени.",
+      "alternative_examples": ["During the test, I ran out of time."],
+      "distractors": ["run", "running", "off"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.lose_track_of_time_stop_noticing_passage_of_time.p1",
+      "expression": "lose track of time",
+      "sense_key": "stop_noticing_passage_of_time",
+      "meaning_ru": "потерять счёт времени",
+      "example": "I lost track of time while reading.",
+      "example_ru": "Я потерял счёт времени за чтением.",
+      "alternative_examples": ["While reading, I lost track of time."],
+      "distractors": ["loose", "losing", "off"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.run_late_be_behind_intended_or_scheduled_time.p1",
+      "expression": "run late",
+      "sense_key": "be_behind_intended_or_scheduled_time",
+      "meaning_ru": "отставать от намеченного времени, опаздывать",
+      "example": "I am running late for my appointment.",
+      "example_ru": "Я опаздываю на приём.",
+      "alternative_examples": [],
+      "distractors": ["run", "runs", "at"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.on_time_at_arranged_or_expected_time.p1",
+      "expression": "on time",
+      "sense_key": "at_arranged_or_expected_time",
+      "meaning_ru": "вовремя, в назначенное время",
+      "example": "The train arrived on time this morning.",
+      "example_ru": "Сегодня утром поезд прибыл вовремя, по расписанию.",
+      "alternative_examples": ["This morning, the train arrived on time."],
+      "distractors": ["arrive", "at", "times"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.ahead_of_schedule_earlier_than_planned_progress_or_completion.p1",
+      "expression": "ahead of schedule",
+      "sense_key": "earlier_than_planned_progress_or_completion",
+      "meaning_ru": "с опережением графика",
+      "example": "The builders finished two days ahead of schedule.",
+      "example_ru": "Строители закончили на два дня раньше срока.",
+      "alternative_examples": [],
+      "distractors": ["off", "schedules", "finishing"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.behind_schedule_later_than_planned_progress_or_completion.p1",
+      "expression": "behind schedule",
+      "sense_key": "later_than_planned_progress_or_completion",
+      "meaning_ru": "с отставанием от графика",
+      "example": "The repairs are already three days behind schedule.",
+      "example_ru": "Ремонт уже на три дня отстаёт от графика.",
+      "alternative_examples": [
+        "The repairs are three days behind schedule already.",
+        "The repairs already are three days behind schedule."
+      ],
+      "distractors": ["is", "schedules", "after"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.deadline_latest_time_for_completion_or_submission.p1",
+      "expression": "deadline",
+      "sense_key": "latest_time_for_completion_or_submission",
+      "meaning_ru": "крайний срок",
+      "example": "The deadline for applications is next Friday.",
+      "example_ru": "Крайний срок подачи заявок — следующая пятница.",
+      "alternative_examples": ["Next Friday is the deadline for applications."],
+      "distractors": ["of", "are", "deadlines"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.meet_a_deadline_complete_required_work_by_agreed_time.p1",
+      "expression": "meet a deadline",
+      "sense_key": "complete_required_work_by_agreed_time",
+      "meaning_ru": "уложиться в установленный срок",
+      "example": "We must meet the deadline for applications.",
+      "example_ru": "Мы должны уложиться в срок подачи заявок.",
+      "alternative_examples": [],
+      "distractors": ["met", "meeting", "of"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.leave_something_until_the_last_minute_delay_task_until_nearly_too_late.p1",
+      "expression": "leave something until the last minute",
+      "sense_key": "delay_task_until_nearly_too_late",
+      "meaning_ru": "откладывать что-либо до последнего момента",
+      "example": "Do not leave packing until the last minute.",
+      "example_ru": "Не откладывай сборы до последнего момента.",
+      "alternative_examples": [],
+      "distractors": ["leaving", "pack"]
+    },
+    {
+      "id": "sentence_assembly.daily_life.time_management.overlap_happen_during_part_of_same_time_period.p1",
+      "expression": "overlap",
+      "sense_key": "happen_during_part_of_same_time_period",
+      "meaning_ru": "совпадать по времени, частично накладываться друг на друга",
+      "example": "My two evening classes overlap by twenty minutes.",
+      "example_ru": "Два моих вечерних занятия на двадцать минут накладываются друг на друга.",
+      "alternative_examples": [],
+      "distractors": ["overlaps", "overlapping", "minute"]
+    }
+  ]
+}
